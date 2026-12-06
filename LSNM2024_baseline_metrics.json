@@ -1,0 +1,33 @@
+{
+  "binary": {
+    "accuracy": 0.9512774493243243,
+    "balanced_accuracy": 0.6093203299152921,
+    "f1_weighted": 0.9406712936893843,
+    "f1_macro": 0.6522110993419936
+  },
+  "multiclass": {
+    "accuracy": 0.48553631756756754,
+    "balanced_accuracy": 0.4591335395631515,
+    "f1_weighted": 0.4425544089729792,
+    "f1_macro": 0.44655506977507853
+  },
+  "modeling_sample_rows": 94717,
+  "features_used": [
+    "Length",
+    "frame length",
+    "IP Length",
+    "IP TTL",
+    "IP Fragment Offset",
+    "IP Version",
+    "TCP Source Port",
+    "TCP Destination Port",
+    "TCP Length",
+    "TCP Window Size",
+    "UDP Source Port",
+    "UDP Destination Port",
+    "UDP Length",
+    "ICMP Type",
+    "HTTP Response Code",
+    "HTTP Content-Length"
+  ]
+}
