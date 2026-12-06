@@ -1,0 +1,28 @@
+# secrets and local configuration
+.env
+*.pfx
+*.key
+
+# python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+
+# jupyter
+.ipynb_checkpoints/
+
+# data and models (large or private)
+data/
+models/
+*.pkl
+*.csv
+*.bak
+
+# editors / OS
+.idea/
+Thumbs.db
+.DS_Store
