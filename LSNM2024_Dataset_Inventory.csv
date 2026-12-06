@@ -1,0 +1,22 @@
+file_path,category_from_folder,rows,columns,size_MB
+Malicious\ARP-spoof\MITM-ARP Spoofing.csv,ARP-spoof,96895,61,26.697
+Benign\normal_data.csv,Benign / normal,1259470,61,535.153
+Malicious\DDOS RAW\DDOSRAW.csv,DDOS RAW,326485,61,183.918
+Malicious\DDOS icmp\DDOS ICMP.csv,DDOS icmp,199991,61,76.927
+Malicious\DDOS-UDP\3.csv,DDOS-UDP,318209,60,151.683
+Malicious\DOS\DOS_csvvvv.csv,DOS,369288,59,149.891
+Malicious\Exploiting FTP\5.csv,Exploiting FTP,135729,61,52.897
+Malicious\Exploiting FTP\FTP_EXP1.csv,Exploiting FTP,72074,61,38.098
+Malicious\FTP Brute Force\10.csv,FTP Brute Force,121916,60,65.497
+Malicious\Fuzzing\Fuzzing.csv,Fuzzing,117558,61,52.881
+Malicious\ICMP Flood\ICMP-Flood.csv,ICMP Flood,240082,60,116.241
+Malicious\Port Scanning\6.csv,Port Scanning,162319,60,88.147
+Malicious\Remote Code Execution\7.csv,Remote Code Execution,278873,60,155.106
+Malicious\SQL injection\SQL Injection.csv,SQL injection,271,60,0.154
+Malicious\SQL injection\SQL-Injection2.csv,SQL injection,17868,60,10.448
+Malicious\SQL injection\SQLinjection-UPDATED.csv,SQL injection,269586,60,156.166
+Malicious\SSH Brute Force\12.csv,SSH Brute Force,139762,60,72.926
+Malicious\XSS\9.csv,XSS,2128,60,1.355
+Malicious\XSS\XSS-1.csv,XSS,2318,60,1.306
+Malicious\XSS\XSS-2.csv,XSS,213145,60,120.094
+Malicious\syn flood\SYN-Flood.csv,syn flood,199949,61,85.218
