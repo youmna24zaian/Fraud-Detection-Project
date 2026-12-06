@@ -1,0 +1,5 @@
+﻿source_file,label,rows
+Benign\normal_data.csv,normal,1259470
+Malicious\ARP-spoof\MITM-ARP Spoofing.csv,MITM-ARP-Spoofing,96895
+Malicious\Exploiting FTP\5.csv,Exploiting-FTP,135729
+Malicious\Fuzzing\Fuzzing.csv,fuzzing,117558
