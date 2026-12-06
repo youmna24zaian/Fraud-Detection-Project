@@ -1,4 +1,0 @@
-* text=auto
-*.ps1 text eol=crlf
-*.sql text
-*.py text eol=lf
