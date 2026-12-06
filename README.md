@@ -1,12 +1,38 @@
-# LSNM2024 Final Submission Package
+# Fraud Detection Project
 
-Start with:
+A multi-dataset machine-learning project exploring financial fraud and cyberattack detection. The repository separates source datasets, analysis notebooks, reusable scripts, reports, and research material.
 
-`LSNM2024_Network_IDS_Analysis_and_Baseline_Model_Executed.ipynb`
+## Repository map
 
-The notebook is already executed and contains the main tables, charts, preprocessing decisions, and baseline model evaluation.
+| Folder | What belongs here |
+|---|---|
+| `01_Datasets/` | Dataset storage. Preserve original source files; do not overwrite raw data. |
+| `02_Notebooks/` | Exploratory analysis, preprocessing, and modeling notebooks, grouped by dataset. |
+| `03_Scripts/` | Reusable Python utilities and repeatable processing scripts. |
+| `04_Reports/` | Dataset inventories, EDA findings, evaluation results, and project reports. |
+| `05_Research/` | Literature reviews, paper summaries, project references, and reusable learning guides. |
 
-## Important
-The source dataset is large (about 4.54 million CSV rows). Exact full-dataset inventory is included, while baseline modeling uses 5,000 rows per CSV (94,717 rows total) so the notebook remains practical to run on normal hardware.
+## Current workstreams
 
-The original `LSNM2024 Dataset.zip` should remain alongside the project if the recipient needs the raw data; it is not duplicated inside this submission package.
+### IEEE-CIS
+The original dataset is stored under `01_Datasets/01_IEEE_CIS/`. Keep raw data separate from samples and processed outputs.
+
+### Network IDS (LSNM2024)
+The original dataset is stored under `01_Datasets/02_Network_IDS/`. The repository includes an inventory, preliminary EDA findings, and baseline analysis artifacts under `04_Reports/Network_IDS/` and `02_Notebooks/Network_IDS/`.
+
+**Important:** folder-derived attack labels are provisional until verified against the dataset documentation. Existing baseline results use a bounded sample and are not the final full-dataset model. Full-dataset auditing, label validation, leakage review, and capture-aware evaluation are still required.
+
+### PaySim
+The PaySim exploratory notebook is stored under `02_Notebooks/PaySim/`.
+
+## Reproducibility and data handling
+
+- Keep raw datasets unchanged.
+- Do not commit credentials, private configuration, or local environment folders.
+- CSV and PCAP files use Git LFS; retain the corresponding rules in `.gitattributes`.
+- Record preprocessing choices, sampling methods, target definitions, and train/test split strategy in the relevant notebook or report.
+- Treat samples and preliminary metrics as development artifacts, not final validation.
+
+## Where to start
+
+Choose the notebook and report folder matching the dataset you are working on. For Network IDS, start with the dataset inventory and preliminary findings before using the baseline notebook.
