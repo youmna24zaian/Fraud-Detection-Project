@@ -1,0 +1,33 @@
+﻿file,expected_label,destination_mac,count,share_of_file
+Benign\normal_data.csv,normal,08:00:27:37:96:63,615010,0.48830857
+Benign\normal_data.csv,normal,08:00:27:5d:ef:d9,500886,0.39769586
+Benign\normal_data.csv,normal,08:00:27:38:0f:72,132903,0.10552296
+Benign\normal_data.csv,normal,08:00:27:a6:7e:fb,10279,0.00816137
+Benign\normal_data.csv,normal,08:00:27:72:78:63,239,0.00018976
+Benign\normal_data.csv,normal,ff:ff:ff:ff:ff:ff,97,7.702e-05
+Benign\normal_data.csv,normal,33:33:00:00:00:02,13,1.032e-05
+Benign\normal_data.csv,normal,33:33:00:00:00:16,11,8.73e-06
+Benign\normal_data.csv,normal,08:00:27:39:b4:4c,9,7.15e-06
+Benign\normal_data.csv,normal,01:00:5e:7f:ff:fa,6,4.76e-06
+Benign\normal_data.csv,normal,01:00:5e:00:00:16,6,4.76e-06
+Benign\normal_data.csv,normal,33:33:00:00:00:fb,3,2.38e-06
+Benign\normal_data.csv,normal,01:00:5e:00:00:fb,3,2.38e-06
+Benign\normal_data.csv,normal,33:33:00:00:00:0c,2,1.59e-06
+Benign\normal_data.csv,normal,33:33:00:01:00:02,2,1.59e-06
+Benign\normal_data.csv,normal,33:33:00:00:00:01,1,7.9e-07
+Malicious\ARP-spoof\MITM-ARP Spoofing.csv,MITM-ARP-Spoofing,ff:ff:ff:ff:ff:ff,96151,0.99232159
+Malicious\ARP-spoof\MITM-ARP Spoofing.csv,MITM-ARP-Spoofing,08:00:27:38:0f:72,350,0.00361216
+Malicious\ARP-spoof\MITM-ARP Spoofing.csv,MITM-ARP-Spoofing,08:00:27:a6:7e:fb,321,0.00331286
+Malicious\ARP-spoof\MITM-ARP Spoofing.csv,MITM-ARP-Spoofing,08:00:27:37:96:63,36,0.00037154
+Malicious\ARP-spoof\MITM-ARP Spoofing.csv,MITM-ARP-Spoofing,08:00:27:72:78:63,21,0.00021673
+Malicious\ARP-spoof\MITM-ARP Spoofing.csv,MITM-ARP-Spoofing,08:00:27:5d:ef:d9,12,0.00012385
+Malicious\ARP-spoof\MITM-ARP Spoofing.csv,MITM-ARP-Spoofing,33:33:00:00:00:16,2,2.064e-05
+Malicious\ARP-spoof\MITM-ARP Spoofing.csv,MITM-ARP-Spoofing,33:33:00:00:00:fb,1,1.032e-05
+Malicious\ARP-spoof\MITM-ARP Spoofing.csv,MITM-ARP-Spoofing,01:00:5e:00:00:fb,1,1.032e-05
+Malicious\Exploiting FTP\5.csv,Exploiting-FTP,08:00:27:38:0f:72,67892,0.50020261
+Malicious\Exploiting FTP\5.csv,Exploiting-FTP,08:00:27:37:96:63,67489,0.49723346
+Malicious\Exploiting FTP\5.csv,Exploiting-FTP,08:00:27:a6:7e:fb,344,0.00253446
+Malicious\Exploiting FTP\5.csv,Exploiting-FTP,ff:ff:ff:ff:ff:ff,4,2.947e-05
+Malicious\Fuzzing\Fuzzing.csv,fuzzing,08:00:27:37:96:63,68377,0.58164481
+Malicious\Fuzzing\Fuzzing.csv,fuzzing,08:00:27:38:0f:72,49179,0.41833818
+Malicious\Fuzzing\Fuzzing.csv,fuzzing,ff:ff:ff:ff:ff:ff,2,1.701e-05
