@@ -83,3 +83,33 @@ Continue with source-document verification and file-to-release mapping. Once the
 
 ---
 **Important:** This is a status and evidence-tracking report, not a claim that the labels or capture independence have been validated.
+
+
+## 9. Repository availability check (2026-12-07)
+
+The current GitHub tree was inspected. The four selected CSVs are represented in GitHub by Git LFS pointer files, not readable CSV contents. The pointer metadata confirms the stored object sizes:
+
+| File | LFS object size |
+|---|---:|
+| `Benign/normal_data.csv` | 535,153,489 bytes |
+| `Malicious/ARP-spoof/MITM-ARP Spoofing.csv` | 26,697,203 bytes |
+| `Malicious/Exploiting FTP/5.csv` | 52,896,670 bytes |
+| `Malicious/Fuzzing/Fuzzing.csv` | 52,881,054 bytes |
+
+This is consistent with the repository instruction to install Git LFS and pull the actual objects. The CSV data itself was analyzed locally for the prior audit; GitHub's pointer files cannot be used to independently re-run that analysis.
+
+The repository tree currently contains the dataset folders and audit documentation, but does not contain the `02_Research/`, `04_Notebooks/`, or source-link file listed in the root README. No dataset README, author-provided scenario manifest, capture log, or source paper PDF was found in the tracked repository tree during this check.
+
+**Implication:** the project record contains the source URLs, but the official dataset documentation and paper contents are not currently available as tracked files for evidence-based extraction. The provenance and label-validation gate therefore remains open.
+
+## 10. Exact input needed to complete source verification
+
+Obtain the Version 2 dataset description/README and the paper PDF associated with the Mendeley record. Save them locally (they do not need to be committed to the public repository). The next analysis should extract:
+
+- official class names and definitions;
+- per-scenario file names and label mapping;
+- capture date/time and capture-session methodology;
+- whether benign and malicious traffic were recorded in separate scenarios or mixed captures;
+- PCAP/CSV correspondence and any provided session identifiers.
+
+Do not upload raw PCAPs or sensitive network captures to GitHub. A PDF or README containing dataset documentation is sufficient for the next review.
