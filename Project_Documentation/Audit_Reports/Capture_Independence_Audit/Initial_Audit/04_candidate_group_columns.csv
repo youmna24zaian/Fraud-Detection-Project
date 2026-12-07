@@ -1,0 +1,9 @@
+﻿source_file,candidate_group_column,distinct_values_observed_capped,top_values,assessment
+Benign\normal_data.csv,TCP Stream,40760,6855.0 (29218) | 6868.0 (10144) | 6762.0 (1291) | 3066.0 (829) | 3065.0 (805) | 55 (793) | 3070.0 (790) | 3062.0 (788),CANDIDATE_ONLY — validate semantics and capture provenance before grouping.
+Benign\normal_data.csv,HTTP Connection,3,close (76588) | keep-alive (8896) | Keep-Alive (7078),CANDIDATE_ONLY — validate semantics and capture provenance before grouping.
+Malicious\ARP-spoof\MITM-ARP Spoofing.csv,TCP Stream,5,0.0 (10) | 2.0 (10) | 4.0 (10) | 3.0 (9) | 1.0 (4),CANDIDATE_ONLY — validate semantics and capture provenance before grouping.
+Malicious\ARP-spoof\MITM-ARP Spoofing.csv,HTTP Connection,1,close (6),CANDIDATE_ONLY — validate semantics and capture provenance before grouping.
+Malicious\Exploiting FTP\5.csv,TCP Stream,65942,65974.0 (73) | 65811.0 (57) | 65835.0 (31) | 65843.0 (30) | 65818.0 (28) | 65872.0 (28) | 65894.0 (28) | 65899.0 (28),CANDIDATE_ONLY — validate semantics and capture provenance before grouping.
+Malicious\Exploiting FTP\5.csv,HTTP Connection,1,close (112),CANDIDATE_ONLY — validate semantics and capture provenance before grouping.
+Malicious\Fuzzing\Fuzzing.csv,TCP Stream,865,330.0 (313) | 381.0 (313) | 311.0 (312) | 312.0 (312) | 397.0 (312) | 295.0 (311) | 296.0 (311) | 297.0 (311),CANDIDATE_ONLY — validate semantics and capture provenance before grouping.
+Malicious\Fuzzing\Fuzzing.csv,HTTP Connection,1,close (313),CANDIDATE_ONLY — validate semantics and capture provenance before grouping.
