@@ -1,18 +1,18 @@
 # Project Documentation
 
-This folder contains supporting documentation needed to understand, reproduce, and review the Network IDS project.
+This folder is for supporting material needed to understand, reproduce, and review the Network IDS project.
 
-## Intended contents
+## Suitable contents
 
-- Dataset source information, provenance notes, and label-validation status.
+- Dataset source references, provenance notes, and label-validation status.
 - Methodology decisions and validation rationale.
-- Audit reports and their supporting outputs.
-- Relevant research references and technical notes.
+- Capture/session-independence audit evidence, when the reviewed source artifact is added to this repository.
+- Research references and technical notes that support project decisions.
 
-## Existing audit material
+## Documentation status
 
-The repository currently contains a capture-independence audit under `Project_Documentation/Audit_Reports/Capture_Independence_Audit/`. It is retained in its current location for now to avoid moving or duplicating existing evidence during this initial structure setup.
+The project reports and notebooks identify unresolved questions about capture-session independence and independent ground-truth label validation. These limitations must remain visible in project documentation and model-evaluation claims.
 
-That audit reports unresolved questions about capture-session independence and independent ground-truth label validation. These limitations must remain visible in project documentation and model-evaluation claims.
+A separate capture-independence audit artifact is not currently present under this folder in the repository tree. Do not cite a local audit path as an included repository deliverable until the actual file has been added and reviewed.
 
-New documentation should be placed in the appropriate subfolder after its contents and final location have been reviewed.
+Place new material in a clearly named subfolder and update this README with its exact repository-relative path.
