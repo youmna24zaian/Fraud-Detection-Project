@@ -1,0 +1,5 @@
+﻿Actual Class,Predicted Class,Misclassified Rows
+normal,fuzzing,21
+Exploiting-FTP,fuzzing,5
+fuzzing,normal,2
+normal,MITM-ARP-Spoofing,2

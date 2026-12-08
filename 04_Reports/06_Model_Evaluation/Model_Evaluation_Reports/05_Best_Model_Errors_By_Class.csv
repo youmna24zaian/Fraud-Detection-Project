@@ -1,0 +1,5 @@
+﻿Actual Class,Test Rows,Correct Predictions,Misclassified Rows,Class Error Rate
+Exploiting-FTP,272,267,5,0.01838235294117647
+MITM-ARP-Spoofing,194,194,0,0.0
+fuzzing,235,233,2,0.00851063829787234
+normal,1000,977,23,0.023

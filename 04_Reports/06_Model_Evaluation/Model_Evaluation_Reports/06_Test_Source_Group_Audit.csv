@@ -1,0 +1,5 @@
+﻿Source Relative Path,Test Rows,Actual Classes
+Benign\normal_data.csv,1000,normal
+Malicious\ARP-spoof\MITM-ARP Spoofing.csv,194,MITM-ARP-Spoofing
+Malicious\Exploiting FTP\5.csv,272,Exploiting-FTP
+Malicious\Fuzzing\Fuzzing.csv,235,fuzzing

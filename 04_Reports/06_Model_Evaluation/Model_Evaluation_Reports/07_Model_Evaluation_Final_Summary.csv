@@ -1,0 +1,9 @@
+﻿Item,Value
+Final status,MODEL EVALUATION AND COMPARISON COMPLETED
+Models evaluated,4
+Test observations per model,1701
+Top-ranked model by Macro F1,Decision Tree
+Evaluation split,Step 5 stratified random 80/20 row split
+Source-group overlap,Present; exploratory within-dataset evaluation only
+Probability-based ROC-AUC / PR-AUC,Not calculated; probability outputs were not saved for all models
+Raw Step 5 artifacts modified,False

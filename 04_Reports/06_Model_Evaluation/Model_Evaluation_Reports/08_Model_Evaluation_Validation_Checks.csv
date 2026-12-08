@@ -1,0 +1,7 @@
+﻿Validation,Passed
+All four expected models evaluated,True
+All models evaluated on identical ordered test observations,True
+Recalculated metrics match Step 5,True
+Per-class metrics generated,True
+Confusion matrices generated for all models,True
+Step 5 input artifacts unchanged,True

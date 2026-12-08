@@ -1,0 +1,33 @@
+{
+  "step": 6,
+  "title": "Model Evaluation and Comparison",
+  "generated_at_utc": "2026-12-07T19:06:29.944834+00:00",
+  "random_state_reference": 42,
+  "models_evaluated": [
+    "Decision Tree",
+    "Random Forest",
+    "Logistic Regression",
+    "Extra Trees"
+  ],
+  "test_rows_per_model": 1701,
+  "best_model_by_macro_f1": "Decision Tree",
+  "evaluation_scope": "Exploratory within-dataset evaluation",
+  "split_method": "Stratified random 80/20 row split created in Step 5",
+  "source_group_overlap": true,
+  "probability_metrics_status": "Not calculated because per-class probabilities were not saved for all models",
+  "validation_checks": {
+    "All four expected models evaluated": true,
+    "All models evaluated on identical ordered test observations": true,
+    "Recalculated metrics match Step 5": true,
+    "Per-class metrics generated": true,
+    "Confusion matrices generated for all models": true,
+    "Step 5 input artifacts unchanged": true
+  },
+  "final_status": "MODEL EVALUATION AND COMPARISON COMPLETED",
+  "input_sha256": {
+    "02_Model_Comparison.csv": "5c077e57858598565ff72176c126febc72450b1332b3ef5b4b0b61cb0290e78f",
+    "03_Test_Predictions.csv": "58b1b00de58e9083dece5fed161543fa8e0a74c6da67b5c01bee344146c10fb8",
+    "06_Model_Development_Final_Summary.csv": "5d948c0b5cab1a2c699d135d3e62afe3cd33718759c3aac0f331b7b9178c1570"
+  },
+  "outputs_directory": "D:\\Internships\\DEPI\\Data Science & AI\\Technical\\Graduation Project\\Fraud-Detection-Project\\06_Model_Evaluation\\Model_Evaluation_Reports"
+}
