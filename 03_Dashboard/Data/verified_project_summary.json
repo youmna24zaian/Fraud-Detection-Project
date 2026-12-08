@@ -1,0 +1,131 @@
+{
+  "raw_dataset": {
+    "rows": 4543916,
+    "csv_files": 21
+  },
+  "eda": {
+    "sample_rows": 47336
+  },
+  "labeled_dataset": {
+    "rows": 8502,
+    "explicit_label_files": 4,
+    "classes": 4
+  },
+  "evaluation": {
+    "train_rows": 6801,
+    "test_rows": 1701,
+    "decision_tree_errors": 30,
+    "error_rate": 1.763668430335097
+  },
+  "models": [
+    {
+      "model": "Decision Tree",
+      "accuracy": 98.2363,
+      "balanced_accuracy": 98.7527,
+      "macro_f1": 97.9071,
+      "weighted_f1": 98.2675
+    },
+    {
+      "model": "Random Forest",
+      "accuracy": 98.1188,
+      "balanced_accuracy": 98.0426,
+      "macro_f1": 97.8452,
+      "weighted_f1": 98.1277
+    },
+    {
+      "model": "Logistic Regression",
+      "accuracy": 97.2957,
+      "balanced_accuracy": 97.4484,
+      "macro_f1": 96.8676,
+      "weighted_f1": 97.3348
+    },
+    {
+      "model": "Extra Trees",
+      "accuracy": 97.2369,
+      "balanced_accuracy": 97.5193,
+      "macro_f1": 96.8228,
+      "weighted_f1": 97.2818
+    }
+  ],
+  "labeled_class_counts": [
+    {
+      "class": "normal",
+      "records": 5000
+    },
+    {
+      "class": "Exploiting-FTP",
+      "records": 1357
+    },
+    {
+      "class": "fuzzing",
+      "records": 1176
+    },
+    {
+      "class": "MITM-ARP-Spoofing",
+      "records": 969
+    }
+  ],
+  "decision_tree_confusion_matrix": {
+    "labels": [
+      "Exploiting-FTP",
+      "MITM-ARP-Spoofing",
+      "fuzzing",
+      "normal"
+    ],
+    "values": [
+      [
+        267,
+        0,
+        5,
+        0
+      ],
+      [
+        0,
+        194,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        233,
+        2
+      ],
+      [
+        0,
+        2,
+        21,
+        977
+      ]
+    ]
+  },
+  "decision_tree_errors": [
+    {
+      "actual": "normal",
+      "predicted": "fuzzing",
+      "count": 21
+    },
+    {
+      "actual": "Exploiting-FTP",
+      "predicted": "fuzzing",
+      "count": 5
+    },
+    {
+      "actual": "fuzzing",
+      "predicted": "normal",
+      "count": 2
+    },
+    {
+      "actual": "normal",
+      "predicted": "MITM-ARP-Spoofing",
+      "count": 2
+    }
+  ],
+  "limitations": [
+    "Each labeled class is represented by only one original source file.",
+    "Random row splitting places source groups in both training and test partitions; this is not independent capture-level validation.",
+    "Label provenance has not been independently verified.",
+    "Feature eligibility screening was computed before the split using the full labeled sample, so the held-out partition influenced unsupervised eligibility screening.",
+    "The same holdout set was used to compare and select the best model; its score is not an untouched final estimate."
+  ]
+}
