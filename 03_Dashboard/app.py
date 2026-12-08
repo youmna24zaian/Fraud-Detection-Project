@@ -14,7 +14,7 @@ from dashboard_logic import (
 )
 
 ROOT = Path(__file__).parent
-DATA = json.loads((ROOT / "data" / "verified_project_summary.json").read_text(encoding="utf-8"))
+DATA = json.loads((ROOT / "Data" / "verified_project_summary.json").read_text(encoding="utf-8"))
 
 # ----------------------------- Page setup -----------------------------------
 st.set_page_config(
