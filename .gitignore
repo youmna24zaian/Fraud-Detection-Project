@@ -20,6 +20,7 @@ data/
 models/
 *.pkl
 *.csv
+!04_Reports/**/*.csv
 *.bak
 
 # editors / OS
