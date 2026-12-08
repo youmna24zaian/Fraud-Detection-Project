@@ -1,0 +1,24 @@
+Category,Subdirectory,File_Name,Extension,Relative_Path,Size_Bytes,Size_MB
+Benign,,normal_data.csv,.csv,01_Datasets\02_Network_IDS\Raw_Data\Benign\normal_data.csv,535153489,510.36
+Malicious,ARP-spoof,MITM-ARP Spoofing.csv,.csv,01_Datasets\02_Network_IDS\Raw_Data\Malicious\ARP-spoof\MITM-ARP Spoofing.csv,26697203,25.46
+Malicious,DDOS icmp,DDOS ICMP.csv,.csv,01_Datasets\02_Network_IDS\Raw_Data\Malicious\DDOS icmp\DDOS ICMP.csv,76927206,73.36
+Malicious,DDOS RAW,DDOSRAW.csv,.csv,01_Datasets\02_Network_IDS\Raw_Data\Malicious\DDOS RAW\DDOSRAW.csv,183917982,175.4
+Malicious,DDOS-UDP,3.csv,.csv,01_Datasets\02_Network_IDS\Raw_Data\Malicious\DDOS-UDP\3.csv,151683286,144.66
+Malicious,DOS,DOS.pcap,.pcap,01_Datasets\02_Network_IDS\Raw_Data\Malicious\DOS\DOS.pcap,153827208,146.7
+Malicious,DOS,DOS_csvvvv.csv,.csv,01_Datasets\02_Network_IDS\Raw_Data\Malicious\DOS\DOS_csvvvv.csv,149891251,142.95
+Malicious,Exploiting FTP,5.csv,.csv,01_Datasets\02_Network_IDS\Raw_Data\Malicious\Exploiting FTP\5.csv,52896670,50.45
+Malicious,Exploiting FTP,FTP-EXP1.pcap,.pcap,01_Datasets\02_Network_IDS\Raw_Data\Malicious\Exploiting FTP\FTP-EXP1.pcap,12482925,11.9
+Malicious,Exploiting FTP,FTP_EXP1.csv,.csv,01_Datasets\02_Network_IDS\Raw_Data\Malicious\Exploiting FTP\FTP_EXP1.csv,38098095,36.33
+Malicious,FTP Brute Force,10.csv,.csv,01_Datasets\02_Network_IDS\Raw_Data\Malicious\FTP Brute Force\10.csv,65497025,62.46
+Malicious,Fuzzing,Fuzzing.csv,.csv,01_Datasets\02_Network_IDS\Raw_Data\Malicious\Fuzzing\Fuzzing.csv,52881054,50.43
+Malicious,ICMP Flood,ICMP-Flood.csv,.csv,01_Datasets\02_Network_IDS\Raw_Data\Malicious\ICMP Flood\ICMP-Flood.csv,116241305,110.86
+Malicious,Port Scanning,6.csv,.csv,01_Datasets\02_Network_IDS\Raw_Data\Malicious\Port Scanning\6.csv,88146800,84.06
+Malicious,Remote Code Execution,7.csv,.csv,01_Datasets\02_Network_IDS\Raw_Data\Malicious\Remote Code Execution\7.csv,155105952,147.92
+Malicious,SQL injection,SQL Injection.csv,.csv,01_Datasets\02_Network_IDS\Raw_Data\Malicious\SQL injection\SQL Injection.csv,153646,0.15
+Malicious,SQL injection,SQL-Injection2.csv,.csv,01_Datasets\02_Network_IDS\Raw_Data\Malicious\SQL injection\SQL-Injection2.csv,10448428,9.96
+Malicious,SQL injection,SQLinjection-UPDATED.csv,.csv,01_Datasets\02_Network_IDS\Raw_Data\Malicious\SQL injection\SQLinjection-UPDATED.csv,156166490,148.93
+Malicious,SSH Brute Force,12.csv,.csv,01_Datasets\02_Network_IDS\Raw_Data\Malicious\SSH Brute Force\12.csv,72925935,69.55
+Malicious,syn flood,SYN-Flood.csv,.csv,01_Datasets\02_Network_IDS\Raw_Data\Malicious\syn flood\SYN-Flood.csv,85217668,81.27
+Malicious,XSS,9.csv,.csv,01_Datasets\02_Network_IDS\Raw_Data\Malicious\XSS\9.csv,1355238,1.29
+Malicious,XSS,XSS-1.csv,.csv,01_Datasets\02_Network_IDS\Raw_Data\Malicious\XSS\XSS-1.csv,1305675,1.25
+Malicious,XSS,XSS-2.csv,.csv,01_Datasets\02_Network_IDS\Raw_Data\Malicious\XSS\XSS-2.csv,120093615,114.53

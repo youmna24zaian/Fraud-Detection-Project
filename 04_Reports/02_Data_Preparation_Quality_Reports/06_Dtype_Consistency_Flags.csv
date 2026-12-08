@@ -1,0 +1,1268 @@
+Category,File_Name,Column_Name,Observed_Dtypes,Observed_Dtype_Count,Requires_Dtype_Review
+Benign,normal_data.csv,No.,int64,1,False
+Benign,normal_data.csv,Time,float64,1,False
+Benign,normal_data.csv,Source,str,1,False
+Benign,normal_data.csv,Destination,str,1,False
+Benign,normal_data.csv,Protocol,str,1,False
+Benign,normal_data.csv,Length,int64,1,False
+Benign,normal_data.csv,Info,str,1,False
+Benign,normal_data.csv,frame number,int64,1,False
+Benign,normal_data.csv,frame length,int64,1,False
+Benign,normal_data.csv,Frame Time,str,1,False
+Benign,normal_data.csv,Frame Time (Epoch),int64,1,False
+Benign,normal_data.csv,Frame Protocols,str,1,False
+Benign,normal_data.csv,Ethernet Source,str,1,False
+Benign,normal_data.csv,Ethernet Destination,str,1,False
+Benign,normal_data.csv,Ethernet Type,str,1,False
+Benign,normal_data.csv,IP Source,str,1,False
+Benign,normal_data.csv,IP Destination,str,1,False
+Benign,normal_data.csv,IP Length,float64 | int64 | object,3,True
+Benign,normal_data.csv,IP TTL,float64 | int64 | object,3,True
+Benign,normal_data.csv,IP Flags,str,1,False
+Benign,normal_data.csv,IP Fragment Offset,float64 | int64 | object,3,True
+Benign,normal_data.csv,IP Protocol,str,1,False
+Benign,normal_data.csv,IP Version,float64 | int64 | object,3,True
+Benign,normal_data.csv,IP DSCP Field,str,1,False
+Benign,normal_data.csv,IP Checksum,str,1,False
+Benign,normal_data.csv,TCP Source Port,float64 | int64,2,True
+Benign,normal_data.csv,TCP Destination Port,float64 | int64,2,True
+Benign,normal_data.csv,TCP Length,float64 | int64,2,True
+Benign,normal_data.csv,TCP Sequence Number,float64 | int64,2,True
+Benign,normal_data.csv,TCP Acknowledgment Number,float64 | int64,2,True
+Benign,normal_data.csv,TCP Flags,str,1,False
+Benign,normal_data.csv,TCP SYN Flag,str,1,False
+Benign,normal_data.csv,TCP ACK Flag,str,1,False
+Benign,normal_data.csv,TCP FIN Flag,str,1,False
+Benign,normal_data.csv,TCP RST Flag,str,1,False
+Benign,normal_data.csv,TCP Window Size,float64 | int64,2,True
+Benign,normal_data.csv,TCP Checksum,str,1,False
+Benign,normal_data.csv,TCP Stream,float64 | int64,2,True
+Benign,normal_data.csv,UDP Source Port,float64,1,False
+Benign,normal_data.csv,UDP Destination Port,float64,1,False
+Benign,normal_data.csv,UDP Length,float64,1,False
+Benign,normal_data.csv,UDP Checksum,float64 | str,2,True
+Benign,normal_data.csv,ICMP Type,float64,1,False
+Benign,normal_data.csv,ICMP Checksum,float64 | str,2,True
+Benign,normal_data.csv,HTTP Request Method,str,1,False
+Benign,normal_data.csv,HTTP Request URI,str,1,False
+Benign,normal_data.csv,HTTP Request Version,str,1,False
+Benign,normal_data.csv,HTTP Full URI,str,1,False
+Benign,normal_data.csv,HTTP Response Code,float64,1,False
+Benign,normal_data.csv,HTTP User-Agent,float64 | str,2,True
+Benign,normal_data.csv,HTTP Content-Length,float64,1,False
+Benign,normal_data.csv,HTTP Content Type,str,1,False
+Benign,normal_data.csv,HTTP Cookie,float64 | str,2,True
+Benign,normal_data.csv,HTTP Host,str,1,False
+Benign,normal_data.csv,HTTP Referer,float64 | str,2,True
+Benign,normal_data.csv,HTTP Location,float64 | str,2,True
+Benign,normal_data.csv,HTTP Authorization,float64 | str,2,True
+Benign,normal_data.csv,HTTP Connection,str,1,False
+Benign,normal_data.csv,DNS Query Name,float64 | str,2,True
+Benign,normal_data.csv,DNS Query Type,float64 | str,2,True
+Benign,normal_data.csv,label,str,1,False
+Malicious,MITM-ARP Spoofing.csv,No.,int64,1,False
+Malicious,MITM-ARP Spoofing.csv,Time,float64,1,False
+Malicious,MITM-ARP Spoofing.csv,Source,str,1,False
+Malicious,MITM-ARP Spoofing.csv,Destination,str,1,False
+Malicious,MITM-ARP Spoofing.csv,Protocol,str,1,False
+Malicious,MITM-ARP Spoofing.csv,Length,int64,1,False
+Malicious,MITM-ARP Spoofing.csv,Info,str,1,False
+Malicious,MITM-ARP Spoofing.csv,frame number,int64,1,False
+Malicious,MITM-ARP Spoofing.csv,frame length,int64,1,False
+Malicious,MITM-ARP Spoofing.csv,Frame Time,str,1,False
+Malicious,MITM-ARP Spoofing.csv,Frame Time (Epoch),int64,1,False
+Malicious,MITM-ARP Spoofing.csv,Frame Protocols,str,1,False
+Malicious,MITM-ARP Spoofing.csv,Ethernet Source,str,1,False
+Malicious,MITM-ARP Spoofing.csv,Ethernet Destination,str,1,False
+Malicious,MITM-ARP Spoofing.csv,Ethernet Type,str,1,False
+Malicious,MITM-ARP Spoofing.csv,IP Source,str,1,False
+Malicious,MITM-ARP Spoofing.csv,IP Destination,str,1,False
+Malicious,MITM-ARP Spoofing.csv,IP Length,object,1,False
+Malicious,MITM-ARP Spoofing.csv,IP TTL,object,1,False
+Malicious,MITM-ARP Spoofing.csv,IP Flags,str,1,False
+Malicious,MITM-ARP Spoofing.csv,IP Fragment Offset,object,1,False
+Malicious,MITM-ARP Spoofing.csv,IP Protocol,str,1,False
+Malicious,MITM-ARP Spoofing.csv,IP Version,object,1,False
+Malicious,MITM-ARP Spoofing.csv,IP DSCP Field,str,1,False
+Malicious,MITM-ARP Spoofing.csv,IP Checksum,str,1,False
+Malicious,MITM-ARP Spoofing.csv,TCP Source Port,float64,1,False
+Malicious,MITM-ARP Spoofing.csv,TCP Destination Port,float64,1,False
+Malicious,MITM-ARP Spoofing.csv,TCP Length,float64,1,False
+Malicious,MITM-ARP Spoofing.csv,TCP Sequence Number,float64,1,False
+Malicious,MITM-ARP Spoofing.csv,TCP Acknowledgment Number,float64,1,False
+Malicious,MITM-ARP Spoofing.csv,TCP Flags,str,1,False
+Malicious,MITM-ARP Spoofing.csv,TCP SYN Flag,str,1,False
+Malicious,MITM-ARP Spoofing.csv,TCP ACK Flag,str,1,False
+Malicious,MITM-ARP Spoofing.csv,TCP FIN Flag,str,1,False
+Malicious,MITM-ARP Spoofing.csv,TCP RST Flag,str,1,False
+Malicious,MITM-ARP Spoofing.csv,TCP Window Size,float64,1,False
+Malicious,MITM-ARP Spoofing.csv,TCP Checksum,str,1,False
+Malicious,MITM-ARP Spoofing.csv,TCP Stream,float64,1,False
+Malicious,MITM-ARP Spoofing.csv,UDP Source Port,float64,1,False
+Malicious,MITM-ARP Spoofing.csv,UDP Destination Port,float64,1,False
+Malicious,MITM-ARP Spoofing.csv,UDP Length,float64,1,False
+Malicious,MITM-ARP Spoofing.csv,UDP Checksum,str,1,False
+Malicious,MITM-ARP Spoofing.csv,ICMP Type,float64,1,False
+Malicious,MITM-ARP Spoofing.csv,ICMP Checksum,str,1,False
+Malicious,MITM-ARP Spoofing.csv,HTTP Request Method,str,1,False
+Malicious,MITM-ARP Spoofing.csv,HTTP Request URI,str,1,False
+Malicious,MITM-ARP Spoofing.csv,HTTP Request Version,str,1,False
+Malicious,MITM-ARP Spoofing.csv,HTTP Full URI,str,1,False
+Malicious,MITM-ARP Spoofing.csv,HTTP Response Code,float64,1,False
+Malicious,MITM-ARP Spoofing.csv,HTTP User-Agent,float64,1,False
+Malicious,MITM-ARP Spoofing.csv,HTTP Content-Length,float64,1,False
+Malicious,MITM-ARP Spoofing.csv,HTTP Content Type,float64,1,False
+Malicious,MITM-ARP Spoofing.csv,HTTP Cookie,float64,1,False
+Malicious,MITM-ARP Spoofing.csv,HTTP Host,str,1,False
+Malicious,MITM-ARP Spoofing.csv,HTTP Referer,float64,1,False
+Malicious,MITM-ARP Spoofing.csv,HTTP Location,float64,1,False
+Malicious,MITM-ARP Spoofing.csv,HTTP Authorization,float64,1,False
+Malicious,MITM-ARP Spoofing.csv,HTTP Connection,str,1,False
+Malicious,MITM-ARP Spoofing.csv,DNS Query Name,str,1,False
+Malicious,MITM-ARP Spoofing.csv,DNS Query Type,str,1,False
+Malicious,MITM-ARP Spoofing.csv,label,str,1,False
+Malicious,DDOS ICMP.csv,No.,int64,1,False
+Malicious,DDOS ICMP.csv,Time,float64,1,False
+Malicious,DDOS ICMP.csv,Source,str,1,False
+Malicious,DDOS ICMP.csv,Destination,str,1,False
+Malicious,DDOS ICMP.csv,Protocol,str,1,False
+Malicious,DDOS ICMP.csv,Length,int64,1,False
+Malicious,DDOS ICMP.csv,Info,str,1,False
+Malicious,DDOS ICMP.csv,frame number,int64,1,False
+Malicious,DDOS ICMP.csv,frame length,int64,1,False
+Malicious,DDOS ICMP.csv,Frame Time,str,1,False
+Malicious,DDOS ICMP.csv,Frame Time (Epoch),float64,1,False
+Malicious,DDOS ICMP.csv,Frame Protocols,str,1,False
+Malicious,DDOS ICMP.csv,Ethernet Source,str,1,False
+Malicious,DDOS ICMP.csv,Ethernet Destination,str,1,False
+Malicious,DDOS ICMP.csv,Ethernet Type,str,1,False
+Malicious,DDOS ICMP.csv,IP Source,str,1,False
+Malicious,DDOS ICMP.csv,IP Destination,str,1,False
+Malicious,DDOS ICMP.csv,IP Length,float64,1,False
+Malicious,DDOS ICMP.csv,IP TTL,float64,1,False
+Malicious,DDOS ICMP.csv,IP Flags,str,1,False
+Malicious,DDOS ICMP.csv,IP Fragment Offset,float64,1,False
+Malicious,DDOS ICMP.csv,IP Protocol,str,1,False
+Malicious,DDOS ICMP.csv,IP Version,float64,1,False
+Malicious,DDOS ICMP.csv,IP DSCP Field,str,1,False
+Malicious,DDOS ICMP.csv,IP Checksum,str,1,False
+Malicious,DDOS ICMP.csv,TCP Source Port,float64,1,False
+Malicious,DDOS ICMP.csv,TCP Destination Port,float64,1,False
+Malicious,DDOS ICMP.csv,TCP Length,float64,1,False
+Malicious,DDOS ICMP.csv,TCP Sequence Number,float64,1,False
+Malicious,DDOS ICMP.csv,TCP Acknowledgment Number,float64,1,False
+Malicious,DDOS ICMP.csv,TCP Flags,float64,1,False
+Malicious,DDOS ICMP.csv,TCP SYN Flag,float64,1,False
+Malicious,DDOS ICMP.csv,TCP ACK Flag,float64,1,False
+Malicious,DDOS ICMP.csv,TCP FIN Flag,float64,1,False
+Malicious,DDOS ICMP.csv,TCP RST Flag,float64,1,False
+Malicious,DDOS ICMP.csv,TCP Window Size,float64,1,False
+Malicious,DDOS ICMP.csv,TCP Checksum,float64,1,False
+Malicious,DDOS ICMP.csv,TCP Stream,float64,1,False
+Malicious,DDOS ICMP.csv,UDP Source Port,float64,1,False
+Malicious,DDOS ICMP.csv,UDP Destination Port,float64,1,False
+Malicious,DDOS ICMP.csv,UDP Length,float64,1,False
+Malicious,DDOS ICMP.csv,UDP Checksum,float64,1,False
+Malicious,DDOS ICMP.csv,ICMP Type,float64,1,False
+Malicious,DDOS ICMP.csv,ICMP Checksum,str,1,False
+Malicious,DDOS ICMP.csv,HTTP Request Method,float64,1,False
+Malicious,DDOS ICMP.csv,HTTP Request URI,float64,1,False
+Malicious,DDOS ICMP.csv,HTTP Request Version,float64,1,False
+Malicious,DDOS ICMP.csv,HTTP Full URI,float64,1,False
+Malicious,DDOS ICMP.csv,HTTP Response Code,float64,1,False
+Malicious,DDOS ICMP.csv,HTTP User-Agent,float64,1,False
+Malicious,DDOS ICMP.csv,HTTP Content-Length,float64,1,False
+Malicious,DDOS ICMP.csv,HTTP Content Type,float64,1,False
+Malicious,DDOS ICMP.csv,HTTP Cookie,float64,1,False
+Malicious,DDOS ICMP.csv,HTTP Host,float64,1,False
+Malicious,DDOS ICMP.csv,HTTP Referer,float64,1,False
+Malicious,DDOS ICMP.csv,HTTP Location,float64,1,False
+Malicious,DDOS ICMP.csv,HTTP Authorization,float64,1,False
+Malicious,DDOS ICMP.csv,HTTP Connection,float64,1,False
+Malicious,DDOS ICMP.csv,DNS Query Name,float64,1,False
+Malicious,DDOS ICMP.csv,DNS Query Type,float64,1,False
+Malicious,DDOS ICMP.csv,deltatime,float64,1,False
+Malicious,DDOSRAW.csv,No.,int64,1,False
+Malicious,DDOSRAW.csv,Time,float64,1,False
+Malicious,DDOSRAW.csv,Source,str,1,False
+Malicious,DDOSRAW.csv,Destination,str,1,False
+Malicious,DDOSRAW.csv,Protocol,str,1,False
+Malicious,DDOSRAW.csv,Length,int64,1,False
+Malicious,DDOSRAW.csv,Info,str,1,False
+Malicious,DDOSRAW.csv,frame number,int64,1,False
+Malicious,DDOSRAW.csv,frame length,int64,1,False
+Malicious,DDOSRAW.csv,Frame Time,str,1,False
+Malicious,DDOSRAW.csv,Frame Time (Epoch),float64,1,False
+Malicious,DDOSRAW.csv,Frame Protocols,str,1,False
+Malicious,DDOSRAW.csv,Ethernet Source,str,1,False
+Malicious,DDOSRAW.csv,Ethernet Destination,str,1,False
+Malicious,DDOSRAW.csv,Ethernet Type,str,1,False
+Malicious,DDOSRAW.csv,IP Source,str,1,False
+Malicious,DDOSRAW.csv,IP Destination,str,1,False
+Malicious,DDOSRAW.csv,IP Length,float64 | int64,2,True
+Malicious,DDOSRAW.csv,IP TTL,float64 | int64,2,True
+Malicious,DDOSRAW.csv,IP Flags,str,1,False
+Malicious,DDOSRAW.csv,IP Fragment Offset,float64 | int64,2,True
+Malicious,DDOSRAW.csv,IP Protocol,str,1,False
+Malicious,DDOSRAW.csv,IP Version,float64 | int64,2,True
+Malicious,DDOSRAW.csv,IP DSCP Field,str,1,False
+Malicious,DDOSRAW.csv,IP Checksum,str,1,False
+Malicious,DDOSRAW.csv,TCP Source Port,float64 | int64,2,True
+Malicious,DDOSRAW.csv,TCP Destination Port,float64 | int64,2,True
+Malicious,DDOSRAW.csv,TCP Length,float64 | int64,2,True
+Malicious,DDOSRAW.csv,TCP Sequence Number,float64 | int64,2,True
+Malicious,DDOSRAW.csv,TCP Acknowledgment Number,float64 | int64,2,True
+Malicious,DDOSRAW.csv,TCP Flags,str,1,False
+Malicious,DDOSRAW.csv,TCP SYN Flag,str,1,False
+Malicious,DDOSRAW.csv,TCP ACK Flag,str,1,False
+Malicious,DDOSRAW.csv,TCP FIN Flag,str,1,False
+Malicious,DDOSRAW.csv,TCP RST Flag,str,1,False
+Malicious,DDOSRAW.csv,TCP Window Size,float64 | int64,2,True
+Malicious,DDOSRAW.csv,TCP Checksum,str,1,False
+Malicious,DDOSRAW.csv,TCP Stream,float64 | int64,2,True
+Malicious,DDOSRAW.csv,UDP Source Port,float64,1,False
+Malicious,DDOSRAW.csv,UDP Destination Port,float64,1,False
+Malicious,DDOSRAW.csv,UDP Length,float64,1,False
+Malicious,DDOSRAW.csv,UDP Checksum,float64 | str,2,True
+Malicious,DDOSRAW.csv,ICMP Type,float64,1,False
+Malicious,DDOSRAW.csv,ICMP Checksum,float64,1,False
+Malicious,DDOSRAW.csv,HTTP Request Method,float64,1,False
+Malicious,DDOSRAW.csv,HTTP Request URI,float64,1,False
+Malicious,DDOSRAW.csv,HTTP Request Version,float64,1,False
+Malicious,DDOSRAW.csv,HTTP Full URI,float64,1,False
+Malicious,DDOSRAW.csv,HTTP Response Code,float64,1,False
+Malicious,DDOSRAW.csv,HTTP User-Agent,float64,1,False
+Malicious,DDOSRAW.csv,HTTP Content-Length,float64,1,False
+Malicious,DDOSRAW.csv,HTTP Content Type,float64,1,False
+Malicious,DDOSRAW.csv,HTTP Cookie,float64,1,False
+Malicious,DDOSRAW.csv,HTTP Host,float64,1,False
+Malicious,DDOSRAW.csv,HTTP Referer,float64,1,False
+Malicious,DDOSRAW.csv,HTTP Location,float64,1,False
+Malicious,DDOSRAW.csv,HTTP Authorization,float64,1,False
+Malicious,DDOSRAW.csv,HTTP Connection,float64,1,False
+Malicious,DDOSRAW.csv,DNS Query Name,float64 | str,2,True
+Malicious,DDOSRAW.csv,DNS Query Type,float64 | str,2,True
+Malicious,DDOSRAW.csv,deltatime,float64,1,False
+Malicious,3.csv,No.,int64,1,False
+Malicious,3.csv,Time,float64,1,False
+Malicious,3.csv,Source,str,1,False
+Malicious,3.csv,Destination,str,1,False
+Malicious,3.csv,Protocol,str,1,False
+Malicious,3.csv,Length,int64,1,False
+Malicious,3.csv,Info,str,1,False
+Malicious,3.csv,frame number,int64,1,False
+Malicious,3.csv,frame length,int64,1,False
+Malicious,3.csv,Frame Time,str,1,False
+Malicious,3.csv,Frame Time (Epoch),float64,1,False
+Malicious,3.csv,Frame Protocols,str,1,False
+Malicious,3.csv,Ethernet Source,str,1,False
+Malicious,3.csv,Ethernet Destination,str,1,False
+Malicious,3.csv,Ethernet Type,str,1,False
+Malicious,3.csv,IP Source,str,1,False
+Malicious,3.csv,IP Destination,str,1,False
+Malicious,3.csv,IP Length,str,1,False
+Malicious,3.csv,IP TTL,str,1,False
+Malicious,3.csv,IP Flags,str,1,False
+Malicious,3.csv,IP Fragment Offset,str,1,False
+Malicious,3.csv,IP Protocol,str,1,False
+Malicious,3.csv,IP Version,str,1,False
+Malicious,3.csv,IP DSCP Field,str,1,False
+Malicious,3.csv,IP Checksum,str,1,False
+Malicious,3.csv,TCP Source Port,float64,1,False
+Malicious,3.csv,TCP Destination Port,float64,1,False
+Malicious,3.csv,TCP Length,float64,1,False
+Malicious,3.csv,TCP Sequence Number,float64,1,False
+Malicious,3.csv,TCP Acknowledgment Number,float64,1,False
+Malicious,3.csv,TCP Flags,float64,1,False
+Malicious,3.csv,TCP SYN Flag,float64,1,False
+Malicious,3.csv,TCP ACK Flag,float64,1,False
+Malicious,3.csv,TCP FIN Flag,float64,1,False
+Malicious,3.csv,TCP RST Flag,float64,1,False
+Malicious,3.csv,TCP Window Size,float64,1,False
+Malicious,3.csv,TCP Checksum,float64,1,False
+Malicious,3.csv,TCP Stream,float64,1,False
+Malicious,3.csv,UDP Source Port,int64,1,False
+Malicious,3.csv,UDP Destination Port,int64,1,False
+Malicious,3.csv,UDP Length,int64,1,False
+Malicious,3.csv,UDP Checksum,str,1,False
+Malicious,3.csv,ICMP Type,float64,1,False
+Malicious,3.csv,ICMP Checksum,str,1,False
+Malicious,3.csv,HTTP Request Method,float64,1,False
+Malicious,3.csv,HTTP Request URI,float64,1,False
+Malicious,3.csv,HTTP Request Version,float64,1,False
+Malicious,3.csv,HTTP Full URI,float64,1,False
+Malicious,3.csv,HTTP Response Code,float64,1,False
+Malicious,3.csv,HTTP User-Agent,float64,1,False
+Malicious,3.csv,HTTP Content-Length,float64,1,False
+Malicious,3.csv,HTTP Content Type,float64,1,False
+Malicious,3.csv,HTTP Cookie,float64,1,False
+Malicious,3.csv,HTTP Host,float64,1,False
+Malicious,3.csv,HTTP Referer,float64,1,False
+Malicious,3.csv,HTTP Location,float64,1,False
+Malicious,3.csv,HTTP Authorization,float64,1,False
+Malicious,3.csv,HTTP Connection,float64,1,False
+Malicious,3.csv,DNS Query Name,float64,1,False
+Malicious,3.csv,DNS Query Type,float64,1,False
+Malicious,DOS_csvvvv.csv,No.,int64,1,False
+Malicious,DOS_csvvvv.csv,Time,float64,1,False
+Malicious,DOS_csvvvv.csv,Source,str,1,False
+Malicious,DOS_csvvvv.csv,Destination,str,1,False
+Malicious,DOS_csvvvv.csv,Protocol,str,1,False
+Malicious,DOS_csvvvv.csv,Length,int64,1,False
+Malicious,DOS_csvvvv.csv,Info,str,1,False
+Malicious,DOS_csvvvv.csv,frame length,int64,1,False
+Malicious,DOS_csvvvv.csv,Frame Time,str,1,False
+Malicious,DOS_csvvvv.csv,Frame Time (Epoch),float64,1,False
+Malicious,DOS_csvvvv.csv,Frame Protocols,str,1,False
+Malicious,DOS_csvvvv.csv,Ethernet Source,str,1,False
+Malicious,DOS_csvvvv.csv,Ethernet Destination,str,1,False
+Malicious,DOS_csvvvv.csv,Ethernet Type,str,1,False
+Malicious,DOS_csvvvv.csv,IP Source,str,1,False
+Malicious,DOS_csvvvv.csv,IP Destination,str,1,False
+Malicious,DOS_csvvvv.csv,IP Length,float64 | int64,2,True
+Malicious,DOS_csvvvv.csv,IP TTL,float64 | int64,2,True
+Malicious,DOS_csvvvv.csv,IP Flags,str,1,False
+Malicious,DOS_csvvvv.csv,IP Fragment Offset,float64 | int64,2,True
+Malicious,DOS_csvvvv.csv,IP Protocol,str,1,False
+Malicious,DOS_csvvvv.csv,IP Version,float64 | int64,2,True
+Malicious,DOS_csvvvv.csv,IP DSCP Field,str,1,False
+Malicious,DOS_csvvvv.csv,IP Checksum,str,1,False
+Malicious,DOS_csvvvv.csv,TCP Source Port,float64,1,False
+Malicious,DOS_csvvvv.csv,TCP Destination Port,float64,1,False
+Malicious,DOS_csvvvv.csv,TCP Length,float64,1,False
+Malicious,DOS_csvvvv.csv,TCP Sequence Number,float64,1,False
+Malicious,DOS_csvvvv.csv,TCP Acknowledgment Number,float64,1,False
+Malicious,DOS_csvvvv.csv,TCP Flags,str,1,False
+Malicious,DOS_csvvvv.csv,TCP SYN Flag,str,1,False
+Malicious,DOS_csvvvv.csv,TCP ACK Flag,str,1,False
+Malicious,DOS_csvvvv.csv,TCP FIN Flag,str,1,False
+Malicious,DOS_csvvvv.csv,TCP RST Flag,str,1,False
+Malicious,DOS_csvvvv.csv,TCP Window Size,float64,1,False
+Malicious,DOS_csvvvv.csv,TCP Checksum,str,1,False
+Malicious,DOS_csvvvv.csv,TCP Stream,float64,1,False
+Malicious,DOS_csvvvv.csv,UDP Source Port,float64,1,False
+Malicious,DOS_csvvvv.csv,UDP Destination Port,float64,1,False
+Malicious,DOS_csvvvv.csv,UDP Length,float64,1,False
+Malicious,DOS_csvvvv.csv,UDP Checksum,str,1,False
+Malicious,DOS_csvvvv.csv,ICMP Type,float64,1,False
+Malicious,DOS_csvvvv.csv,ICMP Checksum,float64 | str,2,True
+Malicious,DOS_csvvvv.csv,HTTP Request Method,str,1,False
+Malicious,DOS_csvvvv.csv,HTTP Request URI,str,1,False
+Malicious,DOS_csvvvv.csv,HTTP Request Version,str,1,False
+Malicious,DOS_csvvvv.csv,HTTP Full URI,str,1,False
+Malicious,DOS_csvvvv.csv,HTTP Response Code,float64,1,False
+Malicious,DOS_csvvvv.csv,HTTP User-Agent,str,1,False
+Malicious,DOS_csvvvv.csv,HTTP Content-Length,float64,1,False
+Malicious,DOS_csvvvv.csv,HTTP Content Type,str,1,False
+Malicious,DOS_csvvvv.csv,HTTP Cookie,float64,1,False
+Malicious,DOS_csvvvv.csv,HTTP Host,str,1,False
+Malicious,DOS_csvvvv.csv,HTTP Referer,str,1,False
+Malicious,DOS_csvvvv.csv,HTTP Location,float64,1,False
+Malicious,DOS_csvvvv.csv,HTTP Authorization,float64,1,False
+Malicious,DOS_csvvvv.csv,HTTP Connection,str,1,False
+Malicious,DOS_csvvvv.csv,DNS Query Name,str,1,False
+Malicious,DOS_csvvvv.csv,DNS Query Type,str,1,False
+Malicious,5.csv,No.,int64,1,False
+Malicious,5.csv,Time,float64,1,False
+Malicious,5.csv,Source,str,1,False
+Malicious,5.csv,Destination,str,1,False
+Malicious,5.csv,Protocol,str,1,False
+Malicious,5.csv,Length,int64,1,False
+Malicious,5.csv,Info,str,1,False
+Malicious,5.csv,frame number,int64,1,False
+Malicious,5.csv,frame length,int64,1,False
+Malicious,5.csv,Frame Time,str,1,False
+Malicious,5.csv,Frame Time (Epoch),int64,1,False
+Malicious,5.csv,Frame Protocols,str,1,False
+Malicious,5.csv,Ethernet Source,str,1,False
+Malicious,5.csv,Ethernet Destination,str,1,False
+Malicious,5.csv,Ethernet Type,str,1,False
+Malicious,5.csv,IP Source,str,1,False
+Malicious,5.csv,IP Destination,str,1,False
+Malicious,5.csv,IP Length,int64 | object,2,True
+Malicious,5.csv,IP TTL,int64 | object,2,True
+Malicious,5.csv,IP Flags,str,1,False
+Malicious,5.csv,IP Fragment Offset,int64 | object,2,True
+Malicious,5.csv,IP Protocol,str,1,False
+Malicious,5.csv,IP Version,int64 | object,2,True
+Malicious,5.csv,IP DSCP Field,str,1,False
+Malicious,5.csv,IP Checksum,str,1,False
+Malicious,5.csv,TCP Source Port,float64 | int64,2,True
+Malicious,5.csv,TCP Destination Port,float64 | int64,2,True
+Malicious,5.csv,TCP Length,float64 | int64,2,True
+Malicious,5.csv,TCP Sequence Number,float64 | int64,2,True
+Malicious,5.csv,TCP Acknowledgment Number,float64 | int64,2,True
+Malicious,5.csv,TCP Flags,str,1,False
+Malicious,5.csv,TCP SYN Flag,str,1,False
+Malicious,5.csv,TCP ACK Flag,str,1,False
+Malicious,5.csv,TCP FIN Flag,str,1,False
+Malicious,5.csv,TCP RST Flag,str,1,False
+Malicious,5.csv,TCP Window Size,float64 | int64,2,True
+Malicious,5.csv,TCP Checksum,str,1,False
+Malicious,5.csv,TCP Stream,float64 | int64,2,True
+Malicious,5.csv,UDP Source Port,float64,1,False
+Malicious,5.csv,UDP Destination Port,float64,1,False
+Malicious,5.csv,UDP Length,float64,1,False
+Malicious,5.csv,UDP Checksum,float64 | str,2,True
+Malicious,5.csv,ICMP Type,float64,1,False
+Malicious,5.csv,ICMP Checksum,float64 | str,2,True
+Malicious,5.csv,HTTP Request Method,float64 | str,2,True
+Malicious,5.csv,HTTP Request URI,float64 | str,2,True
+Malicious,5.csv,HTTP Request Version,float64 | str,2,True
+Malicious,5.csv,HTTP Full URI,float64 | str,2,True
+Malicious,5.csv,HTTP Response Code,float64,1,False
+Malicious,5.csv,HTTP User-Agent,float64 | str,2,True
+Malicious,5.csv,HTTP Content-Length,float64,1,False
+Malicious,5.csv,HTTP Content Type,float64 | str,2,True
+Malicious,5.csv,HTTP Cookie,float64,1,False
+Malicious,5.csv,HTTP Host,float64 | str,2,True
+Malicious,5.csv,HTTP Referer,float64,1,False
+Malicious,5.csv,HTTP Location,float64,1,False
+Malicious,5.csv,HTTP Authorization,float64,1,False
+Malicious,5.csv,HTTP Connection,float64 | str,2,True
+Malicious,5.csv,DNS Query Name,float64 | str,2,True
+Malicious,5.csv,DNS Query Type,float64 | str,2,True
+Malicious,5.csv,label,str,1,False
+Malicious,FTP_EXP1.csv,No.,int64,1,False
+Malicious,FTP_EXP1.csv,Time,float64,1,False
+Malicious,FTP_EXP1.csv,Source,str,1,False
+Malicious,FTP_EXP1.csv,Destination,str,1,False
+Malicious,FTP_EXP1.csv,Protocol,str,1,False
+Malicious,FTP_EXP1.csv,Length,int64,1,False
+Malicious,FTP_EXP1.csv,Info,str,1,False
+Malicious,FTP_EXP1.csv,frame number,int64,1,False
+Malicious,FTP_EXP1.csv,frame length,int64,1,False
+Malicious,FTP_EXP1.csv,Frame Time,str,1,False
+Malicious,FTP_EXP1.csv,Frame Time (Epoch),float64,1,False
+Malicious,FTP_EXP1.csv,Frame Protocols,str,1,False
+Malicious,FTP_EXP1.csv,Ethernet Source,str,1,False
+Malicious,FTP_EXP1.csv,Ethernet Destination,str,1,False
+Malicious,FTP_EXP1.csv,Ethernet Type,str,1,False
+Malicious,FTP_EXP1.csv,IP Source,str,1,False
+Malicious,FTP_EXP1.csv,IP Destination,str,1,False
+Malicious,FTP_EXP1.csv,IP Length,int64,1,False
+Malicious,FTP_EXP1.csv,IP TTL,int64,1,False
+Malicious,FTP_EXP1.csv,IP Flags,str,1,False
+Malicious,FTP_EXP1.csv,IP Fragment Offset,int64,1,False
+Malicious,FTP_EXP1.csv,IP Protocol,str,1,False
+Malicious,FTP_EXP1.csv,IP Version,int64,1,False
+Malicious,FTP_EXP1.csv,IP DSCP Field,str,1,False
+Malicious,FTP_EXP1.csv,IP Checksum,str,1,False
+Malicious,FTP_EXP1.csv,TCP Source Port,float64,1,False
+Malicious,FTP_EXP1.csv,TCP Destination Port,float64,1,False
+Malicious,FTP_EXP1.csv,TCP Length,float64,1,False
+Malicious,FTP_EXP1.csv,TCP Sequence Number,float64,1,False
+Malicious,FTP_EXP1.csv,TCP Acknowledgment Number,float64,1,False
+Malicious,FTP_EXP1.csv,TCP Flags,str,1,False
+Malicious,FTP_EXP1.csv,TCP SYN Flag,str,1,False
+Malicious,FTP_EXP1.csv,TCP ACK Flag,str,1,False
+Malicious,FTP_EXP1.csv,TCP FIN Flag,str,1,False
+Malicious,FTP_EXP1.csv,TCP RST Flag,str,1,False
+Malicious,FTP_EXP1.csv,TCP Window Size,float64,1,False
+Malicious,FTP_EXP1.csv,TCP Checksum,str,1,False
+Malicious,FTP_EXP1.csv,TCP Stream,float64,1,False
+Malicious,FTP_EXP1.csv,UDP Source Port,float64,1,False
+Malicious,FTP_EXP1.csv,UDP Destination Port,float64,1,False
+Malicious,FTP_EXP1.csv,UDP Length,float64,1,False
+Malicious,FTP_EXP1.csv,UDP Checksum,str,1,False
+Malicious,FTP_EXP1.csv,ICMP Type,float64,1,False
+Malicious,FTP_EXP1.csv,ICMP Checksum,float64,1,False
+Malicious,FTP_EXP1.csv,HTTP Request Method,float64,1,False
+Malicious,FTP_EXP1.csv,HTTP Request URI,float64,1,False
+Malicious,FTP_EXP1.csv,HTTP Request Version,float64,1,False
+Malicious,FTP_EXP1.csv,HTTP Full URI,float64,1,False
+Malicious,FTP_EXP1.csv,HTTP Response Code,float64,1,False
+Malicious,FTP_EXP1.csv,HTTP User-Agent,float64,1,False
+Malicious,FTP_EXP1.csv,HTTP Content-Length,float64,1,False
+Malicious,FTP_EXP1.csv,HTTP Content Type,float64,1,False
+Malicious,FTP_EXP1.csv,HTTP Cookie,float64,1,False
+Malicious,FTP_EXP1.csv,HTTP Host,float64,1,False
+Malicious,FTP_EXP1.csv,HTTP Referer,float64,1,False
+Malicious,FTP_EXP1.csv,HTTP Location,float64,1,False
+Malicious,FTP_EXP1.csv,HTTP Authorization,float64,1,False
+Malicious,FTP_EXP1.csv,HTTP Connection,float64,1,False
+Malicious,FTP_EXP1.csv,DNS Query Name,float64,1,False
+Malicious,FTP_EXP1.csv,DNS Query Type,float64,1,False
+Malicious,FTP_EXP1.csv,deltatime,float64,1,False
+Malicious,10.csv,No.,int64,1,False
+Malicious,10.csv,Time,float64,1,False
+Malicious,10.csv,Source,str,1,False
+Malicious,10.csv,Destination,str,1,False
+Malicious,10.csv,Protocol,str,1,False
+Malicious,10.csv,Length,int64,1,False
+Malicious,10.csv,Info,str,1,False
+Malicious,10.csv,frame number,int64,1,False
+Malicious,10.csv,frame length,int64,1,False
+Malicious,10.csv,Frame Time,str,1,False
+Malicious,10.csv,Frame Time (Epoch),float64,1,False
+Malicious,10.csv,Frame Protocols,str,1,False
+Malicious,10.csv,Ethernet Source,str,1,False
+Malicious,10.csv,Ethernet Destination,str,1,False
+Malicious,10.csv,Ethernet Type,str,1,False
+Malicious,10.csv,IP Source,str,1,False
+Malicious,10.csv,IP Destination,str,1,False
+Malicious,10.csv,IP Length,float64,1,False
+Malicious,10.csv,IP TTL,float64,1,False
+Malicious,10.csv,IP Flags,str,1,False
+Malicious,10.csv,IP Fragment Offset,float64,1,False
+Malicious,10.csv,IP Protocol,str,1,False
+Malicious,10.csv,IP Version,float64,1,False
+Malicious,10.csv,IP DSCP Field,str,1,False
+Malicious,10.csv,IP Checksum,str,1,False
+Malicious,10.csv,TCP Source Port,float64,1,False
+Malicious,10.csv,TCP Destination Port,float64,1,False
+Malicious,10.csv,TCP Length,float64,1,False
+Malicious,10.csv,TCP Sequence Number,float64,1,False
+Malicious,10.csv,TCP Acknowledgment Number,float64,1,False
+Malicious,10.csv,TCP Flags,str,1,False
+Malicious,10.csv,TCP SYN Flag,str,1,False
+Malicious,10.csv,TCP ACK Flag,str,1,False
+Malicious,10.csv,TCP FIN Flag,str,1,False
+Malicious,10.csv,TCP RST Flag,str,1,False
+Malicious,10.csv,TCP Window Size,float64,1,False
+Malicious,10.csv,TCP Checksum,str,1,False
+Malicious,10.csv,TCP Stream,float64,1,False
+Malicious,10.csv,UDP Source Port,float64,1,False
+Malicious,10.csv,UDP Destination Port,float64,1,False
+Malicious,10.csv,UDP Length,float64,1,False
+Malicious,10.csv,UDP Checksum,str,1,False
+Malicious,10.csv,ICMP Type,float64,1,False
+Malicious,10.csv,ICMP Checksum,float64,1,False
+Malicious,10.csv,HTTP Request Method,float64 | str,2,True
+Malicious,10.csv,HTTP Request URI,float64 | str,2,True
+Malicious,10.csv,HTTP Request Version,float64 | str,2,True
+Malicious,10.csv,HTTP Full URI,float64 | str,2,True
+Malicious,10.csv,HTTP Response Code,float64,1,False
+Malicious,10.csv,HTTP User-Agent,float64 | str,2,True
+Malicious,10.csv,HTTP Content-Length,float64,1,False
+Malicious,10.csv,HTTP Content Type,float64 | str,2,True
+Malicious,10.csv,HTTP Cookie,float64,1,False
+Malicious,10.csv,HTTP Host,float64 | str,2,True
+Malicious,10.csv,HTTP Referer,float64,1,False
+Malicious,10.csv,HTTP Location,float64,1,False
+Malicious,10.csv,HTTP Authorization,float64,1,False
+Malicious,10.csv,HTTP Connection,float64 | str,2,True
+Malicious,10.csv,DNS Query Name,str,1,False
+Malicious,10.csv,DNS Query Type,str,1,False
+Malicious,Fuzzing.csv,No.,int64,1,False
+Malicious,Fuzzing.csv,Time,float64,1,False
+Malicious,Fuzzing.csv,Source,str,1,False
+Malicious,Fuzzing.csv,Destination,str,1,False
+Malicious,Fuzzing.csv,Protocol,str,1,False
+Malicious,Fuzzing.csv,Length,int64,1,False
+Malicious,Fuzzing.csv,Info,str,1,False
+Malicious,Fuzzing.csv,frame number,int64,1,False
+Malicious,Fuzzing.csv,frame length,int64,1,False
+Malicious,Fuzzing.csv,Frame Time,str,1,False
+Malicious,Fuzzing.csv,Frame Time (Epoch),int64,1,False
+Malicious,Fuzzing.csv,Frame Protocols,str,1,False
+Malicious,Fuzzing.csv,Ethernet Source,str,1,False
+Malicious,Fuzzing.csv,Ethernet Destination,str,1,False
+Malicious,Fuzzing.csv,Ethernet Type,str,1,False
+Malicious,Fuzzing.csv,IP Source,str,1,False
+Malicious,Fuzzing.csv,IP Destination,str,1,False
+Malicious,Fuzzing.csv,IP Length,int64,1,False
+Malicious,Fuzzing.csv,IP TTL,int64,1,False
+Malicious,Fuzzing.csv,IP Flags,str,1,False
+Malicious,Fuzzing.csv,IP Fragment Offset,int64,1,False
+Malicious,Fuzzing.csv,IP Protocol,str,1,False
+Malicious,Fuzzing.csv,IP Version,int64,1,False
+Malicious,Fuzzing.csv,IP DSCP Field,str,1,False
+Malicious,Fuzzing.csv,IP Checksum,str,1,False
+Malicious,Fuzzing.csv,TCP Source Port,float64 | int64,2,True
+Malicious,Fuzzing.csv,TCP Destination Port,float64 | int64,2,True
+Malicious,Fuzzing.csv,TCP Length,float64 | int64,2,True
+Malicious,Fuzzing.csv,TCP Sequence Number,float64 | int64,2,True
+Malicious,Fuzzing.csv,TCP Acknowledgment Number,float64 | int64,2,True
+Malicious,Fuzzing.csv,TCP Flags,str,1,False
+Malicious,Fuzzing.csv,TCP SYN Flag,str,1,False
+Malicious,Fuzzing.csv,TCP ACK Flag,str,1,False
+Malicious,Fuzzing.csv,TCP FIN Flag,str,1,False
+Malicious,Fuzzing.csv,TCP RST Flag,str,1,False
+Malicious,Fuzzing.csv,TCP Window Size,float64 | int64,2,True
+Malicious,Fuzzing.csv,TCP Checksum,str,1,False
+Malicious,Fuzzing.csv,TCP Stream,float64 | int64,2,True
+Malicious,Fuzzing.csv,UDP Source Port,float64,1,False
+Malicious,Fuzzing.csv,UDP Destination Port,float64,1,False
+Malicious,Fuzzing.csv,UDP Length,float64,1,False
+Malicious,Fuzzing.csv,UDP Checksum,float64 | str,2,True
+Malicious,Fuzzing.csv,ICMP Type,float64,1,False
+Malicious,Fuzzing.csv,ICMP Checksum,float64,1,False
+Malicious,Fuzzing.csv,HTTP Request Method,str,1,False
+Malicious,Fuzzing.csv,HTTP Request URI,str,1,False
+Malicious,Fuzzing.csv,HTTP Request Version,str,1,False
+Malicious,Fuzzing.csv,HTTP Full URI,str,1,False
+Malicious,Fuzzing.csv,HTTP Response Code,float64,1,False
+Malicious,Fuzzing.csv,HTTP User-Agent,str,1,False
+Malicious,Fuzzing.csv,HTTP Content-Length,float64,1,False
+Malicious,Fuzzing.csv,HTTP Content Type,str,1,False
+Malicious,Fuzzing.csv,HTTP Cookie,float64 | str,2,True
+Malicious,Fuzzing.csv,HTTP Host,str,1,False
+Malicious,Fuzzing.csv,HTTP Referer,float64,1,False
+Malicious,Fuzzing.csv,HTTP Location,str,1,False
+Malicious,Fuzzing.csv,HTTP Authorization,float64,1,False
+Malicious,Fuzzing.csv,HTTP Connection,str,1,False
+Malicious,Fuzzing.csv,DNS Query Name,float64,1,False
+Malicious,Fuzzing.csv,DNS Query Type,float64,1,False
+Malicious,Fuzzing.csv,label,str,1,False
+Malicious,ICMP-Flood.csv,No.,int64,1,False
+Malicious,ICMP-Flood.csv,Time,float64,1,False
+Malicious,ICMP-Flood.csv,Source,str,1,False
+Malicious,ICMP-Flood.csv,Destination,str,1,False
+Malicious,ICMP-Flood.csv,Protocol,str,1,False
+Malicious,ICMP-Flood.csv,Length,int64,1,False
+Malicious,ICMP-Flood.csv,Info,str,1,False
+Malicious,ICMP-Flood.csv,frame number,int64,1,False
+Malicious,ICMP-Flood.csv,frame length,int64,1,False
+Malicious,ICMP-Flood.csv,Frame Time,str,1,False
+Malicious,ICMP-Flood.csv,Frame Time (Epoch),float64,1,False
+Malicious,ICMP-Flood.csv,Frame Protocols,str,1,False
+Malicious,ICMP-Flood.csv,Ethernet Source,str,1,False
+Malicious,ICMP-Flood.csv,Ethernet Destination,str,1,False
+Malicious,ICMP-Flood.csv,Ethernet Type,str,1,False
+Malicious,ICMP-Flood.csv,IP Source,str,1,False
+Malicious,ICMP-Flood.csv,IP Destination,str,1,False
+Malicious,ICMP-Flood.csv,IP Length,float64 | int64,2,True
+Malicious,ICMP-Flood.csv,IP TTL,float64 | int64,2,True
+Malicious,ICMP-Flood.csv,IP Flags,str,1,False
+Malicious,ICMP-Flood.csv,IP Fragment Offset,float64 | int64,2,True
+Malicious,ICMP-Flood.csv,IP Protocol,str,1,False
+Malicious,ICMP-Flood.csv,IP Version,float64 | int64,2,True
+Malicious,ICMP-Flood.csv,IP DSCP Field,str,1,False
+Malicious,ICMP-Flood.csv,IP Checksum,str,1,False
+Malicious,ICMP-Flood.csv,TCP Source Port,float64,1,False
+Malicious,ICMP-Flood.csv,TCP Destination Port,float64,1,False
+Malicious,ICMP-Flood.csv,TCP Length,float64,1,False
+Malicious,ICMP-Flood.csv,TCP Sequence Number,float64,1,False
+Malicious,ICMP-Flood.csv,TCP Acknowledgment Number,float64,1,False
+Malicious,ICMP-Flood.csv,TCP Flags,float64,1,False
+Malicious,ICMP-Flood.csv,TCP SYN Flag,float64,1,False
+Malicious,ICMP-Flood.csv,TCP ACK Flag,float64,1,False
+Malicious,ICMP-Flood.csv,TCP FIN Flag,float64,1,False
+Malicious,ICMP-Flood.csv,TCP RST Flag,float64,1,False
+Malicious,ICMP-Flood.csv,TCP Window Size,float64,1,False
+Malicious,ICMP-Flood.csv,TCP Checksum,float64,1,False
+Malicious,ICMP-Flood.csv,TCP Stream,float64,1,False
+Malicious,ICMP-Flood.csv,UDP Source Port,float64,1,False
+Malicious,ICMP-Flood.csv,UDP Destination Port,float64,1,False
+Malicious,ICMP-Flood.csv,UDP Length,float64,1,False
+Malicious,ICMP-Flood.csv,UDP Checksum,float64,1,False
+Malicious,ICMP-Flood.csv,ICMP Type,float64 | int64,2,True
+Malicious,ICMP-Flood.csv,ICMP Checksum,str,1,False
+Malicious,ICMP-Flood.csv,HTTP Request Method,float64,1,False
+Malicious,ICMP-Flood.csv,HTTP Request URI,float64,1,False
+Malicious,ICMP-Flood.csv,HTTP Request Version,float64,1,False
+Malicious,ICMP-Flood.csv,HTTP Full URI,float64,1,False
+Malicious,ICMP-Flood.csv,HTTP Response Code,float64,1,False
+Malicious,ICMP-Flood.csv,HTTP User-Agent,float64,1,False
+Malicious,ICMP-Flood.csv,HTTP Content-Length,float64,1,False
+Malicious,ICMP-Flood.csv,HTTP Content Type,float64,1,False
+Malicious,ICMP-Flood.csv,HTTP Cookie,float64,1,False
+Malicious,ICMP-Flood.csv,HTTP Host,float64,1,False
+Malicious,ICMP-Flood.csv,HTTP Referer,float64,1,False
+Malicious,ICMP-Flood.csv,HTTP Location,float64,1,False
+Malicious,ICMP-Flood.csv,HTTP Authorization,float64,1,False
+Malicious,ICMP-Flood.csv,HTTP Connection,float64,1,False
+Malicious,ICMP-Flood.csv,DNS Query Name,float64,1,False
+Malicious,ICMP-Flood.csv,DNS Query Type,float64,1,False
+Malicious,6.csv,No.,int64,1,False
+Malicious,6.csv,Time,float64,1,False
+Malicious,6.csv,Source,str,1,False
+Malicious,6.csv,Destination,str,1,False
+Malicious,6.csv,Protocol,str,1,False
+Malicious,6.csv,Length,int64,1,False
+Malicious,6.csv,Info,str,1,False
+Malicious,6.csv,frame number,int64,1,False
+Malicious,6.csv,frame length,int64,1,False
+Malicious,6.csv,Frame Time,str,1,False
+Malicious,6.csv,Frame Time (Epoch),float64,1,False
+Malicious,6.csv,Frame Protocols,str,1,False
+Malicious,6.csv,Ethernet Source,str,1,False
+Malicious,6.csv,Ethernet Destination,str,1,False
+Malicious,6.csv,Ethernet Type,str,1,False
+Malicious,6.csv,IP Source,str,1,False
+Malicious,6.csv,IP Destination,str,1,False
+Malicious,6.csv,IP Length,object | str,2,True
+Malicious,6.csv,IP TTL,object | str,2,True
+Malicious,6.csv,IP Flags,str,1,False
+Malicious,6.csv,IP Fragment Offset,object | str,2,True
+Malicious,6.csv,IP Protocol,str,1,False
+Malicious,6.csv,IP Version,object | str,2,True
+Malicious,6.csv,IP DSCP Field,str,1,False
+Malicious,6.csv,IP Checksum,str,1,False
+Malicious,6.csv,TCP Source Port,float64,1,False
+Malicious,6.csv,TCP Destination Port,float64,1,False
+Malicious,6.csv,TCP Length,float64,1,False
+Malicious,6.csv,TCP Sequence Number,float64,1,False
+Malicious,6.csv,TCP Acknowledgment Number,float64,1,False
+Malicious,6.csv,TCP Flags,str,1,False
+Malicious,6.csv,TCP SYN Flag,str,1,False
+Malicious,6.csv,TCP ACK Flag,str,1,False
+Malicious,6.csv,TCP FIN Flag,str,1,False
+Malicious,6.csv,TCP RST Flag,str,1,False
+Malicious,6.csv,TCP Window Size,float64,1,False
+Malicious,6.csv,TCP Checksum,str,1,False
+Malicious,6.csv,TCP Stream,float64,1,False
+Malicious,6.csv,UDP Source Port,float64,1,False
+Malicious,6.csv,UDP Destination Port,float64,1,False
+Malicious,6.csv,UDP Length,float64,1,False
+Malicious,6.csv,UDP Checksum,str,1,False
+Malicious,6.csv,ICMP Type,float64,1,False
+Malicious,6.csv,ICMP Checksum,str,1,False
+Malicious,6.csv,HTTP Request Method,str,1,False
+Malicious,6.csv,HTTP Request URI,str,1,False
+Malicious,6.csv,HTTP Request Version,str,1,False
+Malicious,6.csv,HTTP Full URI,str,1,False
+Malicious,6.csv,HTTP Response Code,object | str,2,True
+Malicious,6.csv,HTTP User-Agent,str,1,False
+Malicious,6.csv,HTTP Content-Length,object | str,2,True
+Malicious,6.csv,HTTP Content Type,str,1,False
+Malicious,6.csv,HTTP Cookie,float64,1,False
+Malicious,6.csv,HTTP Host,str,1,False
+Malicious,6.csv,HTTP Referer,float64,1,False
+Malicious,6.csv,HTTP Location,float64,1,False
+Malicious,6.csv,HTTP Authorization,float64,1,False
+Malicious,6.csv,HTTP Connection,str,1,False
+Malicious,6.csv,DNS Query Name,str,1,False
+Malicious,6.csv,DNS Query Type,str,1,False
+Malicious,7.csv,No.,int64,1,False
+Malicious,7.csv,Time,float64,1,False
+Malicious,7.csv,Source,str,1,False
+Malicious,7.csv,Destination,str,1,False
+Malicious,7.csv,Protocol,str,1,False
+Malicious,7.csv,Length,int64,1,False
+Malicious,7.csv,Info,str,1,False
+Malicious,7.csv,frame number,int64,1,False
+Malicious,7.csv,frame length,int64,1,False
+Malicious,7.csv,Frame Time,str,1,False
+Malicious,7.csv,Frame Time (Epoch),float64,1,False
+Malicious,7.csv,Frame Protocols,str,1,False
+Malicious,7.csv,Ethernet Source,str,1,False
+Malicious,7.csv,Ethernet Destination,str,1,False
+Malicious,7.csv,Ethernet Type,str,1,False
+Malicious,7.csv,IP Source,str,1,False
+Malicious,7.csv,IP Destination,str,1,False
+Malicious,7.csv,IP Length,int64,1,False
+Malicious,7.csv,IP TTL,int64,1,False
+Malicious,7.csv,IP Flags,str,1,False
+Malicious,7.csv,IP Fragment Offset,int64,1,False
+Malicious,7.csv,IP Protocol,str,1,False
+Malicious,7.csv,IP Version,int64,1,False
+Malicious,7.csv,IP DSCP Field,str,1,False
+Malicious,7.csv,IP Checksum,str,1,False
+Malicious,7.csv,TCP Source Port,float64 | int64,2,True
+Malicious,7.csv,TCP Destination Port,float64 | int64,2,True
+Malicious,7.csv,TCP Length,float64 | int64,2,True
+Malicious,7.csv,TCP Sequence Number,float64 | int64,2,True
+Malicious,7.csv,TCP Acknowledgment Number,float64 | int64,2,True
+Malicious,7.csv,TCP Flags,str,1,False
+Malicious,7.csv,TCP SYN Flag,str,1,False
+Malicious,7.csv,TCP ACK Flag,str,1,False
+Malicious,7.csv,TCP FIN Flag,str,1,False
+Malicious,7.csv,TCP RST Flag,str,1,False
+Malicious,7.csv,TCP Window Size,float64 | int64,2,True
+Malicious,7.csv,TCP Checksum,str,1,False
+Malicious,7.csv,TCP Stream,float64 | int64,2,True
+Malicious,7.csv,UDP Source Port,float64,1,False
+Malicious,7.csv,UDP Destination Port,float64,1,False
+Malicious,7.csv,UDP Length,float64,1,False
+Malicious,7.csv,UDP Checksum,float64 | str,2,True
+Malicious,7.csv,ICMP Type,float64,1,False
+Malicious,7.csv,ICMP Checksum,float64,1,False
+Malicious,7.csv,HTTP Request Method,str,1,False
+Malicious,7.csv,HTTP Request URI,str,1,False
+Malicious,7.csv,HTTP Request Version,str,1,False
+Malicious,7.csv,HTTP Full URI,str,1,False
+Malicious,7.csv,HTTP Response Code,float64,1,False
+Malicious,7.csv,HTTP User-Agent,str,1,False
+Malicious,7.csv,HTTP Content-Length,float64,1,False
+Malicious,7.csv,HTTP Content Type,str,1,False
+Malicious,7.csv,HTTP Cookie,float64 | str,2,True
+Malicious,7.csv,HTTP Host,str,1,False
+Malicious,7.csv,HTTP Referer,float64 | str,2,True
+Malicious,7.csv,HTTP Location,float64 | str,2,True
+Malicious,7.csv,HTTP Authorization,float64,1,False
+Malicious,7.csv,HTTP Connection,float64 | str,2,True
+Malicious,7.csv,DNS Query Name,float64 | str,2,True
+Malicious,7.csv,DNS Query Type,float64 | str,2,True
+Malicious,SQL Injection.csv,No.,int64,1,False
+Malicious,SQL Injection.csv,Time,float64,1,False
+Malicious,SQL Injection.csv,Source,str,1,False
+Malicious,SQL Injection.csv,Destination,str,1,False
+Malicious,SQL Injection.csv,Protocol,str,1,False
+Malicious,SQL Injection.csv,Length,int64,1,False
+Malicious,SQL Injection.csv,Info,str,1,False
+Malicious,SQL Injection.csv,frame number,int64,1,False
+Malicious,SQL Injection.csv,frame length,int64,1,False
+Malicious,SQL Injection.csv,Frame Time,str,1,False
+Malicious,SQL Injection.csv,Frame Time (Epoch),float64,1,False
+Malicious,SQL Injection.csv,Frame Protocols,str,1,False
+Malicious,SQL Injection.csv,Ethernet Source,str,1,False
+Malicious,SQL Injection.csv,Ethernet Destination,str,1,False
+Malicious,SQL Injection.csv,Ethernet Type,str,1,False
+Malicious,SQL Injection.csv,IP Source,str,1,False
+Malicious,SQL Injection.csv,IP Destination,str,1,False
+Malicious,SQL Injection.csv,IP Length,float64,1,False
+Malicious,SQL Injection.csv,IP TTL,float64,1,False
+Malicious,SQL Injection.csv,IP Flags,str,1,False
+Malicious,SQL Injection.csv,IP Fragment Offset,float64,1,False
+Malicious,SQL Injection.csv,IP Protocol,str,1,False
+Malicious,SQL Injection.csv,IP Version,float64,1,False
+Malicious,SQL Injection.csv,IP DSCP Field,str,1,False
+Malicious,SQL Injection.csv,IP Checksum,str,1,False
+Malicious,SQL Injection.csv,TCP Source Port,float64,1,False
+Malicious,SQL Injection.csv,TCP Destination Port,float64,1,False
+Malicious,SQL Injection.csv,TCP Length,float64,1,False
+Malicious,SQL Injection.csv,TCP Sequence Number,float64,1,False
+Malicious,SQL Injection.csv,TCP Acknowledgment Number,float64,1,False
+Malicious,SQL Injection.csv,TCP Flags,str,1,False
+Malicious,SQL Injection.csv,TCP SYN Flag,str,1,False
+Malicious,SQL Injection.csv,TCP ACK Flag,str,1,False
+Malicious,SQL Injection.csv,TCP FIN Flag,str,1,False
+Malicious,SQL Injection.csv,TCP RST Flag,str,1,False
+Malicious,SQL Injection.csv,TCP Window Size,float64,1,False
+Malicious,SQL Injection.csv,TCP Checksum,str,1,False
+Malicious,SQL Injection.csv,TCP Stream,float64,1,False
+Malicious,SQL Injection.csv,UDP Source Port,float64,1,False
+Malicious,SQL Injection.csv,UDP Destination Port,float64,1,False
+Malicious,SQL Injection.csv,UDP Length,float64,1,False
+Malicious,SQL Injection.csv,UDP Checksum,str,1,False
+Malicious,SQL Injection.csv,ICMP Type,float64,1,False
+Malicious,SQL Injection.csv,ICMP Checksum,float64,1,False
+Malicious,SQL Injection.csv,HTTP Request Method,str,1,False
+Malicious,SQL Injection.csv,HTTP Request URI,str,1,False
+Malicious,SQL Injection.csv,HTTP Request Version,str,1,False
+Malicious,SQL Injection.csv,HTTP Full URI,str,1,False
+Malicious,SQL Injection.csv,HTTP Response Code,float64,1,False
+Malicious,SQL Injection.csv,HTTP User-Agent,str,1,False
+Malicious,SQL Injection.csv,HTTP Content-Length,float64,1,False
+Malicious,SQL Injection.csv,HTTP Content Type,str,1,False
+Malicious,SQL Injection.csv,HTTP Cookie,str,1,False
+Malicious,SQL Injection.csv,HTTP Host,str,1,False
+Malicious,SQL Injection.csv,HTTP Referer,str,1,False
+Malicious,SQL Injection.csv,HTTP Location,float64,1,False
+Malicious,SQL Injection.csv,HTTP Authorization,float64,1,False
+Malicious,SQL Injection.csv,HTTP Connection,str,1,False
+Malicious,SQL Injection.csv,DNS Query Name,str,1,False
+Malicious,SQL Injection.csv,DNS Query Type,str,1,False
+Malicious,SQL-Injection2.csv,No.,int64,1,False
+Malicious,SQL-Injection2.csv,Time,float64,1,False
+Malicious,SQL-Injection2.csv,Source,str,1,False
+Malicious,SQL-Injection2.csv,Destination,str,1,False
+Malicious,SQL-Injection2.csv,Protocol,str,1,False
+Malicious,SQL-Injection2.csv,Length,int64,1,False
+Malicious,SQL-Injection2.csv,Info,str,1,False
+Malicious,SQL-Injection2.csv,frame number,int64,1,False
+Malicious,SQL-Injection2.csv,frame length,int64,1,False
+Malicious,SQL-Injection2.csv,Frame Time,str,1,False
+Malicious,SQL-Injection2.csv,Frame Time (Epoch),float64,1,False
+Malicious,SQL-Injection2.csv,Frame Protocols,str,1,False
+Malicious,SQL-Injection2.csv,Ethernet Source,str,1,False
+Malicious,SQL-Injection2.csv,Ethernet Destination,str,1,False
+Malicious,SQL-Injection2.csv,Ethernet Type,str,1,False
+Malicious,SQL-Injection2.csv,IP Source,str,1,False
+Malicious,SQL-Injection2.csv,IP Destination,str,1,False
+Malicious,SQL-Injection2.csv,IP Length,str,1,False
+Malicious,SQL-Injection2.csv,IP TTL,str,1,False
+Malicious,SQL-Injection2.csv,IP Flags,str,1,False
+Malicious,SQL-Injection2.csv,IP Fragment Offset,str,1,False
+Malicious,SQL-Injection2.csv,IP Protocol,str,1,False
+Malicious,SQL-Injection2.csv,IP Version,str,1,False
+Malicious,SQL-Injection2.csv,IP DSCP Field,str,1,False
+Malicious,SQL-Injection2.csv,IP Checksum,str,1,False
+Malicious,SQL-Injection2.csv,TCP Source Port,float64,1,False
+Malicious,SQL-Injection2.csv,TCP Destination Port,float64,1,False
+Malicious,SQL-Injection2.csv,TCP Length,float64,1,False
+Malicious,SQL-Injection2.csv,TCP Sequence Number,float64,1,False
+Malicious,SQL-Injection2.csv,TCP Acknowledgment Number,float64,1,False
+Malicious,SQL-Injection2.csv,TCP Flags,str,1,False
+Malicious,SQL-Injection2.csv,TCP SYN Flag,str,1,False
+Malicious,SQL-Injection2.csv,TCP ACK Flag,str,1,False
+Malicious,SQL-Injection2.csv,TCP FIN Flag,str,1,False
+Malicious,SQL-Injection2.csv,TCP RST Flag,str,1,False
+Malicious,SQL-Injection2.csv,TCP Window Size,float64,1,False
+Malicious,SQL-Injection2.csv,TCP Checksum,str,1,False
+Malicious,SQL-Injection2.csv,TCP Stream,float64,1,False
+Malicious,SQL-Injection2.csv,UDP Source Port,float64,1,False
+Malicious,SQL-Injection2.csv,UDP Destination Port,float64,1,False
+Malicious,SQL-Injection2.csv,UDP Length,float64,1,False
+Malicious,SQL-Injection2.csv,UDP Checksum,str,1,False
+Malicious,SQL-Injection2.csv,ICMP Type,float64,1,False
+Malicious,SQL-Injection2.csv,ICMP Checksum,str,1,False
+Malicious,SQL-Injection2.csv,HTTP Request Method,str,1,False
+Malicious,SQL-Injection2.csv,HTTP Request URI,str,1,False
+Malicious,SQL-Injection2.csv,HTTP Request Version,str,1,False
+Malicious,SQL-Injection2.csv,HTTP Full URI,str,1,False
+Malicious,SQL-Injection2.csv,HTTP Response Code,float64,1,False
+Malicious,SQL-Injection2.csv,HTTP User-Agent,str,1,False
+Malicious,SQL-Injection2.csv,HTTP Content-Length,float64,1,False
+Malicious,SQL-Injection2.csv,HTTP Content Type,str,1,False
+Malicious,SQL-Injection2.csv,HTTP Cookie,str,1,False
+Malicious,SQL-Injection2.csv,HTTP Host,str,1,False
+Malicious,SQL-Injection2.csv,HTTP Referer,str,1,False
+Malicious,SQL-Injection2.csv,HTTP Location,float64,1,False
+Malicious,SQL-Injection2.csv,HTTP Authorization,float64,1,False
+Malicious,SQL-Injection2.csv,HTTP Connection,str,1,False
+Malicious,SQL-Injection2.csv,DNS Query Name,str,1,False
+Malicious,SQL-Injection2.csv,DNS Query Type,str,1,False
+Malicious,SQLinjection-UPDATED.csv,No.,int64,1,False
+Malicious,SQLinjection-UPDATED.csv,Time,float64,1,False
+Malicious,SQLinjection-UPDATED.csv,Source,str,1,False
+Malicious,SQLinjection-UPDATED.csv,Destination,str,1,False
+Malicious,SQLinjection-UPDATED.csv,Protocol,str,1,False
+Malicious,SQLinjection-UPDATED.csv,Length,int64,1,False
+Malicious,SQLinjection-UPDATED.csv,Info,str,1,False
+Malicious,SQLinjection-UPDATED.csv,frame number,int64,1,False
+Malicious,SQLinjection-UPDATED.csv,frame length,int64,1,False
+Malicious,SQLinjection-UPDATED.csv,Frame Time,str,1,False
+Malicious,SQLinjection-UPDATED.csv,Frame Time (Epoch),float64,1,False
+Malicious,SQLinjection-UPDATED.csv,Frame Protocols,str,1,False
+Malicious,SQLinjection-UPDATED.csv,Ethernet Source,str,1,False
+Malicious,SQLinjection-UPDATED.csv,Ethernet Destination,str,1,False
+Malicious,SQLinjection-UPDATED.csv,Ethernet Type,str,1,False
+Malicious,SQLinjection-UPDATED.csv,IP Source,str,1,False
+Malicious,SQLinjection-UPDATED.csv,IP Destination,str,1,False
+Malicious,SQLinjection-UPDATED.csv,IP Length,float64,1,False
+Malicious,SQLinjection-UPDATED.csv,IP TTL,float64,1,False
+Malicious,SQLinjection-UPDATED.csv,IP Flags,str,1,False
+Malicious,SQLinjection-UPDATED.csv,IP Fragment Offset,float64,1,False
+Malicious,SQLinjection-UPDATED.csv,IP Protocol,str,1,False
+Malicious,SQLinjection-UPDATED.csv,IP Version,float64,1,False
+Malicious,SQLinjection-UPDATED.csv,IP DSCP Field,str,1,False
+Malicious,SQLinjection-UPDATED.csv,IP Checksum,str,1,False
+Malicious,SQLinjection-UPDATED.csv,TCP Source Port,float64,1,False
+Malicious,SQLinjection-UPDATED.csv,TCP Destination Port,float64,1,False
+Malicious,SQLinjection-UPDATED.csv,TCP Length,float64,1,False
+Malicious,SQLinjection-UPDATED.csv,TCP Sequence Number,float64,1,False
+Malicious,SQLinjection-UPDATED.csv,TCP Acknowledgment Number,float64,1,False
+Malicious,SQLinjection-UPDATED.csv,TCP Flags,str,1,False
+Malicious,SQLinjection-UPDATED.csv,TCP SYN Flag,str,1,False
+Malicious,SQLinjection-UPDATED.csv,TCP ACK Flag,str,1,False
+Malicious,SQLinjection-UPDATED.csv,TCP FIN Flag,str,1,False
+Malicious,SQLinjection-UPDATED.csv,TCP RST Flag,str,1,False
+Malicious,SQLinjection-UPDATED.csv,TCP Window Size,float64,1,False
+Malicious,SQLinjection-UPDATED.csv,TCP Checksum,str,1,False
+Malicious,SQLinjection-UPDATED.csv,TCP Stream,float64,1,False
+Malicious,SQLinjection-UPDATED.csv,UDP Source Port,float64,1,False
+Malicious,SQLinjection-UPDATED.csv,UDP Destination Port,float64,1,False
+Malicious,SQLinjection-UPDATED.csv,UDP Length,float64,1,False
+Malicious,SQLinjection-UPDATED.csv,UDP Checksum,str,1,False
+Malicious,SQLinjection-UPDATED.csv,ICMP Type,float64,1,False
+Malicious,SQLinjection-UPDATED.csv,ICMP Checksum,float64,1,False
+Malicious,SQLinjection-UPDATED.csv,HTTP Request Method,str,1,False
+Malicious,SQLinjection-UPDATED.csv,HTTP Request URI,str,1,False
+Malicious,SQLinjection-UPDATED.csv,HTTP Request Version,str,1,False
+Malicious,SQLinjection-UPDATED.csv,HTTP Full URI,str,1,False
+Malicious,SQLinjection-UPDATED.csv,HTTP Response Code,float64,1,False
+Malicious,SQLinjection-UPDATED.csv,HTTP User-Agent,str,1,False
+Malicious,SQLinjection-UPDATED.csv,HTTP Content-Length,float64,1,False
+Malicious,SQLinjection-UPDATED.csv,HTTP Content Type,str,1,False
+Malicious,SQLinjection-UPDATED.csv,HTTP Cookie,str,1,False
+Malicious,SQLinjection-UPDATED.csv,HTTP Host,str,1,False
+Malicious,SQLinjection-UPDATED.csv,HTTP Referer,str,1,False
+Malicious,SQLinjection-UPDATED.csv,HTTP Location,float64 | str,2,True
+Malicious,SQLinjection-UPDATED.csv,HTTP Authorization,float64,1,False
+Malicious,SQLinjection-UPDATED.csv,HTTP Connection,str,1,False
+Malicious,SQLinjection-UPDATED.csv,DNS Query Name,float64 | str,2,True
+Malicious,SQLinjection-UPDATED.csv,DNS Query Type,float64 | str,2,True
+Malicious,12.csv,No.,int64,1,False
+Malicious,12.csv,Time,float64,1,False
+Malicious,12.csv,Source,str,1,False
+Malicious,12.csv,Destination,str,1,False
+Malicious,12.csv,Protocol,str,1,False
+Malicious,12.csv,Length,int64,1,False
+Malicious,12.csv,Info,str,1,False
+Malicious,12.csv,frame number,int64,1,False
+Malicious,12.csv,frame length,int64,1,False
+Malicious,12.csv,Frame Time,str,1,False
+Malicious,12.csv,Frame Time (Epoch),float64,1,False
+Malicious,12.csv,Frame Protocols,str,1,False
+Malicious,12.csv,Ethernet Source,str,1,False
+Malicious,12.csv,Ethernet Destination,str,1,False
+Malicious,12.csv,Ethernet Type,str,1,False
+Malicious,12.csv,IP Source,str,1,False
+Malicious,12.csv,IP Destination,str,1,False
+Malicious,12.csv,IP Length,float64,1,False
+Malicious,12.csv,IP TTL,float64,1,False
+Malicious,12.csv,IP Flags,str,1,False
+Malicious,12.csv,IP Fragment Offset,float64,1,False
+Malicious,12.csv,IP Protocol,str,1,False
+Malicious,12.csv,IP Version,float64,1,False
+Malicious,12.csv,IP DSCP Field,str,1,False
+Malicious,12.csv,IP Checksum,str,1,False
+Malicious,12.csv,TCP Source Port,float64,1,False
+Malicious,12.csv,TCP Destination Port,float64,1,False
+Malicious,12.csv,TCP Length,float64,1,False
+Malicious,12.csv,TCP Sequence Number,float64,1,False
+Malicious,12.csv,TCP Acknowledgment Number,float64,1,False
+Malicious,12.csv,TCP Flags,str,1,False
+Malicious,12.csv,TCP SYN Flag,str,1,False
+Malicious,12.csv,TCP ACK Flag,str,1,False
+Malicious,12.csv,TCP FIN Flag,str,1,False
+Malicious,12.csv,TCP RST Flag,str,1,False
+Malicious,12.csv,TCP Window Size,float64,1,False
+Malicious,12.csv,TCP Checksum,str,1,False
+Malicious,12.csv,TCP Stream,float64,1,False
+Malicious,12.csv,UDP Source Port,float64,1,False
+Malicious,12.csv,UDP Destination Port,float64,1,False
+Malicious,12.csv,UDP Length,float64,1,False
+Malicious,12.csv,UDP Checksum,str,1,False
+Malicious,12.csv,ICMP Type,float64,1,False
+Malicious,12.csv,ICMP Checksum,float64,1,False
+Malicious,12.csv,HTTP Request Method,str,1,False
+Malicious,12.csv,HTTP Request URI,str,1,False
+Malicious,12.csv,HTTP Request Version,str,1,False
+Malicious,12.csv,HTTP Full URI,str,1,False
+Malicious,12.csv,HTTP Response Code,float64,1,False
+Malicious,12.csv,HTTP User-Agent,float64 | str,2,True
+Malicious,12.csv,HTTP Content-Length,float64,1,False
+Malicious,12.csv,HTTP Content Type,float64 | str,2,True
+Malicious,12.csv,HTTP Cookie,float64,1,False
+Malicious,12.csv,HTTP Host,str,1,False
+Malicious,12.csv,HTTP Referer,float64,1,False
+Malicious,12.csv,HTTP Location,float64,1,False
+Malicious,12.csv,HTTP Authorization,float64,1,False
+Malicious,12.csv,HTTP Connection,str,1,False
+Malicious,12.csv,DNS Query Name,str,1,False
+Malicious,12.csv,DNS Query Type,str,1,False
+Malicious,SYN-Flood.csv,No.,int64,1,False
+Malicious,SYN-Flood.csv,Time,float64,1,False
+Malicious,SYN-Flood.csv,Source,str,1,False
+Malicious,SYN-Flood.csv,Destination,str,1,False
+Malicious,SYN-Flood.csv,Protocol,str,1,False
+Malicious,SYN-Flood.csv,Length,int64,1,False
+Malicious,SYN-Flood.csv,Info,str,1,False
+Malicious,SYN-Flood.csv,frame number,int64,1,False
+Malicious,SYN-Flood.csv,frame length,int64,1,False
+Malicious,SYN-Flood.csv,Frame Time,str,1,False
+Malicious,SYN-Flood.csv,Frame Time (Epoch),float64,1,False
+Malicious,SYN-Flood.csv,Frame Protocols,str,1,False
+Malicious,SYN-Flood.csv,Ethernet Source,str,1,False
+Malicious,SYN-Flood.csv,Ethernet Destination,str,1,False
+Malicious,SYN-Flood.csv,Ethernet Type,str,1,False
+Malicious,SYN-Flood.csv,IP Source,str,1,False
+Malicious,SYN-Flood.csv,IP Destination,str,1,False
+Malicious,SYN-Flood.csv,IP Length,float64,1,False
+Malicious,SYN-Flood.csv,IP TTL,float64,1,False
+Malicious,SYN-Flood.csv,IP Flags,str,1,False
+Malicious,SYN-Flood.csv,IP Fragment Offset,float64,1,False
+Malicious,SYN-Flood.csv,IP Protocol,str,1,False
+Malicious,SYN-Flood.csv,IP Version,float64,1,False
+Malicious,SYN-Flood.csv,IP DSCP Field,str,1,False
+Malicious,SYN-Flood.csv,IP Checksum,str,1,False
+Malicious,SYN-Flood.csv,TCP Source Port,float64,1,False
+Malicious,SYN-Flood.csv,TCP Destination Port,float64,1,False
+Malicious,SYN-Flood.csv,TCP Length,float64,1,False
+Malicious,SYN-Flood.csv,TCP Sequence Number,float64,1,False
+Malicious,SYN-Flood.csv,TCP Acknowledgment Number,float64,1,False
+Malicious,SYN-Flood.csv,TCP Flags,str,1,False
+Malicious,SYN-Flood.csv,TCP SYN Flag,str,1,False
+Malicious,SYN-Flood.csv,TCP ACK Flag,str,1,False
+Malicious,SYN-Flood.csv,TCP FIN Flag,str,1,False
+Malicious,SYN-Flood.csv,TCP RST Flag,str,1,False
+Malicious,SYN-Flood.csv,TCP Window Size,float64,1,False
+Malicious,SYN-Flood.csv,TCP Checksum,str,1,False
+Malicious,SYN-Flood.csv,TCP Stream,float64,1,False
+Malicious,SYN-Flood.csv,UDP Source Port,float64,1,False
+Malicious,SYN-Flood.csv,UDP Destination Port,float64,1,False
+Malicious,SYN-Flood.csv,UDP Length,float64,1,False
+Malicious,SYN-Flood.csv,UDP Checksum,float64,1,False
+Malicious,SYN-Flood.csv,ICMP Type,float64,1,False
+Malicious,SYN-Flood.csv,ICMP Checksum,float64,1,False
+Malicious,SYN-Flood.csv,HTTP Request Method,float64,1,False
+Malicious,SYN-Flood.csv,HTTP Request URI,float64,1,False
+Malicious,SYN-Flood.csv,HTTP Request Version,float64,1,False
+Malicious,SYN-Flood.csv,HTTP Full URI,float64,1,False
+Malicious,SYN-Flood.csv,HTTP Response Code,float64,1,False
+Malicious,SYN-Flood.csv,HTTP User-Agent,float64,1,False
+Malicious,SYN-Flood.csv,HTTP Content-Length,float64,1,False
+Malicious,SYN-Flood.csv,HTTP Content Type,float64,1,False
+Malicious,SYN-Flood.csv,HTTP Cookie,float64,1,False
+Malicious,SYN-Flood.csv,HTTP Host,float64,1,False
+Malicious,SYN-Flood.csv,HTTP Referer,float64,1,False
+Malicious,SYN-Flood.csv,HTTP Location,float64,1,False
+Malicious,SYN-Flood.csv,HTTP Authorization,float64,1,False
+Malicious,SYN-Flood.csv,HTTP Connection,float64,1,False
+Malicious,SYN-Flood.csv,DNS Query Name,float64,1,False
+Malicious,SYN-Flood.csv,DNS Query Type,float64,1,False
+Malicious,SYN-Flood.csv,deltatime,float64,1,False
+Malicious,9.csv,No.,int64,1,False
+Malicious,9.csv,Time,float64,1,False
+Malicious,9.csv,Source,str,1,False
+Malicious,9.csv,Destination,str,1,False
+Malicious,9.csv,Protocol,str,1,False
+Malicious,9.csv,Length,int64,1,False
+Malicious,9.csv,Info,str,1,False
+Malicious,9.csv,frame number,int64,1,False
+Malicious,9.csv,frame length,int64,1,False
+Malicious,9.csv,Frame Time,str,1,False
+Malicious,9.csv,Frame Time (Epoch),float64,1,False
+Malicious,9.csv,Frame Protocols,str,1,False
+Malicious,9.csv,Ethernet Source,str,1,False
+Malicious,9.csv,Ethernet Destination,str,1,False
+Malicious,9.csv,Ethernet Type,str,1,False
+Malicious,9.csv,IP Source,str,1,False
+Malicious,9.csv,IP Destination,str,1,False
+Malicious,9.csv,IP Length,int64,1,False
+Malicious,9.csv,IP TTL,int64,1,False
+Malicious,9.csv,IP Flags,str,1,False
+Malicious,9.csv,IP Fragment Offset,int64,1,False
+Malicious,9.csv,IP Protocol,str,1,False
+Malicious,9.csv,IP Version,int64,1,False
+Malicious,9.csv,IP DSCP Field,str,1,False
+Malicious,9.csv,IP Checksum,str,1,False
+Malicious,9.csv,TCP Source Port,float64,1,False
+Malicious,9.csv,TCP Destination Port,float64,1,False
+Malicious,9.csv,TCP Length,float64,1,False
+Malicious,9.csv,TCP Sequence Number,float64,1,False
+Malicious,9.csv,TCP Acknowledgment Number,float64,1,False
+Malicious,9.csv,TCP Flags,str,1,False
+Malicious,9.csv,TCP SYN Flag,str,1,False
+Malicious,9.csv,TCP ACK Flag,str,1,False
+Malicious,9.csv,TCP FIN Flag,str,1,False
+Malicious,9.csv,TCP RST Flag,str,1,False
+Malicious,9.csv,TCP Window Size,float64,1,False
+Malicious,9.csv,TCP Checksum,str,1,False
+Malicious,9.csv,TCP Stream,float64,1,False
+Malicious,9.csv,UDP Source Port,float64,1,False
+Malicious,9.csv,UDP Destination Port,float64,1,False
+Malicious,9.csv,UDP Length,float64,1,False
+Malicious,9.csv,UDP Checksum,str,1,False
+Malicious,9.csv,ICMP Type,float64,1,False
+Malicious,9.csv,ICMP Checksum,float64,1,False
+Malicious,9.csv,HTTP Request Method,str,1,False
+Malicious,9.csv,HTTP Request URI,str,1,False
+Malicious,9.csv,HTTP Request Version,str,1,False
+Malicious,9.csv,HTTP Full URI,str,1,False
+Malicious,9.csv,HTTP Response Code,float64,1,False
+Malicious,9.csv,HTTP User-Agent,str,1,False
+Malicious,9.csv,HTTP Content-Length,float64,1,False
+Malicious,9.csv,HTTP Content Type,str,1,False
+Malicious,9.csv,HTTP Cookie,str,1,False
+Malicious,9.csv,HTTP Host,str,1,False
+Malicious,9.csv,HTTP Referer,str,1,False
+Malicious,9.csv,HTTP Location,str,1,False
+Malicious,9.csv,HTTP Authorization,str,1,False
+Malicious,9.csv,HTTP Connection,str,1,False
+Malicious,9.csv,DNS Query Name,float64,1,False
+Malicious,9.csv,DNS Query Type,float64,1,False
+Malicious,XSS-1.csv,No.,int64,1,False
+Malicious,XSS-1.csv,Time,float64,1,False
+Malicious,XSS-1.csv,Source,str,1,False
+Malicious,XSS-1.csv,Destination,str,1,False
+Malicious,XSS-1.csv,Protocol,str,1,False
+Malicious,XSS-1.csv,Length,int64,1,False
+Malicious,XSS-1.csv,Info,str,1,False
+Malicious,XSS-1.csv,frame number,int64,1,False
+Malicious,XSS-1.csv,frame length,int64,1,False
+Malicious,XSS-1.csv,Frame Time,str,1,False
+Malicious,XSS-1.csv,Frame Time (Epoch),float64,1,False
+Malicious,XSS-1.csv,Frame Protocols,str,1,False
+Malicious,XSS-1.csv,Ethernet Source,str,1,False
+Malicious,XSS-1.csv,Ethernet Destination,str,1,False
+Malicious,XSS-1.csv,Ethernet Type,str,1,False
+Malicious,XSS-1.csv,IP Source,str,1,False
+Malicious,XSS-1.csv,IP Destination,str,1,False
+Malicious,XSS-1.csv,IP Length,float64,1,False
+Malicious,XSS-1.csv,IP TTL,float64,1,False
+Malicious,XSS-1.csv,IP Flags,str,1,False
+Malicious,XSS-1.csv,IP Fragment Offset,float64,1,False
+Malicious,XSS-1.csv,IP Protocol,str,1,False
+Malicious,XSS-1.csv,IP Version,float64,1,False
+Malicious,XSS-1.csv,IP DSCP Field,str,1,False
+Malicious,XSS-1.csv,IP Checksum,str,1,False
+Malicious,XSS-1.csv,TCP Source Port,float64,1,False
+Malicious,XSS-1.csv,TCP Destination Port,float64,1,False
+Malicious,XSS-1.csv,TCP Length,float64,1,False
+Malicious,XSS-1.csv,TCP Sequence Number,float64,1,False
+Malicious,XSS-1.csv,TCP Acknowledgment Number,float64,1,False
+Malicious,XSS-1.csv,TCP Flags,str,1,False
+Malicious,XSS-1.csv,TCP SYN Flag,str,1,False
+Malicious,XSS-1.csv,TCP ACK Flag,str,1,False
+Malicious,XSS-1.csv,TCP FIN Flag,str,1,False
+Malicious,XSS-1.csv,TCP RST Flag,str,1,False
+Malicious,XSS-1.csv,TCP Window Size,float64,1,False
+Malicious,XSS-1.csv,TCP Checksum,str,1,False
+Malicious,XSS-1.csv,TCP Stream,float64,1,False
+Malicious,XSS-1.csv,UDP Source Port,float64,1,False
+Malicious,XSS-1.csv,UDP Destination Port,float64,1,False
+Malicious,XSS-1.csv,UDP Length,float64,1,False
+Malicious,XSS-1.csv,UDP Checksum,str,1,False
+Malicious,XSS-1.csv,ICMP Type,float64,1,False
+Malicious,XSS-1.csv,ICMP Checksum,float64,1,False
+Malicious,XSS-1.csv,HTTP Request Method,str,1,False
+Malicious,XSS-1.csv,HTTP Request URI,str,1,False
+Malicious,XSS-1.csv,HTTP Request Version,str,1,False
+Malicious,XSS-1.csv,HTTP Full URI,str,1,False
+Malicious,XSS-1.csv,HTTP Response Code,float64,1,False
+Malicious,XSS-1.csv,HTTP User-Agent,str,1,False
+Malicious,XSS-1.csv,HTTP Content-Length,float64,1,False
+Malicious,XSS-1.csv,HTTP Content Type,str,1,False
+Malicious,XSS-1.csv,HTTP Cookie,str,1,False
+Malicious,XSS-1.csv,HTTP Host,str,1,False
+Malicious,XSS-1.csv,HTTP Referer,str,1,False
+Malicious,XSS-1.csv,HTTP Location,float64,1,False
+Malicious,XSS-1.csv,HTTP Authorization,float64,1,False
+Malicious,XSS-1.csv,HTTP Connection,str,1,False
+Malicious,XSS-1.csv,DNS Query Name,str,1,False
+Malicious,XSS-1.csv,DNS Query Type,str,1,False
+Malicious,XSS-2.csv,No.,int64,1,False
+Malicious,XSS-2.csv,Time,float64,1,False
+Malicious,XSS-2.csv,Source,str,1,False
+Malicious,XSS-2.csv,Destination,str,1,False
+Malicious,XSS-2.csv,Protocol,str,1,False
+Malicious,XSS-2.csv,Length,int64,1,False
+Malicious,XSS-2.csv,Info,str,1,False
+Malicious,XSS-2.csv,frame number,int64,1,False
+Malicious,XSS-2.csv,frame length,int64,1,False
+Malicious,XSS-2.csv,Frame Time,str,1,False
+Malicious,XSS-2.csv,Frame Time (Epoch),float64,1,False
+Malicious,XSS-2.csv,Frame Protocols,str,1,False
+Malicious,XSS-2.csv,Ethernet Source,str,1,False
+Malicious,XSS-2.csv,Ethernet Destination,str,1,False
+Malicious,XSS-2.csv,Ethernet Type,str,1,False
+Malicious,XSS-2.csv,IP Source,str,1,False
+Malicious,XSS-2.csv,IP Destination,str,1,False
+Malicious,XSS-2.csv,IP Length,float64 | int64,2,True
+Malicious,XSS-2.csv,IP TTL,float64 | int64,2,True
+Malicious,XSS-2.csv,IP Flags,str,1,False
+Malicious,XSS-2.csv,IP Fragment Offset,float64 | int64,2,True
+Malicious,XSS-2.csv,IP Protocol,str,1,False
+Malicious,XSS-2.csv,IP Version,float64 | int64,2,True
+Malicious,XSS-2.csv,IP DSCP Field,str,1,False
+Malicious,XSS-2.csv,IP Checksum,str,1,False
+Malicious,XSS-2.csv,TCP Source Port,float64,1,False
+Malicious,XSS-2.csv,TCP Destination Port,float64,1,False
+Malicious,XSS-2.csv,TCP Length,float64,1,False
+Malicious,XSS-2.csv,TCP Sequence Number,float64,1,False
+Malicious,XSS-2.csv,TCP Acknowledgment Number,float64,1,False
+Malicious,XSS-2.csv,TCP Flags,str,1,False
+Malicious,XSS-2.csv,TCP SYN Flag,str,1,False
+Malicious,XSS-2.csv,TCP ACK Flag,str,1,False
+Malicious,XSS-2.csv,TCP FIN Flag,str,1,False
+Malicious,XSS-2.csv,TCP RST Flag,str,1,False
+Malicious,XSS-2.csv,TCP Window Size,float64,1,False
+Malicious,XSS-2.csv,TCP Checksum,str,1,False
+Malicious,XSS-2.csv,TCP Stream,float64,1,False
+Malicious,XSS-2.csv,UDP Source Port,float64,1,False
+Malicious,XSS-2.csv,UDP Destination Port,float64,1,False
+Malicious,XSS-2.csv,UDP Length,float64,1,False
+Malicious,XSS-2.csv,UDP Checksum,str,1,False
+Malicious,XSS-2.csv,ICMP Type,float64,1,False
+Malicious,XSS-2.csv,ICMP Checksum,float64,1,False
+Malicious,XSS-2.csv,HTTP Request Method,str,1,False
+Malicious,XSS-2.csv,HTTP Request URI,str,1,False
+Malicious,XSS-2.csv,HTTP Request Version,str,1,False
+Malicious,XSS-2.csv,HTTP Full URI,str,1,False
+Malicious,XSS-2.csv,HTTP Response Code,float64,1,False
+Malicious,XSS-2.csv,HTTP User-Agent,str,1,False
+Malicious,XSS-2.csv,HTTP Content-Length,float64,1,False
+Malicious,XSS-2.csv,HTTP Content Type,str,1,False
+Malicious,XSS-2.csv,HTTP Cookie,str,1,False
+Malicious,XSS-2.csv,HTTP Host,str,1,False
+Malicious,XSS-2.csv,HTTP Referer,float64 | str,2,True
+Malicious,XSS-2.csv,HTTP Location,str,1,False
+Malicious,XSS-2.csv,HTTP Authorization,float64 | str,2,True
+Malicious,XSS-2.csv,HTTP Connection,str,1,False
+Malicious,XSS-2.csv,DNS Query Name,str,1,False
+Malicious,XSS-2.csv,DNS Query Type,str,1,False

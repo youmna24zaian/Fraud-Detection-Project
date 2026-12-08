@@ -1,0 +1,22 @@
+Category,File_Name,Has_Label_Column,Total_Rows,Missing_Label_Count,Distinct_Label_Count,Observed_Label_Distribution,Label_Status
+Benign,normal_data.csv,True,1259470.0,0.0,1.0,"{""normal"": 1259470}",Review provenance: single observed label
+Malicious,MITM-ARP Spoofing.csv,True,96895.0,0.0,1.0,"{""MITM-ARP-Spoofing"": 96895}",Review provenance: single observed label
+Malicious,DDOS ICMP.csv,False,,,,{},No label column - do not infer automatically
+Malicious,DDOSRAW.csv,False,,,,{},No label column - do not infer automatically
+Malicious,3.csv,False,,,,{},No label column - do not infer automatically
+Malicious,DOS_csvvvv.csv,False,,,,{},No label column - do not infer automatically
+Malicious,5.csv,True,135729.0,0.0,1.0,"{""Exploiting-FTP"": 135729}",Review provenance: single observed label
+Malicious,FTP_EXP1.csv,False,,,,{},No label column - do not infer automatically
+Malicious,10.csv,False,,,,{},No label column - do not infer automatically
+Malicious,Fuzzing.csv,True,117558.0,0.0,1.0,"{""fuzzing"": 117558}",Review provenance: single observed label
+Malicious,ICMP-Flood.csv,False,,,,{},No label column - do not infer automatically
+Malicious,6.csv,False,,,,{},No label column - do not infer automatically
+Malicious,7.csv,False,,,,{},No label column - do not infer automatically
+Malicious,SQL Injection.csv,False,,,,{},No label column - do not infer automatically
+Malicious,SQL-Injection2.csv,False,,,,{},No label column - do not infer automatically
+Malicious,SQLinjection-UPDATED.csv,False,,,,{},No label column - do not infer automatically
+Malicious,12.csv,False,,,,{},No label column - do not infer automatically
+Malicious,SYN-Flood.csv,False,,,,{},No label column - do not infer automatically
+Malicious,9.csv,False,,,,{},No label column - do not infer automatically
+Malicious,XSS-1.csv,False,,,,{},No label column - do not infer automatically
+Malicious,XSS-2.csv,False,,,,{},No label column - do not infer automatically

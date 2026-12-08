@@ -1,0 +1,22 @@
+Category,File_Name,Relative_Path,Rows,Columns,Chunks_Processed,Rows_With_At_Least_One_Missing_Value,Rows_With_Missing_Percent,Total_Missing_Cells,Total_Cells,Missing_Cells_Percent,Duplicate_Rows_Within_Chunks,Encoding_Used,Audit_Status
+Benign,normal_data.csv,01_Datasets\02_Network_IDS\Raw_Data\Benign\normal_data.csv,1259470,61,13,1259470,100.0,26694992,76827670,34.7466,0,utf-8,Success
+Malicious,MITM-ARP Spoofing.csv,01_Datasets\02_Network_IDS\Raw_Data\Malicious\ARP-spoof\MITM-ARP Spoofing.csv,96895,61,1,96895,100.0,4358583,5910595,73.7419,0,utf-8,Success
+Malicious,DDOS ICMP.csv,01_Datasets\02_Network_IDS\Raw_Data\Malicious\DDOS icmp\DDOS ICMP.csv,199991,61,2,199991,100.0,6799862,12199451,55.7391,0,utf-8,Success
+Malicious,DDOSRAW.csv,01_Datasets\02_Network_IDS\Raw_Data\Malicious\DDOS RAW\DDOSRAW.csv,326485,61,4,326485,100.0,7182857,19915585,36.0665,0,utf-8,Success
+Malicious,3.csv,01_Datasets\02_Network_IDS\Raw_Data\Malicious\DDOS-UDP\3.csv,318209,60,4,318209,100.0,9560711,19092540,50.0756,0,utf-8,Success
+Malicious,DOS_csvvvv.csv,01_Datasets\02_Network_IDS\Raw_Data\Malicious\DOS\DOS_csvvvv.csv,369288,59,4,369288,100.0,8894216,21787992,40.8216,0,utf-8,Success
+Malicious,5.csv,01_Datasets\02_Network_IDS\Raw_Data\Malicious\Exploiting FTP\5.csv,135729,61,2,135729,100.0,2987954,8279469,36.0887,0,utf-8,Success
+Malicious,FTP_EXP1.csv,01_Datasets\02_Network_IDS\Raw_Data\Malicious\Exploiting FTP\FTP_EXP1.csv,72074,61,1,72074,100.0,1585708,4396514,36.0674,0,utf-8,Success
+Malicious,10.csv,01_Datasets\02_Network_IDS\Raw_Data\Malicious\FTP Brute Force\10.csv,121916,60,2,121916,100.0,2737556,7314960,37.4241,0,utf-8,Success
+Malicious,Fuzzing.csv,01_Datasets\02_Network_IDS\Raw_Data\Malicious\Fuzzing\Fuzzing.csv,117558,61,2,117558,100.0,2177061,7171038,30.3591,0,utf-8,Success
+Malicious,ICMP-Flood.csv,01_Datasets\02_Network_IDS\Raw_Data\Malicious\ICMP Flood\ICMP-Flood.csv,240082,60,3,240082,100.0,7922754,14404920,55.0003,0,utf-8,Success
+Malicious,6.csv,01_Datasets\02_Network_IDS\Raw_Data\Malicious\Port Scanning\6.csv,162319,60,2,162319,100.0,3608399,9739140,37.0505,0,utf-8,Success
+Malicious,7.csv,01_Datasets\02_Network_IDS\Raw_Data\Malicious\Remote Code Execution\7.csv,278873,60,3,278873,100.0,5862729,16732380,35.0382,0,utf-8,Success
+Malicious,SQL Injection.csv,01_Datasets\02_Network_IDS\Raw_Data\Malicious\SQL injection\SQL Injection.csv,271,60,1,271,100.0,5925,16260,36.4391,0,utf-8,Success
+Malicious,SQL-Injection2.csv,01_Datasets\02_Network_IDS\Raw_Data\Malicious\SQL injection\SQL-Injection2.csv,17868,60,1,17868,100.0,413037,1072080,38.5267,0,utf-8,Success
+Malicious,SQLinjection-UPDATED.csv,01_Datasets\02_Network_IDS\Raw_Data\Malicious\SQL injection\SQLinjection-UPDATED.csv,269586,60,3,269586,100.0,5634252,16175160,34.8327,0,utf-8,Success
+Malicious,12.csv,01_Datasets\02_Network_IDS\Raw_Data\Malicious\SSH Brute Force\12.csv,139762,60,2,139762,100.0,3170175,8385720,37.8044,0,utf-8,Success
+Malicious,SYN-Flood.csv,01_Datasets\02_Network_IDS\Raw_Data\Malicious\syn flood\SYN-Flood.csv,199949,61,2,199949,100.0,4399146,12196889,36.0678,0,utf-8,Success
+Malicious,9.csv,01_Datasets\02_Network_IDS\Raw_Data\Malicious\XSS\9.csv,2128,60,1,2128,100.0,40070,127680,31.3831,0,utf-8,Success
+Malicious,XSS-1.csv,01_Datasets\02_Network_IDS\Raw_Data\Malicious\XSS\XSS-1.csv,2318,60,1,2318,100.0,55638,139080,40.0043,0,utf-8,Success
+Malicious,XSS-2.csv,01_Datasets\02_Network_IDS\Raw_Data\Malicious\XSS\XSS-2.csv,213145,60,3,213145,100.0,4469517,12788700,34.949,0,utf-8,Success

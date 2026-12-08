@@ -1,0 +1,9 @@
+Finding,Decision,Reason
+Different CSV schemas,Keep files separate; do not concatenate,Prevent accidental column misalignment
+Missing label columns,Do not infer labels from folder names,Label provenance and methodology are not verified
+Additional deltatime column in a subset,Retain and document,Potentially useful feature; dropping requires a modeling decision
+frame number absent from one file,Do not synthesize the column,No defensible replacement value is available
+Missing feature values,Measure only; defer imputation,Imputation depends on feature meaning and model requirements
+Duplicate rows,Report only; do not remove,Current duplicate check is within-chunk only
+Mixed inferred data types,Preserve source representation and flag,Blind conversion may corrupt legitimate values
+PCAP source files,Exclude from CSV audit,Packet extraction requires a separate workflow

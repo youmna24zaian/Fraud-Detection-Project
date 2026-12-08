@@ -1,0 +1,17 @@
+{
+    "Project_Root": "D:\\Internships\\DEPI\\Data Science & AI\\Technical\\Graduation Project\\Fraud-Detection-Project",
+    "Raw_Data_Directory_Exists": true,
+    "CSV_Files_Discovered": 21,
+    "PCAP_Files_Discovered": 2,
+    "CSV_Files_Audited_Successfully": 21,
+    "CSV_Audit_Errors": 0,
+    "Label_Read_Errors": 0,
+    "Duplicate_Check_Scope": "Within individual chunks only; cross-chunk/global duplicates are not ruled out",
+    "Audit_Completion_Status": "PASS",
+    "Total_Rows_Audited": 4543916,
+    "Quality_Report_Files_Exported": 12,
+    "Raw_Data_Modified_By_Notebook": false,
+    "Automatic_Row_Removal_Performed": false,
+    "Automatic_Imputation_Performed": false,
+    "Labels_Inferred_From_Folders": false
+}

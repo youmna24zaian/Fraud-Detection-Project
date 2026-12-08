@@ -1,0 +1,3 @@
+Category,Files,Total_Rows,Total_Missing_Cells,Total_Cells,Duplicate_Rows_Within_Chunks,Files_With_Errors,Missing_Cells_Percent
+Benign,1,1259470,26694992,76827670,0,0,34.7466
+Malicious,20,3284446,81866150,197846153,0,0,41.3787
