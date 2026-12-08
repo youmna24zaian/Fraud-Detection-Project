@@ -25,7 +25,7 @@ git lfs install
 git lfs pull
 ```
 
-Run the notebooks in the sequence above where later stages depend on earlier outputs. The notebooks now resolve the repository root and use the report locations under `04_Reports/`. Avoid committing temporary checkpoints, execution caches, or machine-specific outputs.
+Run the notebooks in the sequence above where later stages depend on earlier outputs. The notebooks now resolve the repository root and use the report locations under `04_Reports/`. Previous machine-specific path outputs were cleared from affected cells; rerun the notebooks locally to refresh those outputs. Avoid committing temporary checkpoints, execution caches, or machine-specific outputs.
 
 ## Interpretation boundaries
 
