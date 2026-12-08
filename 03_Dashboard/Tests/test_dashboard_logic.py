@@ -7,7 +7,7 @@ sys.path.insert(0, str(ROOT))
 from dashboard_logic import (
     filter_confusion_matrix, filter_error_pairs, filter_records, get_visible_classes
 )
-DATA = json.loads((ROOT / "data" / "verified_project_summary.json").read_text(encoding="utf-8"))
+DATA = json.loads((ROOT / "Data" / "verified_project_summary.json").read_text(encoding="utf-8"))
 
 
 def test_traffic_slicer_all_labeled():
