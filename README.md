@@ -62,17 +62,28 @@ In particular:
 - MAC addresses, protocol distributions, packet descriptions, and frame-number patterns are contextual clues, not confirmed capture identifiers.
 - A random row-level train/test split must not be presented as evidence of generalization to unseen capture sessions.
 
-## Data handling
+## Dataset download and setup
 
-- Keep original source data unchanged.
-- The original CSV and PCAP files under `01_Datasets/Raw_Data/` are tracked with Git LFS. Install Git LFS and retrieve the source objects before running the notebooks:
+The raw Network IDS dataset is available from the original Mendeley Data record:
 
-  ```bash
-  git lfs install
-  git lfs pull
-  ```
+**[Download the Network IDS dataset (Mendeley Data, version 2)](https://data.mendeley.com/datasets/7pzyfvv9jn/2)**
 
-  LFS pointer files alone do not contain the dataset.
+Before running the notebooks:
+
+1. Open the Mendeley Data link above and download the dataset files.
+2. Extract the downloaded archive, if it is provided as a ZIP file.
+3. Place the raw dataset files in `01_Datasets/Raw_Data/`, preserving the repository's expected folder structure, including the `Benign/` and `Malicious/` categories.
+4. Keep the original source files unchanged.
+
+The raw CSV and PCAP files in this repository are also tracked with Git LFS. If you prefer to retrieve them through Git LFS instead of downloading them separately from Mendeley Data, install Git LFS and run:
+
+```bash
+git lfs install
+git lfs pull
+```
+
+**Important:** If Git LFS has not downloaded the actual objects, the files may contain only LFS pointer text and the notebooks will not be able to read them as datasets.
+
 - Do not commit temporary files, local environment folders, cache directories, or credentials.
 - Add only reviewed, project-relevant data and outputs to the repository.
 
