@@ -1,21 +1,28 @@
-# Analysis & Modeling Notebooks
+# Analysis and Modeling Notebooks
 
-This folder contains the six Jupyter notebooks that document the Network IDS workflow in sequence.
+This folder contains the six Jupyter notebooks documenting the Network IDS workflow. The actual uploaded filenames and execution order are:
 
-## Planned notebook sequence
-
-1. `01_Dataset_Overview.ipynb` — dataset structure, scope, and initial assessment.
-2. `02_Data_Preparation_and_Data_Quality.ipynb` — data validation, cleaning, and preparation.
-3. `03_Network_IDS_EDA.ipynb` — exploratory analysis and visual investigation.
-4. `04_Feature_Engineering_and_Selection.ipynb` — feature construction and selection.
-5. `05_Network_IDS_Model_Development.ipynb` — model development and training.
-6. `06_Model_Evaluation_and_Comparison.ipynb` — evaluation, comparison, and interpretation.
-
-The filenames above describe the intended sequence; retain the actual approved local filenames when uploading.
+1. [Dataset Overview](01_Dataset_Overview_Audited.ipynb) — source inventory, structure, schema, labels, and initial suitability.
+2. [Data Preparation and Data Quality](02_Data_Preparation_and_Data_Quality_Audited.ipynb) — full CSV audit, missingness, inferred types, and preparation decisions.
+3. [Exploratory Data Analysis](03_Network_IDS_Exploratory_Data_Analysis_Audited.ipynb) — bounded sampling, explicit-label coverage, and exploratory plots.
+4. [Feature Engineering and Selection](04_Network_IDS_Feature_Engineering_and_Selection_Audited.ipynb) — feature inventory, quality flags, and feature-readiness decisions.
+5. [Model Development](05_Network_IDS_Model_Development_Audited_Corrected.ipynb) — labeled-sample preparation, baseline models, and saved predictions/model artifacts.
+6. [Model Evaluation and Comparison](Step_6_Model_Evaluation_Comparison.ipynb) — independent metric recalculation, per-class evaluation, confusion matrices, and error analysis.
 
 ## Reproducibility
 
-- Run notebooks in the documented order where dependencies exist.
-- Keep paths relative to the repository where practical.
-- Avoid committing temporary checkpoints, execution caches, or local-only outputs.
-- State assumptions, validation strategy, and limitations clearly, especially where capture independence or label provenance remains unresolved.
+Install the shared dependencies from the repository root:
+
+```bash
+python -m pip install -r requirements.txt
+python -m pip install -r requirements-dev.txt
+```
+
+Run the notebooks in the sequence above where later stages depend on earlier outputs. Keep paths relative to the repository where practical. Avoid committing temporary checkpoints, execution caches, or machine-specific outputs.
+
+## Interpretation boundaries
+
+- Preserve source provenance and distinguish explicit labels from folder-derived categories.
+- Do not treat random row-level train/test splitting as independent-capture validation.
+- Step 4 is a feature-readiness assessment; it should not be described as a completed production transformation pipeline.
+- Saved notebook outputs are evidence of the recorded runs; rerun notebooks against the intended local Git LFS data when source data or code changes.
