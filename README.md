@@ -1,39 +1,60 @@
-# Fraud Detection & Network Intrusion Detection
+# Network Intrusion Detection System (Network IDS)
 
-This repository is being rebuilt as a clean, reproducible machine-learning project workspace. Existing datasets and earlier analysis are retained as source material; legacy notebooks and reports are references, not the new implementation.
+An end-to-end machine-learning project focused on preparing network traffic data, exploring network behavior, engineering features, developing and evaluating intrusion-detection models, and presenting results through an interactive dashboard.
+
+## Project workflow
+
+The project is organized around the following stages:
+
+1. **Dataset Overview** — inspect the source data, its structure, labels, and initial suitability.
+2. **Data Preparation & Data Quality** — validate, clean, and prepare the selected data for analysis.
+3. **Exploratory Data Analysis (EDA)** — examine traffic patterns, class distributions, and relationships.
+4. **Feature Engineering & Selection** — construct and select informative model features.
+5. **Model Development** — build and train candidate intrusion-detection models.
+6. **Model Evaluation & Comparison** — assess models using appropriate metrics and validation strategies.
+7. **Dashboard Development & Final Reporting** — present verified results and project findings.
 
 ## Repository structure
 
-01_Datasets/
-  01_IEEE_CIS/                  # IEEE-CIS fraud-detection dataset
-  02_Network_IDS/               # LSNM2024 network intrusion dataset
-  03_SQL_Injection_Reference/   # Additional SQL-injection reference dataset
-02_Research/
-  Banking_Fraud/                 # Banking-fraud literature review
-  General_References/            # General project/reference documents
-  Guides/                        # Project guides
-  Papers/                        # Paper summaries
-  source_links.txt
-03_Reports/
-  02_Network_IDS/                # Existing inventory, findings and baseline metrics
-04_Notebooks/
-  01_Fraud_Detection_References/ # PaySim EDA reference notebook
-  02_Network_IDS/                # Earlier LSNM2024 EDA and baseline notebooks
-05_Archive/
-  Legacy_Configuration/          # Retained configuration from an older prototype
+| Path | Purpose |
+|---|---|
+| `01_Datasets/` | Network IDS source data, raw files, and carefully prepared samples |
+| `02_Notebooks/` | The six notebooks covering the analytical and modeling workflow |
+| `03_Dashboard/` | Streamlit dashboard, supporting logic, configuration, data assets, and tests |
+| `04_Reports/` | Final project report and approved analysis outputs |
+| `05_Documentation/` | Dataset references, methodology notes, audit reports, and supporting documentation |
+| `requirements.txt` | Runtime dependencies |
+| `requirements-dev.txt` | Development and testing dependencies |
+
+Each main folder contains a README describing its intended contents.
+
+## Dataset and audit considerations
+
+The repository currently retains Network IDS source files and a capture-independence audit. The audit findings are important limitations, not evidence that capture sessions or label semantics have been independently validated.
+
+In particular:
+- Folder-derived labels must not automatically be treated as independently verified ground truth.
+- Different timestamp ranges do not, by themselves, prove independent capture sessions.
+- MAC addresses, protocol distributions, packet descriptions, and frame-number patterns are contextual clues, not confirmed capture identifiers.
+- A random row-level train/test split must not be presented as evidence of generalization to unseen capture sessions.
+
+See `05_Documentation/` for the supporting audit and methodology documentation.
 
 ## Data handling
 
-- Preserve original datasets in their existing folders; do not overwrite raw data.
-- Large source files are tracked with Git LFS. Install Git LFS and pull the LFS objects to retrieve the actual data rather than the small pointer files.
-- The Network IDS labels inferred from folder names are provisional and must be validated against the dataset documentation.
-- The earlier Network IDS baseline is exploratory reference work, not a final or production-ready model.
-- The PaySim notebook is a separate fraud-detection dataset reference; it is not the IEEE-CIS dataset analysis.
+- Keep original source data unchanged.
+- Large data files may be managed with Git LFS. Install Git LFS and retrieve LFS objects to access the actual files; pointer files alone do not contain the dataset.
+- Do not commit temporary files, local environment folders, cache directories, or credentials.
+- Add only reviewed, project-relevant data and outputs to the repository.
 
-## Rebuilding the project
+## Dashboard
 
-New implementation work should be added in clearly named folders rather than overwriting historical notebooks or reports. Dataset-specific work should remain separated so that IEEE-CIS fraud detection and Network IDS experiments are not mixed.
+The interactive dashboard is implemented with Streamlit. Its application code, supporting logic, configuration, dashboard data assets, and tests are maintained under `03_Dashboard/`.
 
-## Current status
+## Project status
 
-Repository organization and historical-artifact preservation are in progress. The legacy materials are retained for traceability; the new end-to-end pipeline, validated experiments, and final deliverables will be developed separately.
+The repository is being organized for a clear, reproducible handoff. Notebook, dashboard, report, dependency, and documentation files will be added from the reviewed local project version. No model-performance claims are made here until the corresponding evaluation results and validation limitations are documented.
+
+## Disclaimer
+
+This project is intended for educational and defensive network-security research. It is not represented as a production-ready intrusion-detection system.
