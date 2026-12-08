@@ -18,7 +18,14 @@ python -m pip install -r requirements.txt
 python -m pip install -r requirements-dev.txt
 ```
 
-Run the notebooks in the sequence above where later stages depend on earlier outputs. Keep paths relative to the repository where practical. Avoid committing temporary checkpoints, execution caches, or machine-specific outputs.
+Before running the notebooks for the first time, install Git LFS and retrieve the original source datasets from the repository root:
+
+```bash
+git lfs install
+git lfs pull
+```
+
+Run the notebooks in the sequence above where later stages depend on earlier outputs. The notebooks now resolve the repository root and use the report locations under `04_Reports/`. Avoid committing temporary checkpoints, execution caches, or machine-specific outputs.
 
 ## Interpretation boundaries
 
