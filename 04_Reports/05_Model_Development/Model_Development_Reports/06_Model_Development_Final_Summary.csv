@@ -1,0 +1,15 @@
+﻿Metric,Value
+Final status,EXPLORATORY MODEL DEVELOPMENT COMPLETED — RANDOM STRATIFIED SPLIT
+EDA sample rows,47336
+Labeled sample rows,8502
+Classes,4
+Independent source groups,4
+Classes represented by >=2 source groups,0
+Total classes,4
+Eligible numeric features,10
+Eligible categorical features,15
+Excluded features,36
+Stratified random split status,PASS
+Models fitted,4
+Raw datasets modified,False
+EDA sample SHA-256 unchanged,True

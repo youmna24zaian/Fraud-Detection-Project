@@ -1,0 +1,62 @@
+﻿Feature,Assigned Type,Missing (%),Unique Values,Numeric Parse Success (%),Decision,Reason,Step4_Recommendations,Step4_Review_Count
+No.,excluded,0.0,8352,100.0,Excluded from baseline,Identifier/time/sequence-like field — excluded from baseline,Retain for further assessment,0
+Time,excluded,0.0,8478,100.0,Excluded from baseline,Identifier/time/sequence-like field — excluded from baseline,Retain for further assessment,0
+Source,excluded,0.0,7,0.0,Excluded from baseline,Endpoint/topology field — excluded pending cross-capture and deployment-time review,Retain for further assessment | Review — constant in this file sample | Review — exact duplicate candidate,12
+Destination,excluded,0.0,9,0.0,Excluded from baseline,Endpoint/topology field — excluded pending cross-capture and deployment-time review,Retain for further assessment | Review — constant in this file sample | Review — exact duplicate candidate,11
+Protocol,categorical,0.0,9,0.0,Eligible for baseline,Passed initial baseline checks,Retain for further assessment | Review — constant in this file sample,4
+Length,numeric,0.0,281,100.0,Eligible for baseline,Passed initial baseline checks,Review — constant in this file sample | Review — exact duplicate candidate,21
+Info,excluded,0.0,6969,0.0,Excluded from baseline,High-cardinality or mixed-type field — manual review required,Retain for further assessment,0
+frame number,excluded,0.0,8352,100.0,Excluded from baseline,Identifier/time/sequence-like field — excluded from baseline,Not present in source schema | Retain for further assessment,0
+frame length,numeric,0.0,281,100.0,Eligible for baseline,Passed initial baseline checks,Review — constant in this file sample | Review — exact duplicate candidate,21
+Frame Time,excluded,0.0,8483,0.0,Excluded from baseline,Identifier/time/sequence-like field — excluded from baseline,Retain for further assessment,0
+Frame Time (Epoch),excluded,0.0,1349,100.0,Excluded from baseline,Identifier/time/sequence-like field — excluded from baseline,Retain for further assessment,0
+Frame Protocols,categorical,0.0,18,0.0,Eligible for baseline,Passed initial baseline checks,Retain for further assessment | Review — constant in this file sample,4
+Ethernet Source,categorical,0.0,4,0.0,Eligible for baseline,Passed initial baseline checks,Retain for further assessment | Review — constant in this file sample,2
+Ethernet Destination,categorical,0.0,6,0.0,Eligible for baseline,Passed initial baseline checks,Retain for further assessment | Review — constant in this file sample,1
+Ethernet Type,categorical,0.0,3,0.0,Eligible for baseline,Passed initial baseline checks,Retain for further assessment | Review — constant in this file sample,14
+IP Source,categorical,11.444,4,0.0,Eligible for baseline,Passed initial baseline checks,Retain for further assessment | Review — constant in this file sample | Review — exact duplicate candidate | Review — no observed values,12
+IP Destination,categorical,11.444,5,0.0,Eligible for baseline,Passed initial baseline checks,Retain for further assessment | Review — constant in this file sample | Review — exact duplicate candidate | Review — no observed values,12
+IP Length,numeric,11.444,312,100.0,Eligible for baseline,Passed initial baseline checks,Retain for further assessment | Review — no observed values,1
+IP TTL,numeric,11.444,25,100.0,Eligible for baseline,Passed initial baseline checks,Retain for further assessment | Review — constant in this file sample | Review — no observed values,7
+IP Flags,categorical,11.444,2,0.0,Eligible for baseline,Passed initial baseline checks,Retain for further assessment | Review — constant in this file sample | Review — no observed values,7
+IP Fragment Offset,numeric,11.444,2,100.0,Eligible for baseline,Passed initial baseline checks,Retain for further assessment | Review — constant in this file sample | Review — no observed values,17
+IP Protocol,categorical,11.444,2,0.0,Eligible for baseline,Passed initial baseline checks,Retain for further assessment | Review — constant in this file sample | Review — no observed values,6
+IP Version,numeric,11.433,3,100.0,Eligible for baseline,Passed initial baseline checks,Retain for further assessment | Review — constant in this file sample | Review — no observed values,14
+IP DSCP Field,categorical,11.444,3,0.0,Eligible for baseline,Passed initial baseline checks,Retain for further assessment | Review — constant in this file sample | Review — no observed values,16
+IP Checksum,excluded,11.444,6189,0.0,Excluded from baseline,High-cardinality or mixed-type field — manual review required,Retain for further assessment | Review — no observed values,1
+TCP Source Port,numeric,11.809,3016,100.0,Eligible for baseline,Passed initial baseline checks,Retain for further assessment | Review — constant in this file sample | Review — no observed values,5
+TCP Destination Port,numeric,11.809,2998,100.0,Eligible for baseline,Passed initial baseline checks,Retain for further assessment | Review — constant in this file sample | Review — no observed values,5
+TCP Length,numeric,11.809,268,100.0,Eligible for baseline,Passed initial baseline checks,Retain for further assessment | Review — no observed values,4
+TCP Sequence Number,excluded,11.809,1840,100.0,Excluded from baseline,Identifier/time/sequence-like field — excluded from baseline,Retain for further assessment | Review — constant in this file sample | Review — no observed values,5
+TCP Acknowledgment Number,excluded,11.809,1970,100.0,Excluded from baseline,Identifier/time/sequence-like field — excluded from baseline,Retain for further assessment | Review — constant in this file sample | Review — no observed values,5
+TCP Flags,categorical,11.809,7,0.0,Eligible for baseline,Passed initial baseline checks,Retain for further assessment | Review — constant in this file sample | Review — no observed values,5
+TCP SYN Flag,categorical,11.809,2,0.0,Eligible for baseline,Passed initial baseline checks,Retain for further assessment | Review — constant in this file sample | Review — no observed values,5
+TCP ACK Flag,categorical,11.809,2,0.0,Eligible for baseline,Passed initial baseline checks,Retain for further assessment | Review — constant in this file sample | Review — exact duplicate candidate | Review — no observed values,6
+TCP FIN Flag,categorical,11.809,2,0.0,Eligible for baseline,Passed initial baseline checks,Retain for further assessment | Review — constant in this file sample | Review — no observed values,6
+TCP RST Flag,categorical,11.809,2,0.0,Eligible for baseline,Passed initial baseline checks,Retain for further assessment | Review — constant in this file sample | Review — exact duplicate candidate | Review — no observed values,14
+TCP Window Size,numeric,11.809,596,100.0,Eligible for baseline,Passed initial baseline checks,Retain for further assessment | Review — constant in this file sample | Review — no observed values,5
+TCP Checksum,excluded,11.809,6615,0.0,Excluded from baseline,High-cardinality or mixed-type field — manual review required,Retain for further assessment | Review — constant in this file sample | Review — no observed values,5
+TCP Stream,excluded,11.809,5354,100.0,Excluded from baseline,Identifier/time/sequence-like field — excluded from baseline,Retain for further assessment | Review — constant in this file sample | Review — no observed values,5
+UDP Source Port,excluded,99.635,31,100.0,Excluded from baseline,Missingness >= 80%,Retain for further assessment | Review — constant in this file sample | Review — no observed values | Review — very high missingness,16
+UDP Destination Port,excluded,99.635,2,100.0,Excluded from baseline,Missingness >= 80%,Retain for further assessment | Review — constant in this file sample | Review — no observed values | Review — very high missingness,17
+UDP Length,excluded,99.635,13,100.0,Excluded from baseline,Missingness >= 80%,Retain for further assessment | Review — constant in this file sample | Review — no observed values | Review — very high missingness,17
+UDP Checksum,excluded,99.635,26,0.0,Excluded from baseline,Missingness >= 80%,Retain for further assessment | Review — constant in this file sample | Review — no observed values | Review — very high missingness,16
+ICMP Type,excluded,100.0,0,0.0,Excluded from baseline,No observed values in labeled sample; Constant or single-valued in labeled sample; Missingness >= 80%,Review — constant in this file sample | Review — no observed values,21
+ICMP Checksum,excluded,100.0,0,0.0,Excluded from baseline,No observed values in labeled sample; Constant or single-valued in labeled sample; Missingness >= 80%,Retain for further assessment | Review — constant in this file sample | Review — no observed values | Review — very high missingness,17
+HTTP Request Method,excluded,89.544,1,0.0,Excluded from baseline,Constant or single-valued in labeled sample; Missingness >= 80%,Retain for further assessment | Review — constant in this file sample | Review — no observed values | Review — very high missingness,17
+HTTP Request URI,excluded,89.544,477,0.0,Excluded from baseline,Missingness >= 80%,Retain for further assessment | Review — constant in this file sample | Review — no observed values | Review — very high missingness,11
+HTTP Request Version,excluded,89.544,2,0.0,Excluded from baseline,Missingness >= 80%,Retain for further assessment | Review — constant in this file sample | Review — no observed values,20
+HTTP Full URI,excluded,89.544,486,0.0,Excluded from baseline,Missingness >= 80%,Retain for further assessment | Review — constant in this file sample | Review — no observed values | Review — very high missingness,11
+HTTP Response Code,excluded,89.579,5,100.0,Excluded from baseline,Missingness >= 80%,Retain for further assessment | Review — constant in this file sample | Review — no observed values | Review — very high missingness,15
+HTTP User-Agent,excluded,90.79,5,0.0,Excluded from baseline,Missingness >= 80%,Retain for further assessment | Review — constant in this file sample | Review — no observed values,13
+HTTP Content-Length,excluded,89.802,41,100.0,Excluded from baseline,Missingness >= 80%,Retain for further assessment | Review — constant in this file sample | Review — no observed values | Review — very high missingness,14
+HTTP Content Type,excluded,89.626,6,0.0,Excluded from baseline,Missingness >= 80%,Retain for further assessment | Review — constant in this file sample | Review — no observed values | Review — very high missingness,14
+HTTP Cookie,excluded,99.341,4,0.0,Excluded from baseline,Missingness >= 80%,Retain for further assessment | Review — constant in this file sample | Review — no observed values | Review — very high missingness,19
+HTTP Host,excluded,89.544,4,0.0,Excluded from baseline,Missingness >= 80%,Retain for further assessment | Review — constant in this file sample | Review — no observed values,17
+HTTP Referer,excluded,99.894,8,0.0,Excluded from baseline,Missingness >= 80%,Retain for further assessment | Review — constant in this file sample | Review — no observed values | Review — very high missingness,18
+HTTP Location,excluded,98.789,2,0.0,Excluded from baseline,Missingness >= 80%,Review — constant in this file sample | Review — no observed values | Review — very high missingness,21
+HTTP Authorization,excluded,99.918,1,0.0,Excluded from baseline,Constant or single-valued in labeled sample; Missingness >= 80%,Review — constant in this file sample | Review — no observed values,21
+HTTP Connection,excluded,95.366,3,0.0,Excluded from baseline,Missingness >= 80%,Retain for further assessment | Review — constant in this file sample | Review — no observed values,16
+DNS Query Name,excluded,99.635,15,0.0,Excluded from baseline,Missingness >= 80%,Retain for further assessment | Review — constant in this file sample | Review — no observed values | Review — very high missingness,19
+DNS Query Type,excluded,99.635,4,0.0,Excluded from baseline,Missingness >= 80%,Retain for further assessment | Review — constant in this file sample | Review — no observed values | Review — very high missingness,19
+deltatime,excluded,100.0,0,0.0,Excluded from baseline,No observed values in labeled sample; Constant or single-valued in labeled sample; Missingness >= 80%,Not present in source schema | Retain for further assessment | Review — no observed values,1

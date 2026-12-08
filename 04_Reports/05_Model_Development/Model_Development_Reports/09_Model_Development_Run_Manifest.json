@@ -1,0 +1,25 @@
+{
+  "final_status": "EXPLORATORY MODEL DEVELOPMENT COMPLETED — RANDOM STRATIFIED SPLIT",
+  "split_status": "PASS",
+  "split_reason": null,
+  "all_classes_have_multiple_source_groups": false,
+  "readiness_findings": [
+    "At least one class is represented by fewer than two independent source files."
+  ],
+  "random_state": 42,
+  "sample_sha256": "976dcb7fb028256e27d7f62ab7b8b3f38481e560c38b37bebc3a271eb4ff5427",
+  "sklearn_version": "1.9.1",
+  "models_fitted": [
+    "Logistic Regression",
+    "Decision Tree",
+    "Random Forest",
+    "Extra Trees"
+  ],
+  "limitations": [
+    "EDA sample is a bounded sample, not the full raw dataset.",
+    "Explicit label provenance has not been independently verified.",
+    "Random stratified splitting allows records from the same source file to appear in both training and testing partitions.",
+    "Reported metrics represent exploratory within-dataset performance and do not establish generalization to independent captures.",
+    "Endpoint and topology fields are excluded from the initial baseline."
+  ]
+}

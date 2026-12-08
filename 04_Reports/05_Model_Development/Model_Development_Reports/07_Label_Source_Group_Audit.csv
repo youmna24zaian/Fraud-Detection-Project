@@ -1,0 +1,5 @@
+﻿Class,Labeled Rows,Independent Source Files,Can Appear in Both Train and Test Groups
+normal,5000,1,False
+Exploiting-FTP,1357,1,False
+fuzzing,1176,1,False
+MITM-ARP-Spoofing,969,1,False

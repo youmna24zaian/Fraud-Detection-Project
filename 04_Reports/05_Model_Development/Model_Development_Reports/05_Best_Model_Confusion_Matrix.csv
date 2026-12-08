@@ -1,0 +1,5 @@
+﻿,Predicted: Exploiting-FTP,Predicted: MITM-ARP-Spoofing,Predicted: fuzzing,Predicted: normal
+Actual: Exploiting-FTP,267,0,5,0
+Actual: MITM-ARP-Spoofing,0,194,0,0
+Actual: fuzzing,0,0,233,2
+Actual: normal,0,2,21,977
