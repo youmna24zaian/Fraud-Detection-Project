@@ -22,23 +22,45 @@ The project is organized around the following stages:
 | `02_Notebooks/` | The six notebooks covering the analytical and modeling workflow |
 | `03_Dashboard/` | Streamlit dashboard, supporting logic, configuration, data assets, and tests |
 | `04_Reports/` | Final project report and approved analysis outputs |
-| `05_Documentation/` | Dataset references, methodology notes, audit reports, and supporting documentation |
-| `requirements.txt` | Runtime dependencies |
-| `requirements-dev.txt` | Development and testing dependencies |
+| `05_Documentation/` | Dataset references, methodology notes, and supporting documentation |
+| `requirements.txt` | Shared runtime dependencies for notebooks and dashboard |
+| `requirements-dev.txt` | Additional notebook-kernel and development/testing dependencies |
 
 Each main folder contains a README describing its intended contents.
 
+## Environment setup
+
+Use Python and run the following commands from the repository root.
+
+Install the core project dependencies:
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+For notebook-kernel support and development/testing tools, install:
+
+```bash
+python -m pip install -r requirements-dev.txt
+```
+
+Run the dashboard:
+
+```bash
+python -m streamlit run 03_Dashboard/app.py
+```
+
+See `03_Dashboard/README.md` for dashboard test commands and validation notes.
+
 ## Dataset and audit considerations
 
-The repository currently retains Network IDS source files and a capture-independence audit. The audit findings are important limitations, not evidence that capture sessions or label semantics have been independently validated.
+The repository retains Network IDS source files and audit findings. These findings are important limitations, not evidence that capture sessions or label semantics have been independently validated.
 
 In particular:
 - Folder-derived labels must not automatically be treated as independently verified ground truth.
 - Different timestamp ranges do not, by themselves, prove independent capture sessions.
 - MAC addresses, protocol distributions, packet descriptions, and frame-number patterns are contextual clues, not confirmed capture identifiers.
 - A random row-level train/test split must not be presented as evidence of generalization to unseen capture sessions.
-
-See `05_Documentation/` for the supporting audit and methodology documentation.
 
 ## Data handling
 
@@ -49,11 +71,11 @@ See `05_Documentation/` for the supporting audit and methodology documentation.
 
 ## Dashboard
 
-The interactive dashboard is implemented with Streamlit. Its application code, supporting logic, configuration, dashboard data assets, and tests are maintained under `03_Dashboard/`.
+The interactive dashboard is implemented with Streamlit. Its application code, supporting logic, configuration, dashboard data assets, and tests are maintained under `03_Dashboard/`. It is an offline analytical reporting interface, not live network monitoring.
 
 ## Project status
 
-The repository is being organized for a clear, reproducible handoff. Notebook, dashboard, report, dependency, and documentation files will be added from the reviewed local project version. No model-performance claims are made here until the corresponding evaluation results and validation limitations are documented.
+The repository contains the six analysis notebooks and the dashboard package. Dependency files are maintained at the repository root so the notebooks and dashboard can share one reproducible environment. A final local browser launch check is still required for dashboard runtime sign-off.
 
 ## Disclaimer
 
