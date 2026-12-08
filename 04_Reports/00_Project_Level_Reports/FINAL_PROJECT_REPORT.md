@@ -160,15 +160,15 @@ Open the local URL printed by Streamlit.
 
 ## 11. Final handoff contents
 
-- `app.py` — Streamlit dashboard.
-- `dashboard_logic.py` — reusable filter logic.
+- `03_Dashboard/app.py` — Streamlit dashboard.
+- `03_Dashboard/dashboard_logic.py` — reusable filter logic.
 - `03_Dashboard/Data/verified_project_summary.json` — verified project summary data.
 - `03_Dashboard/Tests/test_dashboard_logic.py` — unit tests for filter logic and reconciliations.
 - `03_Dashboard/Tests/run_ui_smoke.py` — page and selection smoke scenarios.
 - `requirements.txt` / `requirements-dev.txt` — shared dependencies at the repository root.
 - `03_Dashboard/README.md` — setup and usage notes.
-- `FINAL_PROJECT_REPORT.md` — this report.
-- `SOURCE_TRACEABILITY.md` — mapping from dashboard/report content to source notebook phases.
+- `04_Reports/00_Project_Level_Reports/FINAL_PROJECT_REPORT.md` — this report.
+- `03_Dashboard/SOURCE_TRACEABILITY.md` — mapping from dashboard/report content to source notebook phases.
 
 ## 12. Completion status
 
