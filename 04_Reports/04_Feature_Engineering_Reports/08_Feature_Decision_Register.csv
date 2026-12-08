@@ -1,0 +1,1282 @@
+﻿File Name,Feature,Preliminary Recommendation,Reason,Source Column Present,Sample Missing (%),Unique Values
+10.csv,No.,Retain for further assessment,No automatic exclusion trigger,True,0.0,1219
+10.csv,Time,Retain for further assessment,No automatic exclusion trigger,True,0.0,1219
+10.csv,Source,Retain for further assessment,No automatic exclusion trigger,True,0.0,8
+10.csv,Destination,Retain for further assessment,No automatic exclusion trigger,True,0.0,7
+10.csv,Protocol,Retain for further assessment,No automatic exclusion trigger,True,0.0,7
+10.csv,Length,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,21
+10.csv,Info,Retain for further assessment,No automatic exclusion trigger,True,0.0,1202
+10.csv,frame number,Retain for further assessment,No automatic exclusion trigger,True,0.0,1219
+10.csv,frame length,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,21
+10.csv,Frame Time,Retain for further assessment,No automatic exclusion trigger,True,0.0,1219
+10.csv,Frame Time (Epoch),Retain for further assessment,No automatic exclusion trigger,True,0.0,1219
+10.csv,Frame Protocols,Retain for further assessment,No automatic exclusion trigger,True,0.0,8
+10.csv,Ethernet Source,Retain for further assessment,No automatic exclusion trigger,True,0.0,3
+10.csv,Ethernet Destination,Retain for further assessment,No automatic exclusion trigger,True,0.0,5
+10.csv,Ethernet Type,Retain for further assessment,No automatic exclusion trigger,True,0.0,3
+10.csv,IP Source,Retain for further assessment,No automatic exclusion trigger,True,0.41,5
+10.csv,IP Destination,Retain for further assessment,No automatic exclusion trigger,True,0.41,4
+10.csv,IP Length,Retain for further assessment,No automatic exclusion trigger,True,0.41,21
+10.csv,IP TTL,Retain for further assessment,No automatic exclusion trigger,True,0.41,13
+10.csv,IP Flags,Retain for further assessment,No automatic exclusion trigger,True,0.41,2
+10.csv,IP Fragment Offset,Review — constant in this file sample,Only one observed non-missing value,True,0.41,1
+10.csv,IP Protocol,Retain for further assessment,No automatic exclusion trigger,True,0.41,2
+10.csv,IP Version,Retain for further assessment,No automatic exclusion trigger,True,0.328,2
+10.csv,IP DSCP Field,Review — constant in this file sample,Only one observed non-missing value,True,0.41,1
+10.csv,IP Checksum,Retain for further assessment,No automatic exclusion trigger,True,0.41,1041
+10.csv,TCP Source Port,Retain for further assessment,No automatic exclusion trigger,True,5.086,635
+10.csv,TCP Destination Port,Retain for further assessment,No automatic exclusion trigger,True,5.086,453
+10.csv,TCP Length,Retain for further assessment,No automatic exclusion trigger,True,5.086,17
+10.csv,TCP Sequence Number,Retain for further assessment,No automatic exclusion trigger,True,5.086,93
+10.csv,TCP Acknowledgment Number,Retain for further assessment,No automatic exclusion trigger,True,5.086,72
+10.csv,TCP Flags,Retain for further assessment,No automatic exclusion trigger,True,5.086,8
+10.csv,TCP SYN Flag,Retain for further assessment,No automatic exclusion trigger,True,5.086,2
+10.csv,TCP ACK Flag,Retain for further assessment,No automatic exclusion trigger,True,5.086,2
+10.csv,TCP FIN Flag,Retain for further assessment,No automatic exclusion trigger,True,5.086,2
+10.csv,TCP RST Flag,Retain for further assessment,No automatic exclusion trigger,True,5.086,2
+10.csv,TCP Window Size,Retain for further assessment,No automatic exclusion trigger,True,5.086,8
+10.csv,TCP Checksum,Retain for further assessment,No automatic exclusion trigger,True,5.086,1148
+10.csv,TCP Stream,Retain for further assessment,No automatic exclusion trigger,True,5.086,1024
+10.csv,UDP Source Port,Review — very high missingness,Missingness is at least 95%,True,95.324,37
+10.csv,UDP Destination Port,Review — very high missingness,Missingness is at least 95%,True,95.324,22
+10.csv,UDP Length,Review — very high missingness,Missingness is at least 95%,True,95.324,2
+10.csv,UDP Checksum,Review — very high missingness,Missingness is at least 95%,True,95.324,57
+10.csv,ICMP Type,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+10.csv,ICMP Checksum,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+10.csv,HTTP Request Method,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+10.csv,HTTP Request URI,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+10.csv,HTTP Request Version,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+10.csv,HTTP Full URI,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+10.csv,HTTP Response Code,Review — constant in this file sample,Only one observed non-missing value,True,99.918,1
+10.csv,HTTP User-Agent,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+10.csv,HTTP Content-Length,Review — constant in this file sample,Only one observed non-missing value,True,99.918,1
+10.csv,HTTP Content Type,Review — constant in this file sample,Only one observed non-missing value,True,99.918,1
+10.csv,HTTP Cookie,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+10.csv,HTTP Host,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+10.csv,HTTP Referer,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+10.csv,HTTP Location,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+10.csv,HTTP Authorization,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+10.csv,HTTP Connection,Review — constant in this file sample,Only one observed non-missing value,True,99.918,1
+10.csv,DNS Query Name,Review — constant in this file sample,Only one observed non-missing value,True,95.324,1
+10.csv,DNS Query Type,Review — constant in this file sample,Only one observed non-missing value,True,95.324,1
+10.csv,deltatime,Not present in source schema,Column does not exist in this original CSV schema; not a missing-value case,False,,0
+12.csv,No.,Retain for further assessment,No automatic exclusion trigger,True,0.0,1398
+12.csv,Time,Retain for further assessment,No automatic exclusion trigger,True,0.0,1398
+12.csv,Source,Retain for further assessment,No automatic exclusion trigger,True,0.0,10
+12.csv,Destination,Retain for further assessment,No automatic exclusion trigger,True,0.0,10
+12.csv,Protocol,Retain for further assessment,No automatic exclusion trigger,True,0.0,7
+12.csv,Length,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,21
+12.csv,Info,Retain for further assessment,No automatic exclusion trigger,True,0.0,780
+12.csv,frame number,Retain for further assessment,No automatic exclusion trigger,True,0.0,1398
+12.csv,frame length,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,21
+12.csv,Frame Time,Retain for further assessment,No automatic exclusion trigger,True,0.0,1398
+12.csv,Frame Time (Epoch),Retain for further assessment,No automatic exclusion trigger,True,0.0,1397
+12.csv,Frame Protocols,Retain for further assessment,No automatic exclusion trigger,True,0.0,7
+12.csv,Ethernet Source,Retain for further assessment,No automatic exclusion trigger,True,0.0,4
+12.csv,Ethernet Destination,Retain for further assessment,No automatic exclusion trigger,True,0.0,5
+12.csv,Ethernet Type,Retain for further assessment,No automatic exclusion trigger,True,0.0,2
+12.csv,IP Source,Retain for further assessment,No automatic exclusion trigger,True,0.93,7
+12.csv,IP Destination,Retain for further assessment,No automatic exclusion trigger,True,0.93,7
+12.csv,IP Length,Retain for further assessment,No automatic exclusion trigger,True,0.93,21
+12.csv,IP TTL,Retain for further assessment,No automatic exclusion trigger,True,0.93,19
+12.csv,IP Flags,Retain for further assessment,No automatic exclusion trigger,True,0.93,2
+12.csv,IP Fragment Offset,Review — constant in this file sample,Only one observed non-missing value,True,0.93,1
+12.csv,IP Protocol,Retain for further assessment,No automatic exclusion trigger,True,0.93,2
+12.csv,IP Version,Review — constant in this file sample,Only one observed non-missing value,True,0.93,1
+12.csv,IP DSCP Field,Review — constant in this file sample,Only one observed non-missing value,True,0.93,1
+12.csv,IP Checksum,Retain for further assessment,No automatic exclusion trigger,True,0.93,1301
+12.csv,TCP Source Port,Retain for further assessment,No automatic exclusion trigger,True,7.797,568
+12.csv,TCP Destination Port,Retain for further assessment,No automatic exclusion trigger,True,7.797,614
+12.csv,TCP Length,Retain for further assessment,No automatic exclusion trigger,True,7.797,15
+12.csv,TCP Sequence Number,Retain for further assessment,No automatic exclusion trigger,True,7.797,27
+12.csv,TCP Acknowledgment Number,Retain for further assessment,No automatic exclusion trigger,True,7.797,31
+12.csv,TCP Flags,Retain for further assessment,No automatic exclusion trigger,True,7.797,6
+12.csv,TCP SYN Flag,Retain for further assessment,No automatic exclusion trigger,True,7.797,2
+12.csv,TCP ACK Flag,Retain for further assessment,No automatic exclusion trigger,True,7.797,2
+12.csv,TCP FIN Flag,Retain for further assessment,No automatic exclusion trigger,True,7.797,2
+12.csv,TCP RST Flag,Retain for further assessment,No automatic exclusion trigger,True,7.797,2
+12.csv,TCP Window Size,Retain for further assessment,No automatic exclusion trigger,True,7.797,13
+12.csv,TCP Checksum,Retain for further assessment,No automatic exclusion trigger,True,7.797,1277
+12.csv,TCP Stream,Retain for further assessment,No automatic exclusion trigger,True,7.797,1144
+12.csv,UDP Source Port,Retain for further assessment,No automatic exclusion trigger,True,93.133,55
+12.csv,UDP Destination Port,Retain for further assessment,No automatic exclusion trigger,True,93.133,44
+12.csv,UDP Length,Retain for further assessment,No automatic exclusion trigger,True,93.133,3
+12.csv,UDP Checksum,Retain for further assessment,No automatic exclusion trigger,True,93.133,96
+12.csv,ICMP Type,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+12.csv,ICMP Checksum,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+12.csv,HTTP Request Method,Review — constant in this file sample,Only one observed non-missing value,True,99.928,1
+12.csv,HTTP Request URI,Review — constant in this file sample,Only one observed non-missing value,True,99.928,1
+12.csv,HTTP Request Version,Review — constant in this file sample,Only one observed non-missing value,True,99.928,1
+12.csv,HTTP Full URI,Review — constant in this file sample,Only one observed non-missing value,True,99.928,1
+12.csv,HTTP Response Code,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+12.csv,HTTP User-Agent,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+12.csv,HTTP Content-Length,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+12.csv,HTTP Content Type,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+12.csv,HTTP Cookie,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+12.csv,HTTP Host,Review — constant in this file sample,Only one observed non-missing value,True,99.928,1
+12.csv,HTTP Referer,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+12.csv,HTTP Location,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+12.csv,HTTP Authorization,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+12.csv,HTTP Connection,Review — constant in this file sample,Only one observed non-missing value,True,99.928,1
+12.csv,DNS Query Name,Review — constant in this file sample,Only one observed non-missing value,True,93.205,1
+12.csv,DNS Query Type,Review — constant in this file sample,Only one observed non-missing value,True,93.205,1
+12.csv,deltatime,Not present in source schema,Column does not exist in this original CSV schema; not a missing-value case,False,,0
+3.csv,No.,Retain for further assessment,No automatic exclusion trigger,True,0.0,3182
+3.csv,Time,Retain for further assessment,No automatic exclusion trigger,True,0.0,3182
+3.csv,Source,Retain for further assessment,No automatic exclusion trigger,True,0.0,1687
+3.csv,Destination,Retain for further assessment,No automatic exclusion trigger,True,0.0,1497
+3.csv,Protocol,Retain for further assessment,No automatic exclusion trigger,True,0.0,2
+3.csv,Length,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,2
+3.csv,Info,Retain for further assessment,No automatic exclusion trigger,True,0.0,1671
+3.csv,frame number,Retain for further assessment,No automatic exclusion trigger,True,0.0,3182
+3.csv,frame length,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,2
+3.csv,Frame Time,Retain for further assessment,No automatic exclusion trigger,True,0.0,3182
+3.csv,Frame Time (Epoch),Retain for further assessment,No automatic exclusion trigger,True,0.0,3111
+3.csv,Frame Protocols,Retain for further assessment,No automatic exclusion trigger,True,0.0,2
+3.csv,Ethernet Source,Retain for further assessment,No automatic exclusion trigger,True,0.0,2
+3.csv,Ethernet Destination,Retain for further assessment,No automatic exclusion trigger,True,0.0,2
+3.csv,Ethernet Type,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+3.csv,IP Source,Retain for further assessment,No automatic exclusion trigger,True,0.0,3182
+3.csv,IP Destination,Retain for further assessment,No automatic exclusion trigger,True,0.0,1497
+3.csv,IP Length,Retain for further assessment,No automatic exclusion trigger,True,0.0,2
+3.csv,IP TTL,Retain for further assessment,No automatic exclusion trigger,True,0.0,2
+3.csv,IP Flags,Retain for further assessment,No automatic exclusion trigger,True,0.0,2
+3.csv,IP Fragment Offset,Retain for further assessment,No automatic exclusion trigger,True,0.0,2
+3.csv,IP Protocol,Retain for further assessment,No automatic exclusion trigger,True,0.0,2
+3.csv,IP Version,Retain for further assessment,No automatic exclusion trigger,True,0.0,2
+3.csv,IP DSCP Field,Retain for further assessment,No automatic exclusion trigger,True,0.0,2
+3.csv,IP Checksum,Retain for further assessment,No automatic exclusion trigger,True,0.0,3154
+3.csv,TCP Source Port,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+3.csv,TCP Destination Port,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+3.csv,TCP Length,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+3.csv,TCP Sequence Number,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+3.csv,TCP Acknowledgment Number,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+3.csv,TCP Flags,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+3.csv,TCP SYN Flag,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+3.csv,TCP ACK Flag,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+3.csv,TCP FIN Flag,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+3.csv,TCP RST Flag,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+3.csv,TCP Window Size,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+3.csv,TCP Checksum,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+3.csv,TCP Stream,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+3.csv,UDP Source Port,Retain for further assessment,No automatic exclusion trigger,True,0.0,3119
+3.csv,UDP Destination Port,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+3.csv,UDP Length,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+3.csv,UDP Checksum,Retain for further assessment,No automatic exclusion trigger,True,0.0,3085
+3.csv,ICMP Type,Review — constant in this file sample,Only one observed non-missing value,True,52.986,1
+3.csv,ICMP Checksum,Retain for further assessment,No automatic exclusion trigger,True,52.986,1475
+3.csv,HTTP Request Method,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+3.csv,HTTP Request URI,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+3.csv,HTTP Request Version,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+3.csv,HTTP Full URI,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+3.csv,HTTP Response Code,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+3.csv,HTTP User-Agent,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+3.csv,HTTP Content-Length,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+3.csv,HTTP Content Type,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+3.csv,HTTP Cookie,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+3.csv,HTTP Host,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+3.csv,HTTP Referer,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+3.csv,HTTP Location,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+3.csv,HTTP Authorization,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+3.csv,HTTP Connection,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+3.csv,DNS Query Name,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+3.csv,DNS Query Type,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+3.csv,deltatime,Not present in source schema,Column does not exist in this original CSV schema; not a missing-value case,False,,0
+5.csv,No.,Retain for further assessment,No automatic exclusion trigger,True,0.0,1357
+5.csv,Time,Retain for further assessment,No automatic exclusion trigger,True,0.0,1357
+5.csv,Source,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,2
+5.csv,Destination,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,3
+5.csv,Protocol,Retain for further assessment,No automatic exclusion trigger,True,0.0,6
+5.csv,Length,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,15
+5.csv,Info,Retain for further assessment,No automatic exclusion trigger,True,0.0,1355
+5.csv,frame number,Retain for further assessment,No automatic exclusion trigger,True,0.0,1357
+5.csv,frame length,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,15
+5.csv,Frame Time,Retain for further assessment,No automatic exclusion trigger,True,0.0,1357
+5.csv,Frame Time (Epoch),Retain for further assessment,No automatic exclusion trigger,True,0.0,45
+5.csv,Frame Protocols,Retain for further assessment,No automatic exclusion trigger,True,0.0,9
+5.csv,Ethernet Source,Retain for further assessment,No automatic exclusion trigger,True,0.0,2
+5.csv,Ethernet Destination,Retain for further assessment,No automatic exclusion trigger,True,0.0,3
+5.csv,Ethernet Type,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+5.csv,IP Source,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,2
+5.csv,IP Destination,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,3
+5.csv,IP Length,Retain for further assessment,No automatic exclusion trigger,True,0.0,16
+5.csv,IP TTL,Retain for further assessment,No automatic exclusion trigger,True,0.0,24
+5.csv,IP Flags,Retain for further assessment,No automatic exclusion trigger,True,0.0,2
+5.csv,IP Fragment Offset,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+5.csv,IP Protocol,Retain for further assessment,No automatic exclusion trigger,True,0.0,2
+5.csv,IP Version,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+5.csv,IP DSCP Field,Retain for further assessment,No automatic exclusion trigger,True,0.0,3
+5.csv,IP Checksum,Retain for further assessment,No automatic exclusion trigger,True,0.0,668
+5.csv,TCP Source Port,Retain for further assessment,No automatic exclusion trigger,True,0.368,711
+5.csv,TCP Destination Port,Retain for further assessment,No automatic exclusion trigger,True,0.368,667
+5.csv,TCP Length,Retain for further assessment,No automatic exclusion trigger,True,0.368,13
+5.csv,TCP Sequence Number,Retain for further assessment,No automatic exclusion trigger,True,0.368,16
+5.csv,TCP Acknowledgment Number,Retain for further assessment,No automatic exclusion trigger,True,0.368,22
+5.csv,TCP Flags,Retain for further assessment,No automatic exclusion trigger,True,0.368,7
+5.csv,TCP SYN Flag,Retain for further assessment,No automatic exclusion trigger,True,0.368,2
+5.csv,TCP ACK Flag,Retain for further assessment,No automatic exclusion trigger,True,0.368,2
+5.csv,TCP FIN Flag,Retain for further assessment,No automatic exclusion trigger,True,0.368,2
+5.csv,TCP RST Flag,Retain for further assessment,No automatic exclusion trigger,True,0.368,2
+5.csv,TCP Window Size,Retain for further assessment,No automatic exclusion trigger,True,0.368,9
+5.csv,TCP Checksum,Retain for further assessment,No automatic exclusion trigger,True,0.368,1342
+5.csv,TCP Stream,Retain for further assessment,No automatic exclusion trigger,True,0.368,1343
+5.csv,UDP Source Port,Review — very high missingness,Missingness is at least 95%,True,99.632,5
+5.csv,UDP Destination Port,Review — constant in this file sample,Only one observed non-missing value,True,99.632,1
+5.csv,UDP Length,Review — constant in this file sample,Only one observed non-missing value,True,99.632,1
+5.csv,UDP Checksum,Review — very high missingness,Missingness is at least 95%,True,99.632,5
+5.csv,ICMP Type,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+5.csv,ICMP Checksum,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+5.csv,HTTP Request Method,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+5.csv,HTTP Request URI,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+5.csv,HTTP Request Version,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+5.csv,HTTP Full URI,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+5.csv,HTTP Response Code,Review — constant in this file sample,Only one observed non-missing value,True,99.779,1
+5.csv,HTTP User-Agent,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+5.csv,HTTP Content-Length,Review — constant in this file sample,Only one observed non-missing value,True,99.779,1
+5.csv,HTTP Content Type,Review — constant in this file sample,Only one observed non-missing value,True,99.779,1
+5.csv,HTTP Cookie,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+5.csv,HTTP Host,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+5.csv,HTTP Referer,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+5.csv,HTTP Location,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+5.csv,HTTP Authorization,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+5.csv,HTTP Connection,Review — constant in this file sample,Only one observed non-missing value,True,99.779,1
+5.csv,DNS Query Name,Review — very high missingness,Missingness is at least 95%,True,99.558,2
+5.csv,DNS Query Type,Review — very high missingness,Missingness is at least 95%,True,99.558,2
+5.csv,deltatime,Not present in source schema,Column does not exist in this original CSV schema; not a missing-value case,False,,0
+6.csv,No.,Retain for further assessment,No automatic exclusion trigger,True,0.0,1623
+6.csv,Time,Retain for further assessment,No automatic exclusion trigger,True,0.0,1623
+6.csv,Source,Retain for further assessment,No automatic exclusion trigger,True,0.0,7
+6.csv,Destination,Retain for further assessment,No automatic exclusion trigger,True,0.0,8
+6.csv,Protocol,Retain for further assessment,No automatic exclusion trigger,True,0.0,15
+6.csv,Length,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,56
+6.csv,Info,Retain for further assessment,No automatic exclusion trigger,True,0.0,1595
+6.csv,frame number,Retain for further assessment,No automatic exclusion trigger,True,0.0,1623
+6.csv,frame length,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,56
+6.csv,Frame Time,Retain for further assessment,No automatic exclusion trigger,True,0.0,1623
+6.csv,Frame Time (Epoch),Retain for further assessment,No automatic exclusion trigger,True,0.0,1614
+6.csv,Frame Protocols,Retain for further assessment,No automatic exclusion trigger,True,0.0,19
+6.csv,Ethernet Source,Retain for further assessment,No automatic exclusion trigger,True,0.0,4
+6.csv,Ethernet Destination,Retain for further assessment,No automatic exclusion trigger,True,0.0,4
+6.csv,Ethernet Type,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+6.csv,IP Source,Retain for further assessment,No automatic exclusion trigger,True,0.0,8
+6.csv,IP Destination,Retain for further assessment,No automatic exclusion trigger,True,0.0,9
+6.csv,IP Length,Retain for further assessment,No automatic exclusion trigger,True,0.0,57
+6.csv,IP TTL,Retain for further assessment,No automatic exclusion trigger,True,0.0,39
+6.csv,IP Flags,Retain for further assessment,No automatic exclusion trigger,True,0.0,5
+6.csv,IP Fragment Offset,Retain for further assessment,No automatic exclusion trigger,True,0.0,3
+6.csv,IP Protocol,Retain for further assessment,No automatic exclusion trigger,True,0.0,3
+6.csv,IP Version,Retain for further assessment,No automatic exclusion trigger,True,0.0,2
+6.csv,IP DSCP Field,Retain for further assessment,No automatic exclusion trigger,True,0.0,2
+6.csv,IP Checksum,Retain for further assessment,No automatic exclusion trigger,True,0.0,1451
+6.csv,TCP Source Port,Retain for further assessment,No automatic exclusion trigger,True,3.512,270
+6.csv,TCP Destination Port,Retain for further assessment,No automatic exclusion trigger,True,3.512,275
+6.csv,TCP Length,Retain for further assessment,No automatic exclusion trigger,True,3.512,36
+6.csv,TCP Sequence Number,Retain for further assessment,No automatic exclusion trigger,True,3.512,805
+6.csv,TCP Acknowledgment Number,Retain for further assessment,No automatic exclusion trigger,True,3.512,521
+6.csv,TCP Flags,Retain for further assessment,No automatic exclusion trigger,True,3.512,8
+6.csv,TCP SYN Flag,Retain for further assessment,No automatic exclusion trigger,True,3.512,2
+6.csv,TCP ACK Flag,Retain for further assessment,No automatic exclusion trigger,True,3.512,2
+6.csv,TCP FIN Flag,Retain for further assessment,No automatic exclusion trigger,True,3.512,2
+6.csv,TCP RST Flag,Retain for further assessment,No automatic exclusion trigger,True,3.512,2
+6.csv,TCP Window Size,Retain for further assessment,No automatic exclusion trigger,True,3.512,13
+6.csv,TCP Checksum,Retain for further assessment,No automatic exclusion trigger,True,3.512,748
+6.csv,TCP Stream,Retain for further assessment,No automatic exclusion trigger,True,3.512,337
+6.csv,UDP Source Port,Review — very high missingness,Missingness is at least 95%,True,96.55,17
+6.csv,UDP Destination Port,Review — very high missingness,Missingness is at least 95%,True,96.55,51
+6.csv,UDP Length,Review — very high missingness,Missingness is at least 95%,True,96.55,17
+6.csv,UDP Checksum,Review — very high missingness,Missingness is at least 95%,True,96.55,56
+6.csv,ICMP Type,Review — constant in this file sample,Only one observed non-missing value,True,98.46,1
+6.csv,ICMP Checksum,Review — very high missingness,Missingness is at least 95%,True,98.46,7
+6.csv,HTTP Request Method,Review — very high missingness,Missingness is at least 95%,True,99.754,4
+6.csv,HTTP Request URI,Review — very high missingness,Missingness is at least 95%,True,99.754,3
+6.csv,HTTP Request Version,Review — constant in this file sample,Only one observed non-missing value,True,99.754,1
+6.csv,HTTP Full URI,Review — very high missingness,Missingness is at least 95%,True,99.754,3
+6.csv,HTTP Response Code,Review — very high missingness,Missingness is at least 95%,True,99.815,3
+6.csv,HTTP User-Agent,Review — constant in this file sample,Only one observed non-missing value,True,99.754,1
+6.csv,HTTP Content-Length,Review — very high missingness,Missingness is at least 95%,True,99.815,3
+6.csv,HTTP Content Type,Review — constant in this file sample,Only one observed non-missing value,True,99.938,1
+6.csv,HTTP Cookie,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+6.csv,HTTP Host,Review — constant in this file sample,Only one observed non-missing value,True,99.754,1
+6.csv,HTTP Referer,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+6.csv,HTTP Location,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+6.csv,HTTP Authorization,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+6.csv,HTTP Connection,Review — constant in this file sample,Only one observed non-missing value,True,99.63,1
+6.csv,DNS Query Name,Review — very high missingness,Missingness is at least 95%,True,99.754,3
+6.csv,DNS Query Type,Review — very high missingness,Missingness is at least 95%,True,99.754,3
+6.csv,deltatime,Not present in source schema,Column does not exist in this original CSV schema; not a missing-value case,False,,0
+7.csv,No.,Retain for further assessment,No automatic exclusion trigger,True,0.0,2789
+7.csv,Time,Retain for further assessment,No automatic exclusion trigger,True,0.0,2789
+7.csv,Source,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,2
+7.csv,Destination,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,3
+7.csv,Protocol,Retain for further assessment,No automatic exclusion trigger,True,0.0,4
+7.csv,Length,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,41
+7.csv,Info,Retain for further assessment,No automatic exclusion trigger,True,0.0,2524
+7.csv,frame number,Retain for further assessment,No automatic exclusion trigger,True,0.0,2789
+7.csv,frame length,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,41
+7.csv,Frame Time,Retain for further assessment,No automatic exclusion trigger,True,0.0,2789
+7.csv,Frame Time (Epoch),Retain for further assessment,No automatic exclusion trigger,True,0.0,2783
+7.csv,Frame Protocols,Retain for further assessment,No automatic exclusion trigger,True,0.0,6
+7.csv,Ethernet Source,Retain for further assessment,No automatic exclusion trigger,True,0.0,2
+7.csv,Ethernet Destination,Retain for further assessment,No automatic exclusion trigger,True,0.0,3
+7.csv,Ethernet Type,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+7.csv,IP Source,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,2
+7.csv,IP Destination,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,3
+7.csv,IP Length,Retain for further assessment,No automatic exclusion trigger,True,0.0,41
+7.csv,IP TTL,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+7.csv,IP Flags,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+7.csv,IP Fragment Offset,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+7.csv,IP Protocol,Retain for further assessment,No automatic exclusion trigger,True,0.0,2
+7.csv,IP Version,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+7.csv,IP DSCP Field,Retain for further assessment,No automatic exclusion trigger,True,0.0,2
+7.csv,IP Checksum,Retain for further assessment,No automatic exclusion trigger,True,0.0,2469
+7.csv,TCP Source Port,Retain for further assessment,No automatic exclusion trigger,True,0.036,1579
+7.csv,TCP Destination Port,Retain for further assessment,No automatic exclusion trigger,True,0.036,1106
+7.csv,TCP Length,Retain for further assessment,No automatic exclusion trigger,True,0.036,38
+7.csv,TCP Sequence Number,Retain for further assessment,No automatic exclusion trigger,True,0.036,46
+7.csv,TCP Acknowledgment Number,Retain for further assessment,No automatic exclusion trigger,True,0.036,48
+7.csv,TCP Flags,Retain for further assessment,No automatic exclusion trigger,True,0.036,6
+7.csv,TCP SYN Flag,Retain for further assessment,No automatic exclusion trigger,True,0.036,2
+7.csv,TCP ACK Flag,Retain for further assessment,No automatic exclusion trigger,True,0.036,2
+7.csv,TCP FIN Flag,Retain for further assessment,No automatic exclusion trigger,True,0.036,2
+7.csv,TCP RST Flag,Retain for further assessment,No automatic exclusion trigger,True,0.036,2
+7.csv,TCP Window Size,Retain for further assessment,No automatic exclusion trigger,True,0.036,9
+7.csv,TCP Checksum,Retain for further assessment,No automatic exclusion trigger,True,0.036,2732
+7.csv,TCP Stream,Retain for further assessment,No automatic exclusion trigger,True,0.036,2661
+7.csv,UDP Source Port,Review — constant in this file sample,Only one observed non-missing value,True,99.964,1
+7.csv,UDP Destination Port,Review — constant in this file sample,Only one observed non-missing value,True,99.964,1
+7.csv,UDP Length,Review — constant in this file sample,Only one observed non-missing value,True,99.964,1
+7.csv,UDP Checksum,Review — constant in this file sample,Only one observed non-missing value,True,99.964,1
+7.csv,ICMP Type,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+7.csv,ICMP Checksum,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+7.csv,HTTP Request Method,Review — constant in this file sample,Only one observed non-missing value,True,89.53,1
+7.csv,HTTP Request URI,Retain for further assessment,No automatic exclusion trigger,True,89.53,292
+7.csv,HTTP Request Version,Review — constant in this file sample,Only one observed non-missing value,True,89.53,1
+7.csv,HTTP Full URI,Retain for further assessment,No automatic exclusion trigger,True,89.53,292
+7.csv,HTTP Response Code,Review — constant in this file sample,Only one observed non-missing value,True,90.463,1
+7.csv,HTTP User-Agent,Review — constant in this file sample,Only one observed non-missing value,True,89.53,1
+7.csv,HTTP Content-Length,Retain for further assessment,No automatic exclusion trigger,True,90.463,17
+7.csv,HTTP Content Type,Retain for further assessment,No automatic exclusion trigger,True,79.993,3
+7.csv,HTTP Cookie,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+7.csv,HTTP Host,Review — constant in this file sample,Only one observed non-missing value,True,89.53,1
+7.csv,HTTP Referer,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+7.csv,HTTP Location,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+7.csv,HTTP Authorization,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+7.csv,HTTP Connection,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+7.csv,DNS Query Name,Review — constant in this file sample,Only one observed non-missing value,True,99.964,1
+7.csv,DNS Query Type,Review — constant in this file sample,Only one observed non-missing value,True,99.964,1
+7.csv,deltatime,Not present in source schema,Column does not exist in this original CSV schema; not a missing-value case,False,,0
+9.csv,No.,Retain for further assessment,No automatic exclusion trigger,True,0.0,2128
+9.csv,Time,Retain for further assessment,No automatic exclusion trigger,True,0.0,2128
+9.csv,Source,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,2
+9.csv,Destination,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,3
+9.csv,Protocol,Retain for further assessment,No automatic exclusion trigger,True,0.0,3
+9.csv,Length,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,203
+9.csv,Info,Retain for further assessment,No automatic exclusion trigger,True,0.0,1098
+9.csv,frame number,Retain for further assessment,No automatic exclusion trigger,True,0.0,2128
+9.csv,frame length,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,203
+9.csv,Frame Time,Retain for further assessment,No automatic exclusion trigger,True,0.0,2128
+9.csv,Frame Time (Epoch),Retain for further assessment,No automatic exclusion trigger,True,0.0,1764
+9.csv,Frame Protocols,Retain for further assessment,No automatic exclusion trigger,True,0.0,14
+9.csv,Ethernet Source,Retain for further assessment,No automatic exclusion trigger,True,0.0,2
+9.csv,Ethernet Destination,Retain for further assessment,No automatic exclusion trigger,True,0.0,3
+9.csv,Ethernet Type,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+9.csv,IP Source,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,2
+9.csv,IP Destination,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,3
+9.csv,IP Length,Retain for further assessment,No automatic exclusion trigger,True,0.0,203
+9.csv,IP TTL,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+9.csv,IP Flags,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+9.csv,IP Fragment Offset,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+9.csv,IP Protocol,Retain for further assessment,No automatic exclusion trigger,True,0.0,2
+9.csv,IP Version,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+9.csv,IP DSCP Field,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+9.csv,IP Checksum,Retain for further assessment,No automatic exclusion trigger,True,0.0,1858
+9.csv,TCP Source Port,Retain for further assessment,No automatic exclusion trigger,True,0.188,46
+9.csv,TCP Destination Port,Retain for further assessment,No automatic exclusion trigger,True,0.188,46
+9.csv,TCP Length,Retain for further assessment,No automatic exclusion trigger,True,0.188,200
+9.csv,TCP Sequence Number,Retain for further assessment,No automatic exclusion trigger,True,0.188,1087
+9.csv,TCP Acknowledgment Number,Retain for further assessment,No automatic exclusion trigger,True,0.188,1115
+9.csv,TCP Flags,Retain for further assessment,No automatic exclusion trigger,True,0.188,5
+9.csv,TCP SYN Flag,Retain for further assessment,No automatic exclusion trigger,True,0.188,2
+9.csv,TCP ACK Flag,Retain for further assessment,No automatic exclusion trigger,True,0.188,2
+9.csv,TCP FIN Flag,Retain for further assessment,No automatic exclusion trigger,True,0.188,2
+9.csv,TCP RST Flag,Review — constant in this file sample,Only one observed non-missing value,True,0.188,1
+9.csv,TCP Window Size,Retain for further assessment,No automatic exclusion trigger,True,0.188,322
+9.csv,TCP Checksum,Retain for further assessment,No automatic exclusion trigger,True,0.188,2063
+9.csv,TCP Stream,Retain for further assessment,No automatic exclusion trigger,True,0.188,45
+9.csv,UDP Source Port,Review — constant in this file sample,Only one observed non-missing value,True,99.812,1
+9.csv,UDP Destination Port,Review — constant in this file sample,Only one observed non-missing value,True,99.812,1
+9.csv,UDP Length,Review — very high missingness,Missingness is at least 95%,True,99.812,2
+9.csv,UDP Checksum,Review — very high missingness,Missingness is at least 95%,True,99.812,4
+9.csv,ICMP Type,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+9.csv,ICMP Checksum,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+9.csv,HTTP Request Method,Retain for further assessment,No automatic exclusion trigger,True,73.778,2
+9.csv,HTTP Request URI,Retain for further assessment,No automatic exclusion trigger,True,73.778,79
+9.csv,HTTP Request Version,Review — constant in this file sample,Only one observed non-missing value,True,73.778,1
+9.csv,HTTP Full URI,Retain for further assessment,No automatic exclusion trigger,True,73.778,79
+9.csv,HTTP Response Code,Retain for further assessment,No automatic exclusion trigger,True,74.295,4
+9.csv,HTTP User-Agent,Review — constant in this file sample,Only one observed non-missing value,True,73.778,1
+9.csv,HTTP Content-Length,Review — very high missingness,Missingness is at least 95%,True,96.664,51
+9.csv,HTTP Content Type,Review — very high missingness,Missingness is at least 95%,True,96.006,11
+9.csv,HTTP Cookie,Retain for further assessment,No automatic exclusion trigger,True,73.778,2
+9.csv,HTTP Host,Review — constant in this file sample,Only one observed non-missing value,True,73.778,1
+9.csv,HTTP Referer,Retain for further assessment,No automatic exclusion trigger,True,73.825,12
+9.csv,HTTP Location,Review — constant in this file sample,Only one observed non-missing value,True,99.953,1
+9.csv,HTTP Authorization,Review — constant in this file sample,Only one observed non-missing value,True,76.034,1
+9.csv,HTTP Connection,Retain for further assessment,No automatic exclusion trigger,True,48.073,2
+9.csv,DNS Query Name,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+9.csv,DNS Query Type,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+9.csv,deltatime,Not present in source schema,Column does not exist in this original CSV schema; not a missing-value case,False,,0
+DDOS ICMP.csv,No.,Retain for further assessment,No automatic exclusion trigger,True,0.0,2000
+DDOS ICMP.csv,Time,Retain for further assessment,No automatic exclusion trigger,True,0.0,2000
+DDOS ICMP.csv,Source,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,2
+DDOS ICMP.csv,Destination,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,2
+DDOS ICMP.csv,Protocol,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+DDOS ICMP.csv,Length,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,9
+DDOS ICMP.csv,Info,Retain for further assessment,No automatic exclusion trigger,True,0.0,2000
+DDOS ICMP.csv,frame number,Retain for further assessment,No automatic exclusion trigger,True,0.0,2000
+DDOS ICMP.csv,frame length,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,9
+DDOS ICMP.csv,Frame Time,Retain for further assessment,No automatic exclusion trigger,True,0.0,2000
+DDOS ICMP.csv,Frame Time (Epoch),Retain for further assessment,No automatic exclusion trigger,True,0.0,1998
+DDOS ICMP.csv,Frame Protocols,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+DDOS ICMP.csv,Ethernet Source,Retain for further assessment,No automatic exclusion trigger,True,0.0,2
+DDOS ICMP.csv,Ethernet Destination,Retain for further assessment,No automatic exclusion trigger,True,0.0,2
+DDOS ICMP.csv,Ethernet Type,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+DDOS ICMP.csv,IP Source,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,2
+DDOS ICMP.csv,IP Destination,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,2
+DDOS ICMP.csv,IP Length,Retain for further assessment,No automatic exclusion trigger,True,0.0,10
+DDOS ICMP.csv,IP TTL,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+DDOS ICMP.csv,IP Flags,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+DDOS ICMP.csv,IP Fragment Offset,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+DDOS ICMP.csv,IP Protocol,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+DDOS ICMP.csv,IP Version,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+DDOS ICMP.csv,IP DSCP Field,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+DDOS ICMP.csv,IP Checksum,Retain for further assessment,No automatic exclusion trigger,True,0.0,1976
+DDOS ICMP.csv,TCP Source Port,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+DDOS ICMP.csv,TCP Destination Port,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+DDOS ICMP.csv,TCP Length,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+DDOS ICMP.csv,TCP Sequence Number,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+DDOS ICMP.csv,TCP Acknowledgment Number,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+DDOS ICMP.csv,TCP Flags,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+DDOS ICMP.csv,TCP SYN Flag,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+DDOS ICMP.csv,TCP ACK Flag,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+DDOS ICMP.csv,TCP FIN Flag,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+DDOS ICMP.csv,TCP RST Flag,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+DDOS ICMP.csv,TCP Window Size,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+DDOS ICMP.csv,TCP Checksum,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+DDOS ICMP.csv,TCP Stream,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+DDOS ICMP.csv,UDP Source Port,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+DDOS ICMP.csv,UDP Destination Port,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+DDOS ICMP.csv,UDP Length,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+DDOS ICMP.csv,UDP Checksum,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+DDOS ICMP.csv,ICMP Type,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+DDOS ICMP.csv,ICMP Checksum,Retain for further assessment,No automatic exclusion trigger,True,0.0,1978
+DDOS ICMP.csv,HTTP Request Method,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+DDOS ICMP.csv,HTTP Request URI,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+DDOS ICMP.csv,HTTP Request Version,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+DDOS ICMP.csv,HTTP Full URI,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+DDOS ICMP.csv,HTTP Response Code,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+DDOS ICMP.csv,HTTP User-Agent,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+DDOS ICMP.csv,HTTP Content-Length,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+DDOS ICMP.csv,HTTP Content Type,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+DDOS ICMP.csv,HTTP Cookie,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+DDOS ICMP.csv,HTTP Host,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+DDOS ICMP.csv,HTTP Referer,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+DDOS ICMP.csv,HTTP Location,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+DDOS ICMP.csv,HTTP Authorization,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+DDOS ICMP.csv,HTTP Connection,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+DDOS ICMP.csv,DNS Query Name,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+DDOS ICMP.csv,DNS Query Type,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+DDOS ICMP.csv,deltatime,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+DDOSRAW.csv,No.,Retain for further assessment,No automatic exclusion trigger,True,0.0,3265
+DDOSRAW.csv,Time,Retain for further assessment,No automatic exclusion trigger,True,0.0,3265
+DDOSRAW.csv,Source,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+DDOSRAW.csv,Destination,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+DDOSRAW.csv,Protocol,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+DDOSRAW.csv,Length,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,46
+DDOSRAW.csv,Info,Retain for further assessment,No automatic exclusion trigger,True,0.0,46
+DDOSRAW.csv,frame number,Retain for further assessment,No automatic exclusion trigger,True,0.0,3265
+DDOSRAW.csv,frame length,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,46
+DDOSRAW.csv,Frame Time,Retain for further assessment,No automatic exclusion trigger,True,0.0,3265
+DDOSRAW.csv,Frame Time (Epoch),Retain for further assessment,No automatic exclusion trigger,True,0.0,3258
+DDOSRAW.csv,Frame Protocols,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+DDOSRAW.csv,Ethernet Source,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+DDOSRAW.csv,Ethernet Destination,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+DDOSRAW.csv,Ethernet Type,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+DDOSRAW.csv,IP Source,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+DDOSRAW.csv,IP Destination,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+DDOSRAW.csv,IP Length,Retain for further assessment,No automatic exclusion trigger,True,0.0,46
+DDOSRAW.csv,IP TTL,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+DDOSRAW.csv,IP Flags,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+DDOSRAW.csv,IP Fragment Offset,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+DDOSRAW.csv,IP Protocol,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+DDOSRAW.csv,IP Version,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+DDOSRAW.csv,IP DSCP Field,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+DDOSRAW.csv,IP Checksum,Retain for further assessment,No automatic exclusion trigger,True,0.0,3182
+DDOSRAW.csv,TCP Source Port,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+DDOSRAW.csv,TCP Destination Port,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+DDOSRAW.csv,TCP Length,Retain for further assessment,No automatic exclusion trigger,True,0.0,46
+DDOSRAW.csv,TCP Sequence Number,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+DDOSRAW.csv,TCP Acknowledgment Number,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+DDOSRAW.csv,TCP Flags,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+DDOSRAW.csv,TCP SYN Flag,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+DDOSRAW.csv,TCP ACK Flag,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+DDOSRAW.csv,TCP FIN Flag,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+DDOSRAW.csv,TCP RST Flag,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+DDOSRAW.csv,TCP Window Size,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+DDOSRAW.csv,TCP Checksum,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+DDOSRAW.csv,TCP Stream,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+DDOSRAW.csv,UDP Source Port,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+DDOSRAW.csv,UDP Destination Port,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+DDOSRAW.csv,UDP Length,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+DDOSRAW.csv,UDP Checksum,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+DDOSRAW.csv,ICMP Type,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+DDOSRAW.csv,ICMP Checksum,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+DDOSRAW.csv,HTTP Request Method,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+DDOSRAW.csv,HTTP Request URI,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+DDOSRAW.csv,HTTP Request Version,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+DDOSRAW.csv,HTTP Full URI,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+DDOSRAW.csv,HTTP Response Code,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+DDOSRAW.csv,HTTP User-Agent,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+DDOSRAW.csv,HTTP Content-Length,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+DDOSRAW.csv,HTTP Content Type,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+DDOSRAW.csv,HTTP Cookie,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+DDOSRAW.csv,HTTP Host,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+DDOSRAW.csv,HTTP Referer,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+DDOSRAW.csv,HTTP Location,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+DDOSRAW.csv,HTTP Authorization,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+DDOSRAW.csv,HTTP Connection,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+DDOSRAW.csv,DNS Query Name,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+DDOSRAW.csv,DNS Query Type,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+DDOSRAW.csv,deltatime,Retain for further assessment,No automatic exclusion trigger,True,0.0,2200
+DOS_csvvvv.csv,No.,Retain for further assessment,No automatic exclusion trigger,True,0.0,3693
+DOS_csvvvv.csv,Time,Retain for further assessment,No automatic exclusion trigger,True,0.0,3641
+DOS_csvvvv.csv,Source,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,4
+DOS_csvvvv.csv,Destination,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,4
+DOS_csvvvv.csv,Protocol,Retain for further assessment,No automatic exclusion trigger,True,0.0,5
+DOS_csvvvv.csv,Length,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,54
+DOS_csvvvv.csv,Info,Retain for further assessment,No automatic exclusion trigger,True,0.0,3458
+DOS_csvvvv.csv,frame number,Not present in source schema,Column does not exist in this original CSV schema; not a missing-value case,False,,0
+DOS_csvvvv.csv,frame length,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,54
+DOS_csvvvv.csv,Frame Time,Retain for further assessment,No automatic exclusion trigger,True,0.0,3641
+DOS_csvvvv.csv,Frame Time (Epoch),Retain for further assessment,No automatic exclusion trigger,True,0.0,3627
+DOS_csvvvv.csv,Frame Protocols,Retain for further assessment,No automatic exclusion trigger,True,0.0,7
+DOS_csvvvv.csv,Ethernet Source,Retain for further assessment,No automatic exclusion trigger,True,0.0,4
+DOS_csvvvv.csv,Ethernet Destination,Retain for further assessment,No automatic exclusion trigger,True,0.0,3
+DOS_csvvvv.csv,Ethernet Type,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+DOS_csvvvv.csv,IP Source,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,4
+DOS_csvvvv.csv,IP Destination,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,4
+DOS_csvvvv.csv,IP Length,Retain for further assessment,No automatic exclusion trigger,True,0.0,55
+DOS_csvvvv.csv,IP TTL,Retain for further assessment,No automatic exclusion trigger,True,0.0,2
+DOS_csvvvv.csv,IP Flags,Retain for further assessment,No automatic exclusion trigger,True,0.0,2
+DOS_csvvvv.csv,IP Fragment Offset,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+DOS_csvvvv.csv,IP Protocol,Retain for further assessment,No automatic exclusion trigger,True,0.0,3
+DOS_csvvvv.csv,IP Version,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+DOS_csvvvv.csv,IP DSCP Field,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+DOS_csvvvv.csv,IP Checksum,Retain for further assessment,No automatic exclusion trigger,True,0.0,3395
+DOS_csvvvv.csv,TCP Source Port,Retain for further assessment,No automatic exclusion trigger,True,24.56,1558
+DOS_csvvvv.csv,TCP Destination Port,Retain for further assessment,No automatic exclusion trigger,True,24.56,1083
+DOS_csvvvv.csv,TCP Length,Retain for further assessment,No automatic exclusion trigger,True,24.56,51
+DOS_csvvvv.csv,TCP Sequence Number,Retain for further assessment,No automatic exclusion trigger,True,24.56,90
+DOS_csvvvv.csv,TCP Acknowledgment Number,Retain for further assessment,No automatic exclusion trigger,True,24.56,86
+DOS_csvvvv.csv,TCP Flags,Retain for further assessment,No automatic exclusion trigger,True,24.56,5
+DOS_csvvvv.csv,TCP SYN Flag,Retain for further assessment,No automatic exclusion trigger,True,24.56,2
+DOS_csvvvv.csv,TCP ACK Flag,Retain for further assessment,No automatic exclusion trigger,True,24.56,2
+DOS_csvvvv.csv,TCP FIN Flag,Retain for further assessment,No automatic exclusion trigger,True,24.56,2
+DOS_csvvvv.csv,TCP RST Flag,Review — constant in this file sample,Only one observed non-missing value,True,24.56,1
+DOS_csvvvv.csv,TCP Window Size,Retain for further assessment,No automatic exclusion trigger,True,24.56,12
+DOS_csvvvv.csv,TCP Checksum,Retain for further assessment,No automatic exclusion trigger,True,24.56,2516
+DOS_csvvvv.csv,TCP Stream,Retain for further assessment,No automatic exclusion trigger,True,24.56,2582
+DOS_csvvvv.csv,UDP Source Port,Review — constant in this file sample,Only one observed non-missing value,True,99.973,1
+DOS_csvvvv.csv,UDP Destination Port,Review — constant in this file sample,Only one observed non-missing value,True,99.973,1
+DOS_csvvvv.csv,UDP Length,Review — constant in this file sample,Only one observed non-missing value,True,99.973,1
+DOS_csvvvv.csv,UDP Checksum,Review — constant in this file sample,Only one observed non-missing value,True,99.973,1
+DOS_csvvvv.csv,ICMP Type,Review — constant in this file sample,Only one observed non-missing value,True,75.467,1
+DOS_csvvvv.csv,ICMP Checksum,Retain for further assessment,No automatic exclusion trigger,True,75.467,904
+DOS_csvvvv.csv,HTTP Request Method,Review — constant in this file sample,Only one observed non-missing value,True,93.61,1
+DOS_csvvvv.csv,HTTP Request URI,Retain for further assessment,No automatic exclusion trigger,True,93.61,236
+DOS_csvvvv.csv,HTTP Request Version,Review — constant in this file sample,Only one observed non-missing value,True,93.61,1
+DOS_csvvvv.csv,HTTP Full URI,Retain for further assessment,No automatic exclusion trigger,True,93.61,236
+DOS_csvvvv.csv,HTTP Response Code,Review — constant in this file sample,Only one observed non-missing value,True,95.099,1
+DOS_csvvvv.csv,HTTP User-Agent,Retain for further assessment,No automatic exclusion trigger,True,93.61,6
+DOS_csvvvv.csv,HTTP Content-Length,Review — constant in this file sample,Only one observed non-missing value,True,95.099,1
+DOS_csvvvv.csv,HTTP Content Type,Review — constant in this file sample,Only one observed non-missing value,True,95.099,1
+DOS_csvvvv.csv,HTTP Cookie,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+DOS_csvvvv.csv,HTTP Host,Review — constant in this file sample,Only one observed non-missing value,True,93.61,1
+DOS_csvvvv.csv,HTTP Referer,Retain for further assessment,No automatic exclusion trigger,True,93.61,6
+DOS_csvvvv.csv,HTTP Location,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+DOS_csvvvv.csv,HTTP Authorization,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+DOS_csvvvv.csv,HTTP Connection,Retain for further assessment,No automatic exclusion trigger,True,88.708,2
+DOS_csvvvv.csv,DNS Query Name,Review — constant in this file sample,Only one observed non-missing value,True,99.973,1
+DOS_csvvvv.csv,DNS Query Type,Review — constant in this file sample,Only one observed non-missing value,True,99.973,1
+DOS_csvvvv.csv,deltatime,Not present in source schema,Column does not exist in this original CSV schema; not a missing-value case,False,,0
+FTP_EXP1.csv,No.,Retain for further assessment,No automatic exclusion trigger,True,0.0,721
+FTP_EXP1.csv,Time,Retain for further assessment,No automatic exclusion trigger,True,0.0,721
+FTP_EXP1.csv,Source,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,2
+FTP_EXP1.csv,Destination,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,2
+FTP_EXP1.csv,Protocol,Retain for further assessment,No automatic exclusion trigger,True,0.0,2
+FTP_EXP1.csv,Length,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,16
+FTP_EXP1.csv,Info,Retain for further assessment,No automatic exclusion trigger,True,0.0,498
+FTP_EXP1.csv,frame number,Retain for further assessment,No automatic exclusion trigger,True,0.0,721
+FTP_EXP1.csv,frame length,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,16
+FTP_EXP1.csv,Frame Time,Retain for further assessment,No automatic exclusion trigger,True,0.0,721
+FTP_EXP1.csv,Frame Time (Epoch),Retain for further assessment,No automatic exclusion trigger,True,0.0,717
+FTP_EXP1.csv,Frame Protocols,Retain for further assessment,No automatic exclusion trigger,True,0.0,3
+FTP_EXP1.csv,Ethernet Source,Retain for further assessment,No automatic exclusion trigger,True,0.0,2
+FTP_EXP1.csv,Ethernet Destination,Retain for further assessment,No automatic exclusion trigger,True,0.0,2
+FTP_EXP1.csv,Ethernet Type,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+FTP_EXP1.csv,IP Source,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,2
+FTP_EXP1.csv,IP Destination,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,2
+FTP_EXP1.csv,IP Length,Retain for further assessment,No automatic exclusion trigger,True,0.0,17
+FTP_EXP1.csv,IP TTL,Retain for further assessment,No automatic exclusion trigger,True,0.0,9
+FTP_EXP1.csv,IP Flags,Retain for further assessment,No automatic exclusion trigger,True,0.0,2
+FTP_EXP1.csv,IP Fragment Offset,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+FTP_EXP1.csv,IP Protocol,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+FTP_EXP1.csv,IP Version,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+FTP_EXP1.csv,IP DSCP Field,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+FTP_EXP1.csv,IP Checksum,Retain for further assessment,No automatic exclusion trigger,True,0.0,666
+FTP_EXP1.csv,TCP Source Port,Retain for further assessment,No automatic exclusion trigger,True,0.0,346
+FTP_EXP1.csv,TCP Destination Port,Retain for further assessment,No automatic exclusion trigger,True,0.0,339
+FTP_EXP1.csv,TCP Length,Retain for further assessment,No automatic exclusion trigger,True,0.0,14
+FTP_EXP1.csv,TCP Sequence Number,Retain for further assessment,No automatic exclusion trigger,True,0.0,29
+FTP_EXP1.csv,TCP Acknowledgment Number,Retain for further assessment,No automatic exclusion trigger,True,0.0,34
+FTP_EXP1.csv,TCP Flags,Retain for further assessment,No automatic exclusion trigger,True,0.0,6
+FTP_EXP1.csv,TCP SYN Flag,Retain for further assessment,No automatic exclusion trigger,True,0.0,2
+FTP_EXP1.csv,TCP ACK Flag,Retain for further assessment,No automatic exclusion trigger,True,0.0,2
+FTP_EXP1.csv,TCP FIN Flag,Retain for further assessment,No automatic exclusion trigger,True,0.0,2
+FTP_EXP1.csv,TCP RST Flag,Retain for further assessment,No automatic exclusion trigger,True,0.0,2
+FTP_EXP1.csv,TCP Window Size,Retain for further assessment,No automatic exclusion trigger,True,0.0,6
+FTP_EXP1.csv,TCP Checksum,Retain for further assessment,No automatic exclusion trigger,True,0.0,715
+FTP_EXP1.csv,TCP Stream,Retain for further assessment,No automatic exclusion trigger,True,0.0,652
+FTP_EXP1.csv,UDP Source Port,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+FTP_EXP1.csv,UDP Destination Port,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+FTP_EXP1.csv,UDP Length,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+FTP_EXP1.csv,UDP Checksum,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+FTP_EXP1.csv,ICMP Type,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+FTP_EXP1.csv,ICMP Checksum,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+FTP_EXP1.csv,HTTP Request Method,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+FTP_EXP1.csv,HTTP Request URI,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+FTP_EXP1.csv,HTTP Request Version,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+FTP_EXP1.csv,HTTP Full URI,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+FTP_EXP1.csv,HTTP Response Code,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+FTP_EXP1.csv,HTTP User-Agent,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+FTP_EXP1.csv,HTTP Content-Length,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+FTP_EXP1.csv,HTTP Content Type,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+FTP_EXP1.csv,HTTP Cookie,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+FTP_EXP1.csv,HTTP Host,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+FTP_EXP1.csv,HTTP Referer,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+FTP_EXP1.csv,HTTP Location,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+FTP_EXP1.csv,HTTP Authorization,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+FTP_EXP1.csv,HTTP Connection,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+FTP_EXP1.csv,DNS Query Name,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+FTP_EXP1.csv,DNS Query Type,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+FTP_EXP1.csv,deltatime,Retain for further assessment,No automatic exclusion trigger,True,0.0,674
+Fuzzing.csv,No.,Retain for further assessment,No automatic exclusion trigger,True,0.0,1176
+Fuzzing.csv,Time,Retain for further assessment,No automatic exclusion trigger,True,0.0,1176
+Fuzzing.csv,Source,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,2
+Fuzzing.csv,Destination,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,3
+Fuzzing.csv,Protocol,Retain for further assessment,No automatic exclusion trigger,True,0.0,3
+Fuzzing.csv,Length,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,89
+Fuzzing.csv,Info,Retain for further assessment,No automatic exclusion trigger,True,0.0,729
+Fuzzing.csv,frame number,Retain for further assessment,No automatic exclusion trigger,True,0.0,1176
+Fuzzing.csv,frame length,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,89
+Fuzzing.csv,Frame Time,Retain for further assessment,No automatic exclusion trigger,True,0.0,1176
+Fuzzing.csv,Frame Time (Epoch),Retain for further assessment,No automatic exclusion trigger,True,0.0,180
+Fuzzing.csv,Frame Protocols,Retain for further assessment,No automatic exclusion trigger,True,0.0,4
+Fuzzing.csv,Ethernet Source,Retain for further assessment,No automatic exclusion trigger,True,0.0,2
+Fuzzing.csv,Ethernet Destination,Retain for further assessment,No automatic exclusion trigger,True,0.0,3
+Fuzzing.csv,Ethernet Type,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+Fuzzing.csv,IP Source,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,2
+Fuzzing.csv,IP Destination,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,3
+Fuzzing.csv,IP Length,Retain for further assessment,No automatic exclusion trigger,True,0.0,89
+Fuzzing.csv,IP TTL,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+Fuzzing.csv,IP Flags,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+Fuzzing.csv,IP Fragment Offset,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+Fuzzing.csv,IP Protocol,Retain for further assessment,No automatic exclusion trigger,True,0.0,2
+Fuzzing.csv,IP Version,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+Fuzzing.csv,IP DSCP Field,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+Fuzzing.csv,IP Checksum,Retain for further assessment,No automatic exclusion trigger,True,0.0,1156
+Fuzzing.csv,TCP Source Port,Retain for further assessment,No automatic exclusion trigger,True,0.085,331
+Fuzzing.csv,TCP Destination Port,Retain for further assessment,No automatic exclusion trigger,True,0.085,380
+Fuzzing.csv,TCP Length,Retain for further assessment,No automatic exclusion trigger,True,0.085,86
+Fuzzing.csv,TCP Sequence Number,Retain for further assessment,No automatic exclusion trigger,True,0.085,979
+Fuzzing.csv,TCP Acknowledgment Number,Retain for further assessment,No automatic exclusion trigger,True,0.085,1044
+Fuzzing.csv,TCP Flags,Retain for further assessment,No automatic exclusion trigger,True,0.085,5
+Fuzzing.csv,TCP SYN Flag,Retain for further assessment,No automatic exclusion trigger,True,0.085,2
+Fuzzing.csv,TCP ACK Flag,Retain for further assessment,No automatic exclusion trigger,True,0.085,2
+Fuzzing.csv,TCP FIN Flag,Retain for further assessment,No automatic exclusion trigger,True,0.085,2
+Fuzzing.csv,TCP RST Flag,Review — constant in this file sample,Only one observed non-missing value,True,0.085,1
+Fuzzing.csv,TCP Window Size,Retain for further assessment,No automatic exclusion trigger,True,0.085,63
+Fuzzing.csv,TCP Checksum,Retain for further assessment,No automatic exclusion trigger,True,0.085,1169
+Fuzzing.csv,TCP Stream,Retain for further assessment,No automatic exclusion trigger,True,0.085,496
+Fuzzing.csv,UDP Source Port,Review — constant in this file sample,Only one observed non-missing value,True,99.915,1
+Fuzzing.csv,UDP Destination Port,Review — constant in this file sample,Only one observed non-missing value,True,99.915,1
+Fuzzing.csv,UDP Length,Review — constant in this file sample,Only one observed non-missing value,True,99.915,1
+Fuzzing.csv,UDP Checksum,Review — constant in this file sample,Only one observed non-missing value,True,99.915,1
+Fuzzing.csv,ICMP Type,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+Fuzzing.csv,ICMP Checksum,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+Fuzzing.csv,HTTP Request Method,Review — constant in this file sample,Only one observed non-missing value,True,61.224,1
+Fuzzing.csv,HTTP Request URI,Retain for further assessment,No automatic exclusion trigger,True,61.224,440
+Fuzzing.csv,HTTP Request Version,Review — constant in this file sample,Only one observed non-missing value,True,61.224,1
+Fuzzing.csv,HTTP Full URI,Retain for further assessment,No automatic exclusion trigger,True,61.224,449
+Fuzzing.csv,HTTP Response Code,Retain for further assessment,No automatic exclusion trigger,True,63.18,2
+Fuzzing.csv,HTTP User-Agent,Retain for further assessment,No automatic exclusion trigger,True,61.224,2
+Fuzzing.csv,HTTP Content-Length,Retain for further assessment,No automatic exclusion trigger,True,63.18,23
+Fuzzing.csv,HTTP Content Type,Retain for further assessment,No automatic exclusion trigger,True,63.18,2
+Fuzzing.csv,HTTP Cookie,Review — constant in this file sample,Only one observed non-missing value,True,96.003,1
+Fuzzing.csv,HTTP Host,Retain for further assessment,No automatic exclusion trigger,True,61.224,3
+Fuzzing.csv,HTTP Referer,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+Fuzzing.csv,HTTP Location,Review — constant in this file sample,Only one observed non-missing value,True,91.327,1
+Fuzzing.csv,HTTP Authorization,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+Fuzzing.csv,HTTP Connection,Review — constant in this file sample,Only one observed non-missing value,True,99.66,1
+Fuzzing.csv,DNS Query Name,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+Fuzzing.csv,DNS Query Type,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+Fuzzing.csv,deltatime,Not present in source schema,Column does not exist in this original CSV schema; not a missing-value case,False,,0
+ICMP-Flood.csv,No.,Retain for further assessment,No automatic exclusion trigger,True,0.0,2401
+ICMP-Flood.csv,Time,Retain for further assessment,No automatic exclusion trigger,True,0.0,2401
+ICMP-Flood.csv,Source,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,2
+ICMP-Flood.csv,Destination,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,2
+ICMP-Flood.csv,Protocol,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+ICMP-Flood.csv,Length,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,778
+ICMP-Flood.csv,Info,Retain for further assessment,No automatic exclusion trigger,True,0.0,1634
+ICMP-Flood.csv,frame number,Retain for further assessment,No automatic exclusion trigger,True,0.0,2401
+ICMP-Flood.csv,frame length,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,778
+ICMP-Flood.csv,Frame Time,Retain for further assessment,No automatic exclusion trigger,True,0.0,2401
+ICMP-Flood.csv,Frame Time (Epoch),Retain for further assessment,No automatic exclusion trigger,True,0.0,2365
+ICMP-Flood.csv,Frame Protocols,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+ICMP-Flood.csv,Ethernet Source,Retain for further assessment,No automatic exclusion trigger,True,0.0,2
+ICMP-Flood.csv,Ethernet Destination,Retain for further assessment,No automatic exclusion trigger,True,0.0,2
+ICMP-Flood.csv,Ethernet Type,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+ICMP-Flood.csv,IP Source,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,2
+ICMP-Flood.csv,IP Destination,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,2
+ICMP-Flood.csv,IP Length,Retain for further assessment,No automatic exclusion trigger,True,0.0,511
+ICMP-Flood.csv,IP TTL,Retain for further assessment,No automatic exclusion trigger,True,0.0,2
+ICMP-Flood.csv,IP Flags,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+ICMP-Flood.csv,IP Fragment Offset,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+ICMP-Flood.csv,IP Protocol,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+ICMP-Flood.csv,IP Version,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+ICMP-Flood.csv,IP DSCP Field,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+ICMP-Flood.csv,IP Checksum,Retain for further assessment,No automatic exclusion trigger,True,0.0,1301
+ICMP-Flood.csv,TCP Source Port,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+ICMP-Flood.csv,TCP Destination Port,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+ICMP-Flood.csv,TCP Length,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+ICMP-Flood.csv,TCP Sequence Number,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+ICMP-Flood.csv,TCP Acknowledgment Number,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+ICMP-Flood.csv,TCP Flags,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+ICMP-Flood.csv,TCP SYN Flag,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+ICMP-Flood.csv,TCP ACK Flag,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+ICMP-Flood.csv,TCP FIN Flag,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+ICMP-Flood.csv,TCP RST Flag,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+ICMP-Flood.csv,TCP Window Size,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+ICMP-Flood.csv,TCP Checksum,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+ICMP-Flood.csv,TCP Stream,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+ICMP-Flood.csv,UDP Source Port,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+ICMP-Flood.csv,UDP Destination Port,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+ICMP-Flood.csv,UDP Length,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+ICMP-Flood.csv,UDP Checksum,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+ICMP-Flood.csv,ICMP Type,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+ICMP-Flood.csv,ICMP Checksum,Retain for further assessment,No automatic exclusion trigger,True,0.0,2
+ICMP-Flood.csv,HTTP Request Method,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+ICMP-Flood.csv,HTTP Request URI,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+ICMP-Flood.csv,HTTP Request Version,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+ICMP-Flood.csv,HTTP Full URI,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+ICMP-Flood.csv,HTTP Response Code,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+ICMP-Flood.csv,HTTP User-Agent,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+ICMP-Flood.csv,HTTP Content-Length,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+ICMP-Flood.csv,HTTP Content Type,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+ICMP-Flood.csv,HTTP Cookie,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+ICMP-Flood.csv,HTTP Host,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+ICMP-Flood.csv,HTTP Referer,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+ICMP-Flood.csv,HTTP Location,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+ICMP-Flood.csv,HTTP Authorization,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+ICMP-Flood.csv,HTTP Connection,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+ICMP-Flood.csv,DNS Query Name,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+ICMP-Flood.csv,DNS Query Type,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+ICMP-Flood.csv,deltatime,Not present in source schema,Column does not exist in this original CSV schema; not a missing-value case,False,,0
+MITM-ARP Spoofing.csv,No.,Retain for further assessment,No automatic exclusion trigger,True,0.0,969
+MITM-ARP Spoofing.csv,Time,Retain for further assessment,No automatic exclusion trigger,True,0.0,969
+MITM-ARP Spoofing.csv,Source,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+MITM-ARP Spoofing.csv,Destination,Retain for further assessment,No automatic exclusion trigger,True,0.0,3
+MITM-ARP Spoofing.csv,Protocol,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+MITM-ARP Spoofing.csv,Length,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+MITM-ARP Spoofing.csv,Info,Retain for further assessment,No automatic exclusion trigger,True,0.0,965
+MITM-ARP Spoofing.csv,frame number,Retain for further assessment,No automatic exclusion trigger,True,0.0,969
+MITM-ARP Spoofing.csv,frame length,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+MITM-ARP Spoofing.csv,Frame Time,Retain for further assessment,No automatic exclusion trigger,True,0.0,969
+MITM-ARP Spoofing.csv,Frame Time (Epoch),Retain for further assessment,No automatic exclusion trigger,True,0.0,200
+MITM-ARP Spoofing.csv,Frame Protocols,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+MITM-ARP Spoofing.csv,Ethernet Source,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+MITM-ARP Spoofing.csv,Ethernet Destination,Retain for further assessment,No automatic exclusion trigger,True,0.0,3
+MITM-ARP Spoofing.csv,Ethernet Type,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+MITM-ARP Spoofing.csv,IP Source,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+MITM-ARP Spoofing.csv,IP Destination,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+MITM-ARP Spoofing.csv,IP Length,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+MITM-ARP Spoofing.csv,IP TTL,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+MITM-ARP Spoofing.csv,IP Flags,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+MITM-ARP Spoofing.csv,IP Fragment Offset,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+MITM-ARP Spoofing.csv,IP Protocol,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+MITM-ARP Spoofing.csv,IP Version,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+MITM-ARP Spoofing.csv,IP DSCP Field,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+MITM-ARP Spoofing.csv,IP Checksum,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+MITM-ARP Spoofing.csv,TCP Source Port,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+MITM-ARP Spoofing.csv,TCP Destination Port,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+MITM-ARP Spoofing.csv,TCP Length,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+MITM-ARP Spoofing.csv,TCP Sequence Number,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+MITM-ARP Spoofing.csv,TCP Acknowledgment Number,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+MITM-ARP Spoofing.csv,TCP Flags,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+MITM-ARP Spoofing.csv,TCP SYN Flag,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+MITM-ARP Spoofing.csv,TCP ACK Flag,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+MITM-ARP Spoofing.csv,TCP FIN Flag,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+MITM-ARP Spoofing.csv,TCP RST Flag,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+MITM-ARP Spoofing.csv,TCP Window Size,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+MITM-ARP Spoofing.csv,TCP Checksum,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+MITM-ARP Spoofing.csv,TCP Stream,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+MITM-ARP Spoofing.csv,UDP Source Port,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+MITM-ARP Spoofing.csv,UDP Destination Port,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+MITM-ARP Spoofing.csv,UDP Length,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+MITM-ARP Spoofing.csv,UDP Checksum,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+MITM-ARP Spoofing.csv,ICMP Type,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+MITM-ARP Spoofing.csv,ICMP Checksum,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+MITM-ARP Spoofing.csv,HTTP Request Method,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+MITM-ARP Spoofing.csv,HTTP Request URI,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+MITM-ARP Spoofing.csv,HTTP Request Version,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+MITM-ARP Spoofing.csv,HTTP Full URI,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+MITM-ARP Spoofing.csv,HTTP Response Code,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+MITM-ARP Spoofing.csv,HTTP User-Agent,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+MITM-ARP Spoofing.csv,HTTP Content-Length,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+MITM-ARP Spoofing.csv,HTTP Content Type,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+MITM-ARP Spoofing.csv,HTTP Cookie,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+MITM-ARP Spoofing.csv,HTTP Host,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+MITM-ARP Spoofing.csv,HTTP Referer,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+MITM-ARP Spoofing.csv,HTTP Location,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+MITM-ARP Spoofing.csv,HTTP Authorization,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+MITM-ARP Spoofing.csv,HTTP Connection,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+MITM-ARP Spoofing.csv,DNS Query Name,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+MITM-ARP Spoofing.csv,DNS Query Type,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+MITM-ARP Spoofing.csv,deltatime,Not present in source schema,Column does not exist in this original CSV schema; not a missing-value case,False,,0
+SQL Injection.csv,No.,Retain for further assessment,No automatic exclusion trigger,True,0.0,271
+SQL Injection.csv,Time,Retain for further assessment,No automatic exclusion trigger,True,0.0,271
+SQL Injection.csv,Source,Retain for further assessment,No automatic exclusion trigger,True,0.0,11
+SQL Injection.csv,Destination,Retain for further assessment,No automatic exclusion trigger,True,0.0,13
+SQL Injection.csv,Protocol,Retain for further assessment,No automatic exclusion trigger,True,0.0,7
+SQL Injection.csv,Length,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,43
+SQL Injection.csv,Info,Retain for further assessment,No automatic exclusion trigger,True,0.0,235
+SQL Injection.csv,frame number,Retain for further assessment,No automatic exclusion trigger,True,0.0,271
+SQL Injection.csv,frame length,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,43
+SQL Injection.csv,Frame Time,Retain for further assessment,No automatic exclusion trigger,True,0.0,271
+SQL Injection.csv,Frame Time (Epoch),Retain for further assessment,No automatic exclusion trigger,True,0.0,230
+SQL Injection.csv,Frame Protocols,Retain for further assessment,No automatic exclusion trigger,True,0.0,11
+SQL Injection.csv,Ethernet Source,Retain for further assessment,No automatic exclusion trigger,True,0.0,4
+SQL Injection.csv,Ethernet Destination,Retain for further assessment,No automatic exclusion trigger,True,0.0,8
+SQL Injection.csv,Ethernet Type,Retain for further assessment,No automatic exclusion trigger,True,0.0,3
+SQL Injection.csv,IP Source,Retain for further assessment,No automatic exclusion trigger,True,2.583,5
+SQL Injection.csv,IP Destination,Retain for further assessment,No automatic exclusion trigger,True,2.583,7
+SQL Injection.csv,IP Length,Retain for further assessment,No automatic exclusion trigger,True,2.583,39
+SQL Injection.csv,IP TTL,Retain for further assessment,No automatic exclusion trigger,True,2.583,4
+SQL Injection.csv,IP Flags,Retain for further assessment,No automatic exclusion trigger,True,2.583,2
+SQL Injection.csv,IP Fragment Offset,Review — constant in this file sample,Only one observed non-missing value,True,2.583,1
+SQL Injection.csv,IP Protocol,Retain for further assessment,No automatic exclusion trigger,True,2.583,2
+SQL Injection.csv,IP Version,Retain for further assessment,No automatic exclusion trigger,True,1.476,2
+SQL Injection.csv,IP DSCP Field,Review — constant in this file sample,Only one observed non-missing value,True,2.583,1
+SQL Injection.csv,IP Checksum,Retain for further assessment,No automatic exclusion trigger,True,2.583,241
+SQL Injection.csv,TCP Source Port,Retain for further assessment,No automatic exclusion trigger,True,7.38,23
+SQL Injection.csv,TCP Destination Port,Retain for further assessment,No automatic exclusion trigger,True,7.38,23
+SQL Injection.csv,TCP Length,Retain for further assessment,No automatic exclusion trigger,True,7.38,30
+SQL Injection.csv,TCP Sequence Number,Retain for further assessment,No automatic exclusion trigger,True,7.38,33
+SQL Injection.csv,TCP Acknowledgment Number,Retain for further assessment,No automatic exclusion trigger,True,7.38,46
+SQL Injection.csv,TCP Flags,Retain for further assessment,No automatic exclusion trigger,True,7.38,6
+SQL Injection.csv,TCP SYN Flag,Retain for further assessment,No automatic exclusion trigger,True,7.38,2
+SQL Injection.csv,TCP ACK Flag,Retain for further assessment,No automatic exclusion trigger,True,7.38,2
+SQL Injection.csv,TCP FIN Flag,Retain for further assessment,No automatic exclusion trigger,True,7.38,2
+SQL Injection.csv,TCP RST Flag,Review — constant in this file sample,Only one observed non-missing value,True,7.38,1
+SQL Injection.csv,TCP Window Size,Retain for further assessment,No automatic exclusion trigger,True,7.38,12
+SQL Injection.csv,TCP Checksum,Retain for further assessment,No automatic exclusion trigger,True,7.38,229
+SQL Injection.csv,TCP Stream,Retain for further assessment,No automatic exclusion trigger,True,7.38,22
+SQL Injection.csv,UDP Source Port,Retain for further assessment,No automatic exclusion trigger,True,94.096,7
+SQL Injection.csv,UDP Destination Port,Retain for further assessment,No automatic exclusion trigger,True,94.096,6
+SQL Injection.csv,UDP Length,Retain for further assessment,No automatic exclusion trigger,True,94.096,8
+SQL Injection.csv,UDP Checksum,Retain for further assessment,No automatic exclusion trigger,True,94.096,10
+SQL Injection.csv,ICMP Type,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+SQL Injection.csv,ICMP Checksum,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+SQL Injection.csv,HTTP Request Method,Retain for further assessment,No automatic exclusion trigger,True,91.144,3
+SQL Injection.csv,HTTP Request URI,Retain for further assessment,No automatic exclusion trigger,True,91.144,3
+SQL Injection.csv,HTTP Request Version,Review — constant in this file sample,Only one observed non-missing value,True,91.144,1
+SQL Injection.csv,HTTP Full URI,Retain for further assessment,No automatic exclusion trigger,True,91.144,3
+SQL Injection.csv,HTTP Response Code,Retain for further assessment,No automatic exclusion trigger,True,94.096,2
+SQL Injection.csv,HTTP User-Agent,Retain for further assessment,No automatic exclusion trigger,True,91.513,2
+SQL Injection.csv,HTTP Content-Length,Retain for further assessment,No automatic exclusion trigger,True,88.561,24
+SQL Injection.csv,HTTP Content Type,Retain for further assessment,No automatic exclusion trigger,True,88.561,2
+SQL Injection.csv,HTTP Cookie,Review — constant in this file sample,Only one observed non-missing value,True,94.096,1
+SQL Injection.csv,HTTP Host,Retain for further assessment,No automatic exclusion trigger,True,91.144,3
+SQL Injection.csv,HTTP Referer,Review — constant in this file sample,Only one observed non-missing value,True,94.096,1
+SQL Injection.csv,HTTP Location,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+SQL Injection.csv,HTTP Authorization,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+SQL Injection.csv,HTTP Connection,Review — constant in this file sample,Only one observed non-missing value,True,87.823,1
+SQL Injection.csv,DNS Query Name,Review — very high missingness,Missingness is at least 95%,True,97.417,3
+SQL Injection.csv,DNS Query Type,Review — very high missingness,Missingness is at least 95%,True,97.417,4
+SQL Injection.csv,deltatime,Not present in source schema,Column does not exist in this original CSV schema; not a missing-value case,False,,0
+SQL-Injection2.csv,No.,Retain for further assessment,No automatic exclusion trigger,True,0.0,5000
+SQL-Injection2.csv,Time,Retain for further assessment,No automatic exclusion trigger,True,0.0,5000
+SQL-Injection2.csv,Source,Retain for further assessment,No automatic exclusion trigger,True,0.0,12
+SQL-Injection2.csv,Destination,Retain for further assessment,No automatic exclusion trigger,True,0.0,10
+SQL-Injection2.csv,Protocol,Retain for further assessment,No automatic exclusion trigger,True,0.0,7
+SQL-Injection2.csv,Length,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,449
+SQL-Injection2.csv,Info,Retain for further assessment,No automatic exclusion trigger,True,0.0,4629
+SQL-Injection2.csv,frame number,Retain for further assessment,No automatic exclusion trigger,True,0.0,5000
+SQL-Injection2.csv,frame length,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,449
+SQL-Injection2.csv,Frame Time,Retain for further assessment,No automatic exclusion trigger,True,0.0,5000
+SQL-Injection2.csv,Frame Time (Epoch),Retain for further assessment,No automatic exclusion trigger,True,0.0,4811
+SQL-Injection2.csv,Frame Protocols,Retain for further assessment,No automatic exclusion trigger,True,0.0,10
+SQL-Injection2.csv,Ethernet Source,Retain for further assessment,No automatic exclusion trigger,True,0.0,5
+SQL-Injection2.csv,Ethernet Destination,Retain for further assessment,No automatic exclusion trigger,True,0.0,6
+SQL-Injection2.csv,Ethernet Type,Retain for further assessment,No automatic exclusion trigger,True,0.0,2
+SQL-Injection2.csv,IP Source,Retain for further assessment,No automatic exclusion trigger,True,0.18,9
+SQL-Injection2.csv,IP Destination,Retain for further assessment,No automatic exclusion trigger,True,0.18,7
+SQL-Injection2.csv,IP Length,Retain for further assessment,No automatic exclusion trigger,True,0.18,448
+SQL-Injection2.csv,IP TTL,Retain for further assessment,No automatic exclusion trigger,True,0.18,3
+SQL-Injection2.csv,IP Flags,Retain for further assessment,No automatic exclusion trigger,True,0.18,3
+SQL-Injection2.csv,IP Fragment Offset,Retain for further assessment,No automatic exclusion trigger,True,0.18,2
+SQL-Injection2.csv,IP Protocol,Retain for further assessment,No automatic exclusion trigger,True,0.18,3
+SQL-Injection2.csv,IP Version,Retain for further assessment,No automatic exclusion trigger,True,0.18,2
+SQL-Injection2.csv,IP DSCP Field,Retain for further assessment,No automatic exclusion trigger,True,0.18,2
+SQL-Injection2.csv,IP Checksum,Retain for further assessment,No automatic exclusion trigger,True,0.18,4490
+SQL-Injection2.csv,TCP Source Port,Retain for further assessment,No automatic exclusion trigger,True,26.78,945
+SQL-Injection2.csv,TCP Destination Port,Retain for further assessment,No automatic exclusion trigger,True,26.78,900
+SQL-Injection2.csv,TCP Length,Retain for further assessment,No automatic exclusion trigger,True,26.78,344
+SQL-Injection2.csv,TCP Sequence Number,Retain for further assessment,No automatic exclusion trigger,True,26.78,426
+SQL-Injection2.csv,TCP Acknowledgment Number,Retain for further assessment,No automatic exclusion trigger,True,26.78,525
+SQL-Injection2.csv,TCP Flags,Retain for further assessment,No automatic exclusion trigger,True,26.78,7
+SQL-Injection2.csv,TCP SYN Flag,Retain for further assessment,No automatic exclusion trigger,True,26.78,2
+SQL-Injection2.csv,TCP ACK Flag,Retain for further assessment,No automatic exclusion trigger,True,26.78,2
+SQL-Injection2.csv,TCP FIN Flag,Retain for further assessment,No automatic exclusion trigger,True,26.78,2
+SQL-Injection2.csv,TCP RST Flag,Retain for further assessment,No automatic exclusion trigger,True,26.78,2
+SQL-Injection2.csv,TCP Window Size,Retain for further assessment,No automatic exclusion trigger,True,26.78,29
+SQL-Injection2.csv,TCP Checksum,Retain for further assessment,No automatic exclusion trigger,True,26.78,3095
+SQL-Injection2.csv,TCP Stream,Retain for further assessment,No automatic exclusion trigger,True,26.78,1093
+SQL-Injection2.csv,UDP Source Port,Retain for further assessment,No automatic exclusion trigger,True,73.4,652
+SQL-Injection2.csv,UDP Destination Port,Retain for further assessment,No automatic exclusion trigger,True,73.4,661
+SQL-Injection2.csv,UDP Length,Retain for further assessment,No automatic exclusion trigger,True,73.4,124
+SQL-Injection2.csv,UDP Checksum,Retain for further assessment,No automatic exclusion trigger,True,73.4,1317
+SQL-Injection2.csv,ICMP Type,Review — constant in this file sample,Only one observed non-missing value,True,99.98,1
+SQL-Injection2.csv,ICMP Checksum,Review — constant in this file sample,Only one observed non-missing value,True,99.98,1
+SQL-Injection2.csv,HTTP Request Method,Retain for further assessment,No automatic exclusion trigger,True,94.04,2
+SQL-Injection2.csv,HTTP Request URI,Retain for further assessment,No automatic exclusion trigger,True,94.04,262
+SQL-Injection2.csv,HTTP Request Version,Review — constant in this file sample,Only one observed non-missing value,True,94.04,1
+SQL-Injection2.csv,HTTP Full URI,Retain for further assessment,No automatic exclusion trigger,True,94.04,262
+SQL-Injection2.csv,HTTP Response Code,Review — constant in this file sample,Only one observed non-missing value,True,94.34,1
+SQL-Injection2.csv,HTTP User-Agent,Retain for further assessment,No automatic exclusion trigger,True,94.04,2
+SQL-Injection2.csv,HTTP Content-Length,Retain for further assessment,No automatic exclusion trigger,True,93.32,152
+SQL-Injection2.csv,HTTP Content Type,Retain for further assessment,No automatic exclusion trigger,True,93.32,2
+SQL-Injection2.csv,HTTP Cookie,Review — very high missingness,Missingness is at least 95%,True,96.36,2
+SQL-Injection2.csv,HTTP Host,Review — constant in this file sample,Only one observed non-missing value,True,94.04,1
+SQL-Injection2.csv,HTTP Referer,Retain for further assessment,No automatic exclusion trigger,True,94.04,2
+SQL-Injection2.csv,HTTP Location,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+SQL-Injection2.csv,HTTP Authorization,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+SQL-Injection2.csv,HTTP Connection,Review — constant in this file sample,Only one observed non-missing value,True,88.38,1
+SQL-Injection2.csv,DNS Query Name,Retain for further assessment,No automatic exclusion trigger,True,73.44,847
+SQL-Injection2.csv,DNS Query Type,Retain for further assessment,No automatic exclusion trigger,True,73.44,2
+SQL-Injection2.csv,deltatime,Not present in source schema,Column does not exist in this original CSV schema; not a missing-value case,False,,0
+SQLinjection-UPDATED.csv,No.,Retain for further assessment,No automatic exclusion trigger,True,0.0,2696
+SQLinjection-UPDATED.csv,Time,Retain for further assessment,No automatic exclusion trigger,True,0.0,2696
+SQLinjection-UPDATED.csv,Source,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,7
+SQLinjection-UPDATED.csv,Destination,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,5
+SQLinjection-UPDATED.csv,Protocol,Retain for further assessment,No automatic exclusion trigger,True,0.0,4
+SQLinjection-UPDATED.csv,Length,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,222
+SQLinjection-UPDATED.csv,Info,Retain for further assessment,No automatic exclusion trigger,True,0.0,2314
+SQLinjection-UPDATED.csv,frame number,Retain for further assessment,No automatic exclusion trigger,True,0.0,2696
+SQLinjection-UPDATED.csv,frame length,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,222
+SQLinjection-UPDATED.csv,Frame Time,Retain for further assessment,No automatic exclusion trigger,True,0.0,2696
+SQLinjection-UPDATED.csv,Frame Time (Epoch),Retain for further assessment,No automatic exclusion trigger,True,0.0,2687
+SQLinjection-UPDATED.csv,Frame Protocols,Retain for further assessment,No automatic exclusion trigger,True,0.0,7
+SQLinjection-UPDATED.csv,Ethernet Source,Retain for further assessment,No automatic exclusion trigger,True,0.0,3
+SQLinjection-UPDATED.csv,Ethernet Destination,Retain for further assessment,No automatic exclusion trigger,True,0.0,4
+SQLinjection-UPDATED.csv,Ethernet Type,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+SQLinjection-UPDATED.csv,IP Source,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,7
+SQLinjection-UPDATED.csv,IP Destination,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,5
+SQLinjection-UPDATED.csv,IP Length,Retain for further assessment,No automatic exclusion trigger,True,0.0,222
+SQLinjection-UPDATED.csv,IP TTL,Retain for further assessment,No automatic exclusion trigger,True,0.0,2
+SQLinjection-UPDATED.csv,IP Flags,Retain for further assessment,No automatic exclusion trigger,True,0.0,2
+SQLinjection-UPDATED.csv,IP Fragment Offset,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+SQLinjection-UPDATED.csv,IP Protocol,Retain for further assessment,No automatic exclusion trigger,True,0.0,2
+SQLinjection-UPDATED.csv,IP Version,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+SQLinjection-UPDATED.csv,IP DSCP Field,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+SQLinjection-UPDATED.csv,IP Checksum,Retain for further assessment,No automatic exclusion trigger,True,0.0,2450
+SQLinjection-UPDATED.csv,TCP Source Port,Retain for further assessment,No automatic exclusion trigger,True,0.037,1371
+SQLinjection-UPDATED.csv,TCP Destination Port,Retain for further assessment,No automatic exclusion trigger,True,0.037,1172
+SQLinjection-UPDATED.csv,TCP Length,Retain for further assessment,No automatic exclusion trigger,True,0.037,219
+SQLinjection-UPDATED.csv,TCP Sequence Number,Retain for further assessment,No automatic exclusion trigger,True,0.037,398
+SQLinjection-UPDATED.csv,TCP Acknowledgment Number,Retain for further assessment,No automatic exclusion trigger,True,0.037,466
+SQLinjection-UPDATED.csv,TCP Flags,Retain for further assessment,No automatic exclusion trigger,True,0.037,6
+SQLinjection-UPDATED.csv,TCP SYN Flag,Retain for further assessment,No automatic exclusion trigger,True,0.037,2
+SQLinjection-UPDATED.csv,TCP ACK Flag,Retain for further assessment,No automatic exclusion trigger,True,0.037,2
+SQLinjection-UPDATED.csv,TCP FIN Flag,Retain for further assessment,No automatic exclusion trigger,True,0.037,2
+SQLinjection-UPDATED.csv,TCP RST Flag,Review — constant in this file sample,Only one observed non-missing value,True,0.037,1
+SQLinjection-UPDATED.csv,TCP Window Size,Retain for further assessment,No automatic exclusion trigger,True,0.037,24
+SQLinjection-UPDATED.csv,TCP Checksum,Retain for further assessment,No automatic exclusion trigger,True,0.037,2541
+SQLinjection-UPDATED.csv,TCP Stream,Retain for further assessment,No automatic exclusion trigger,True,0.037,2567
+SQLinjection-UPDATED.csv,UDP Source Port,Review — constant in this file sample,Only one observed non-missing value,True,99.963,1
+SQLinjection-UPDATED.csv,UDP Destination Port,Review — constant in this file sample,Only one observed non-missing value,True,99.963,1
+SQLinjection-UPDATED.csv,UDP Length,Review — constant in this file sample,Only one observed non-missing value,True,99.963,1
+SQLinjection-UPDATED.csv,UDP Checksum,Review — constant in this file sample,Only one observed non-missing value,True,99.963,1
+SQLinjection-UPDATED.csv,ICMP Type,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+SQLinjection-UPDATED.csv,ICMP Checksum,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+SQLinjection-UPDATED.csv,HTTP Request Method,Review — constant in this file sample,Only one observed non-missing value,True,91.432,1
+SQLinjection-UPDATED.csv,HTTP Request URI,Retain for further assessment,No automatic exclusion trigger,True,91.432,87
+SQLinjection-UPDATED.csv,HTTP Request Version,Review — constant in this file sample,Only one observed non-missing value,True,91.432,1
+SQLinjection-UPDATED.csv,HTTP Full URI,Retain for further assessment,No automatic exclusion trigger,True,91.432,87
+SQLinjection-UPDATED.csv,HTTP Response Code,Retain for further assessment,No automatic exclusion trigger,True,91.506,4
+SQLinjection-UPDATED.csv,HTTP User-Agent,Retain for further assessment,No automatic exclusion trigger,True,91.432,39
+SQLinjection-UPDATED.csv,HTTP Content-Length,Retain for further assessment,No automatic exclusion trigger,True,91.506,99
+SQLinjection-UPDATED.csv,HTTP Content Type,Retain for further assessment,No automatic exclusion trigger,True,91.506,3
+SQLinjection-UPDATED.csv,HTTP Cookie,Retain for further assessment,No automatic exclusion trigger,True,91.432,109
+SQLinjection-UPDATED.csv,HTTP Host,Review — constant in this file sample,Only one observed non-missing value,True,91.432,1
+SQLinjection-UPDATED.csv,HTTP Referer,Review — constant in this file sample,Only one observed non-missing value,True,91.432,1
+SQLinjection-UPDATED.csv,HTTP Location,Review — constant in this file sample,Only one observed non-missing value,True,98.702,1
+SQLinjection-UPDATED.csv,HTTP Authorization,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+SQLinjection-UPDATED.csv,HTTP Connection,Review — constant in this file sample,Only one observed non-missing value,True,82.938,1
+SQLinjection-UPDATED.csv,DNS Query Name,Review — constant in this file sample,Only one observed non-missing value,True,99.963,1
+SQLinjection-UPDATED.csv,DNS Query Type,Review — constant in this file sample,Only one observed non-missing value,True,99.963,1
+SQLinjection-UPDATED.csv,deltatime,Not present in source schema,Column does not exist in this original CSV schema; not a missing-value case,False,,0
+SYN-Flood.csv,No.,Retain for further assessment,No automatic exclusion trigger,True,0.0,1999
+SYN-Flood.csv,Time,Retain for further assessment,No automatic exclusion trigger,True,0.0,1999
+SYN-Flood.csv,Source,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,2
+SYN-Flood.csv,Destination,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,2
+SYN-Flood.csv,Protocol,Retain for further assessment,No automatic exclusion trigger,True,0.0,4
+SYN-Flood.csv,Length,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,92
+SYN-Flood.csv,Info,Retain for further assessment,No automatic exclusion trigger,True,0.0,1993
+SYN-Flood.csv,frame number,Retain for further assessment,No automatic exclusion trigger,True,0.0,1999
+SYN-Flood.csv,frame length,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,92
+SYN-Flood.csv,Frame Time,Retain for further assessment,No automatic exclusion trigger,True,0.0,1999
+SYN-Flood.csv,Frame Time (Epoch),Retain for further assessment,No automatic exclusion trigger,True,0.0,1994
+SYN-Flood.csv,Frame Protocols,Retain for further assessment,No automatic exclusion trigger,True,0.0,6
+SYN-Flood.csv,Ethernet Source,Retain for further assessment,No automatic exclusion trigger,True,0.0,2
+SYN-Flood.csv,Ethernet Destination,Retain for further assessment,No automatic exclusion trigger,True,0.0,2
+SYN-Flood.csv,Ethernet Type,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+SYN-Flood.csv,IP Source,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,2
+SYN-Flood.csv,IP Destination,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,2
+SYN-Flood.csv,IP Length,Retain for further assessment,No automatic exclusion trigger,True,0.0,92
+SYN-Flood.csv,IP TTL,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+SYN-Flood.csv,IP Flags,Retain for further assessment,No automatic exclusion trigger,True,0.0,2
+SYN-Flood.csv,IP Fragment Offset,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+SYN-Flood.csv,IP Protocol,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+SYN-Flood.csv,IP Version,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+SYN-Flood.csv,IP DSCP Field,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+SYN-Flood.csv,IP Checksum,Retain for further assessment,No automatic exclusion trigger,True,0.0,1020
+SYN-Flood.csv,TCP Source Port,Retain for further assessment,No automatic exclusion trigger,True,0.0,1006
+SYN-Flood.csv,TCP Destination Port,Retain for further assessment,No automatic exclusion trigger,True,0.0,960
+SYN-Flood.csv,TCP Length,Retain for further assessment,No automatic exclusion trigger,True,0.0,92
+SYN-Flood.csv,TCP Sequence Number,Retain for further assessment,No automatic exclusion trigger,True,0.0,2
+SYN-Flood.csv,TCP Acknowledgment Number,Retain for further assessment,No automatic exclusion trigger,True,0.0,1122
+SYN-Flood.csv,TCP Flags,Retain for further assessment,No automatic exclusion trigger,True,0.0,2
+SYN-Flood.csv,TCP SYN Flag,Retain for further assessment,No automatic exclusion trigger,True,0.0,2
+SYN-Flood.csv,TCP ACK Flag,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,2
+SYN-Flood.csv,TCP FIN Flag,Review — constant in this file sample,Only one observed non-missing value,True,0.0,1
+SYN-Flood.csv,TCP RST Flag,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,2
+SYN-Flood.csv,TCP Window Size,Retain for further assessment,No automatic exclusion trigger,True,0.0,2
+SYN-Flood.csv,TCP Checksum,Retain for further assessment,No automatic exclusion trigger,True,0.0,1965
+SYN-Flood.csv,TCP Stream,Retain for further assessment,No automatic exclusion trigger,True,0.0,1995
+SYN-Flood.csv,UDP Source Port,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+SYN-Flood.csv,UDP Destination Port,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+SYN-Flood.csv,UDP Length,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+SYN-Flood.csv,UDP Checksum,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+SYN-Flood.csv,ICMP Type,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+SYN-Flood.csv,ICMP Checksum,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+SYN-Flood.csv,HTTP Request Method,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+SYN-Flood.csv,HTTP Request URI,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+SYN-Flood.csv,HTTP Request Version,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+SYN-Flood.csv,HTTP Full URI,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+SYN-Flood.csv,HTTP Response Code,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+SYN-Flood.csv,HTTP User-Agent,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+SYN-Flood.csv,HTTP Content-Length,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+SYN-Flood.csv,HTTP Content Type,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+SYN-Flood.csv,HTTP Cookie,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+SYN-Flood.csv,HTTP Host,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+SYN-Flood.csv,HTTP Referer,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+SYN-Flood.csv,HTTP Location,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+SYN-Flood.csv,HTTP Authorization,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+SYN-Flood.csv,HTTP Connection,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+SYN-Flood.csv,DNS Query Name,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+SYN-Flood.csv,DNS Query Type,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+SYN-Flood.csv,deltatime,Retain for further assessment,No automatic exclusion trigger,True,0.0,749
+XSS-1.csv,No.,Retain for further assessment,No automatic exclusion trigger,True,0.0,2318
+XSS-1.csv,Time,Retain for further assessment,No automatic exclusion trigger,True,0.0,2318
+XSS-1.csv,Source,Retain for further assessment,No automatic exclusion trigger,True,0.0,14
+XSS-1.csv,Destination,Retain for further assessment,No automatic exclusion trigger,True,0.0,17
+XSS-1.csv,Protocol,Retain for further assessment,No automatic exclusion trigger,True,0.0,10
+XSS-1.csv,Length,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,193
+XSS-1.csv,Info,Retain for further assessment,No automatic exclusion trigger,True,0.0,2019
+XSS-1.csv,frame number,Retain for further assessment,No automatic exclusion trigger,True,0.0,2318
+XSS-1.csv,frame length,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,193
+XSS-1.csv,Frame Time,Retain for further assessment,No automatic exclusion trigger,True,0.0,2318
+XSS-1.csv,Frame Time (Epoch),Retain for further assessment,No automatic exclusion trigger,True,0.0,2041
+XSS-1.csv,Frame Protocols,Retain for further assessment,No automatic exclusion trigger,True,0.0,13
+XSS-1.csv,Ethernet Source,Retain for further assessment,No automatic exclusion trigger,True,0.0,4
+XSS-1.csv,Ethernet Destination,Retain for further assessment,No automatic exclusion trigger,True,0.0,8
+XSS-1.csv,Ethernet Type,Retain for further assessment,No automatic exclusion trigger,True,0.0,3
+XSS-1.csv,IP Source,Retain for further assessment,No automatic exclusion trigger,True,1.898,8
+XSS-1.csv,IP Destination,Retain for further assessment,No automatic exclusion trigger,True,1.898,11
+XSS-1.csv,IP Length,Retain for further assessment,No automatic exclusion trigger,True,1.898,191
+XSS-1.csv,IP TTL,Retain for further assessment,No automatic exclusion trigger,True,1.898,3
+XSS-1.csv,IP Flags,Retain for further assessment,No automatic exclusion trigger,True,1.898,2
+XSS-1.csv,IP Fragment Offset,Review — constant in this file sample,Only one observed non-missing value,True,1.898,1
+XSS-1.csv,IP Protocol,Retain for further assessment,No automatic exclusion trigger,True,1.898,2
+XSS-1.csv,IP Version,Retain for further assessment,No automatic exclusion trigger,True,1.812,2
+XSS-1.csv,IP DSCP Field,Review — constant in this file sample,Only one observed non-missing value,True,1.898,1
+XSS-1.csv,IP Checksum,Retain for further assessment,No automatic exclusion trigger,True,1.898,2085
+XSS-1.csv,TCP Source Port,Retain for further assessment,No automatic exclusion trigger,True,32.053,139
+XSS-1.csv,TCP Destination Port,Retain for further assessment,No automatic exclusion trigger,True,32.053,137
+XSS-1.csv,TCP Length,Retain for further assessment,No automatic exclusion trigger,True,32.053,115
+XSS-1.csv,TCP Sequence Number,Retain for further assessment,No automatic exclusion trigger,True,32.053,128
+XSS-1.csv,TCP Acknowledgment Number,Retain for further assessment,No automatic exclusion trigger,True,32.053,141
+XSS-1.csv,TCP Flags,Retain for further assessment,No automatic exclusion trigger,True,32.053,6
+XSS-1.csv,TCP SYN Flag,Retain for further assessment,No automatic exclusion trigger,True,32.053,2
+XSS-1.csv,TCP ACK Flag,Retain for further assessment,No automatic exclusion trigger,True,32.053,2
+XSS-1.csv,TCP FIN Flag,Retain for further assessment,No automatic exclusion trigger,True,32.053,2
+XSS-1.csv,TCP RST Flag,Review — constant in this file sample,Only one observed non-missing value,True,32.053,1
+XSS-1.csv,TCP Window Size,Retain for further assessment,No automatic exclusion trigger,True,32.053,18
+XSS-1.csv,TCP Checksum,Retain for further assessment,No automatic exclusion trigger,True,32.053,1344
+XSS-1.csv,TCP Stream,Retain for further assessment,No automatic exclusion trigger,True,32.053,137
+XSS-1.csv,UDP Source Port,Retain for further assessment,No automatic exclusion trigger,True,69.802,338
+XSS-1.csv,UDP Destination Port,Retain for further assessment,No automatic exclusion trigger,True,69.802,338
+XSS-1.csv,UDP Length,Retain for further assessment,No automatic exclusion trigger,True,69.802,76
+XSS-1.csv,UDP Checksum,Retain for further assessment,No automatic exclusion trigger,True,69.802,697
+XSS-1.csv,ICMP Type,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+XSS-1.csv,ICMP Checksum,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+XSS-1.csv,HTTP Request Method,Review — constant in this file sample,Only one observed non-missing value,True,94.305,1
+XSS-1.csv,HTTP Request URI,Retain for further assessment,No automatic exclusion trigger,True,94.305,120
+XSS-1.csv,HTTP Request Version,Review — constant in this file sample,Only one observed non-missing value,True,94.305,1
+XSS-1.csv,HTTP Full URI,Retain for further assessment,No automatic exclusion trigger,True,94.305,120
+XSS-1.csv,HTTP Response Code,Review — very high missingness,Missingness is at least 95%,True,96.031,2
+XSS-1.csv,HTTP User-Agent,Retain for further assessment,No automatic exclusion trigger,True,94.349,4
+XSS-1.csv,HTTP Content-Length,Review — very high missingness,Missingness is at least 95%,True,96.074,42
+XSS-1.csv,HTTP Content Type,Review — constant in this file sample,Only one observed non-missing value,True,96.074,1
+XSS-1.csv,HTTP Cookie,Review — constant in this file sample,Only one observed non-missing value,True,99.957,1
+XSS-1.csv,HTTP Host,Retain for further assessment,No automatic exclusion trigger,True,94.305,2
+XSS-1.csv,HTTP Referer,Review — constant in this file sample,Only one observed non-missing value,True,99.957,1
+XSS-1.csv,HTTP Location,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+XSS-1.csv,HTTP Authorization,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+XSS-1.csv,HTTP Connection,Retain for further assessment,No automatic exclusion trigger,True,90.336,3
+XSS-1.csv,DNS Query Name,Retain for further assessment,No automatic exclusion trigger,True,70.578,126
+XSS-1.csv,DNS Query Type,Retain for further assessment,No automatic exclusion trigger,True,70.578,3
+XSS-1.csv,deltatime,Not present in source schema,Column does not exist in this original CSV schema; not a missing-value case,False,,0
+XSS-2.csv,No.,Retain for further assessment,No automatic exclusion trigger,True,0.0,2131
+XSS-2.csv,Time,Retain for further assessment,No automatic exclusion trigger,True,0.0,2131
+XSS-2.csv,Source,Retain for further assessment,No automatic exclusion trigger,True,0.0,4
+XSS-2.csv,Destination,Retain for further assessment,No automatic exclusion trigger,True,0.0,6
+XSS-2.csv,Protocol,Retain for further assessment,No automatic exclusion trigger,True,0.0,4
+XSS-2.csv,Length,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,116
+XSS-2.csv,Info,Retain for further assessment,No automatic exclusion trigger,True,0.0,1944
+XSS-2.csv,frame number,Retain for further assessment,No automatic exclusion trigger,True,0.0,2131
+XSS-2.csv,frame length,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,116
+XSS-2.csv,Frame Time,Retain for further assessment,No automatic exclusion trigger,True,0.0,2131
+XSS-2.csv,Frame Time (Epoch),Retain for further assessment,No automatic exclusion trigger,True,0.0,2122
+XSS-2.csv,Frame Protocols,Retain for further assessment,No automatic exclusion trigger,True,0.0,9
+XSS-2.csv,Ethernet Source,Retain for further assessment,No automatic exclusion trigger,True,0.0,3
+XSS-2.csv,Ethernet Destination,Retain for further assessment,No automatic exclusion trigger,True,0.0,3
+XSS-2.csv,Ethernet Type,Retain for further assessment,No automatic exclusion trigger,True,0.0,2
+XSS-2.csv,IP Source,Retain for further assessment,No automatic exclusion trigger,True,0.047,3
+XSS-2.csv,IP Destination,Retain for further assessment,No automatic exclusion trigger,True,0.047,5
+XSS-2.csv,IP Length,Retain for further assessment,No automatic exclusion trigger,True,0.047,116
+XSS-2.csv,IP TTL,Retain for further assessment,No automatic exclusion trigger,True,0.047,2
+XSS-2.csv,IP Flags,Retain for further assessment,No automatic exclusion trigger,True,0.047,2
+XSS-2.csv,IP Fragment Offset,Review — constant in this file sample,Only one observed non-missing value,True,0.047,1
+XSS-2.csv,IP Protocol,Retain for further assessment,No automatic exclusion trigger,True,0.047,2
+XSS-2.csv,IP Version,Review — constant in this file sample,Only one observed non-missing value,True,0.047,1
+XSS-2.csv,IP DSCP Field,Review — constant in this file sample,Only one observed non-missing value,True,0.047,1
+XSS-2.csv,IP Checksum,Retain for further assessment,No automatic exclusion trigger,True,0.047,1920
+XSS-2.csv,TCP Source Port,Retain for further assessment,No automatic exclusion trigger,True,0.094,1037
+XSS-2.csv,TCP Destination Port,Retain for further assessment,No automatic exclusion trigger,True,0.094,968
+XSS-2.csv,TCP Length,Retain for further assessment,No automatic exclusion trigger,True,0.094,113
+XSS-2.csv,TCP Sequence Number,Retain for further assessment,No automatic exclusion trigger,True,0.094,185
+XSS-2.csv,TCP Acknowledgment Number,Retain for further assessment,No automatic exclusion trigger,True,0.094,227
+XSS-2.csv,TCP Flags,Retain for further assessment,No automatic exclusion trigger,True,0.094,6
+XSS-2.csv,TCP SYN Flag,Retain for further assessment,No automatic exclusion trigger,True,0.094,2
+XSS-2.csv,TCP ACK Flag,Retain for further assessment,No automatic exclusion trigger,True,0.094,2
+XSS-2.csv,TCP FIN Flag,Retain for further assessment,No automatic exclusion trigger,True,0.094,2
+XSS-2.csv,TCP RST Flag,Review — constant in this file sample,Only one observed non-missing value,True,0.094,1
+XSS-2.csv,TCP Window Size,Retain for further assessment,No automatic exclusion trigger,True,0.094,23
+XSS-2.csv,TCP Checksum,Retain for further assessment,No automatic exclusion trigger,True,0.094,1988
+XSS-2.csv,TCP Stream,Retain for further assessment,No automatic exclusion trigger,True,0.094,2029
+XSS-2.csv,UDP Source Port,Review — constant in this file sample,Only one observed non-missing value,True,99.953,1
+XSS-2.csv,UDP Destination Port,Review — constant in this file sample,Only one observed non-missing value,True,99.953,1
+XSS-2.csv,UDP Length,Review — constant in this file sample,Only one observed non-missing value,True,99.953,1
+XSS-2.csv,UDP Checksum,Review — constant in this file sample,Only one observed non-missing value,True,99.953,1
+XSS-2.csv,ICMP Type,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+XSS-2.csv,ICMP Checksum,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+XSS-2.csv,HTTP Request Method,Retain for further assessment,No automatic exclusion trigger,True,90.333,2
+XSS-2.csv,HTTP Request URI,Retain for further assessment,No automatic exclusion trigger,True,90.333,204
+XSS-2.csv,HTTP Request Version,Review — constant in this file sample,Only one observed non-missing value,True,90.333,1
+XSS-2.csv,HTTP Full URI,Retain for further assessment,No automatic exclusion trigger,True,90.333,204
+XSS-2.csv,HTTP Response Code,Retain for further assessment,No automatic exclusion trigger,True,91.131,4
+XSS-2.csv,HTTP User-Agent,Retain for further assessment,No automatic exclusion trigger,True,90.333,3
+XSS-2.csv,HTTP Content-Length,Retain for further assessment,No automatic exclusion trigger,True,90.849,47
+XSS-2.csv,HTTP Content Type,Retain for further assessment,No automatic exclusion trigger,True,90.756,7
+XSS-2.csv,HTTP Cookie,Review — very high missingness,Missingness is at least 95%,True,99.765,5
+XSS-2.csv,HTTP Host,Review — constant in this file sample,Only one observed non-missing value,True,90.333,1
+XSS-2.csv,HTTP Referer,Review — constant in this file sample,Only one observed non-missing value,True,99.953,1
+XSS-2.csv,HTTP Location,Review — very high missingness,Missingness is at least 95%,True,99.625,8
+XSS-2.csv,HTTP Authorization,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+XSS-2.csv,HTTP Connection,Retain for further assessment,No automatic exclusion trigger,True,81.464,2
+XSS-2.csv,DNS Query Name,Review — constant in this file sample,Only one observed non-missing value,True,99.953,1
+XSS-2.csv,DNS Query Type,Review — constant in this file sample,Only one observed non-missing value,True,99.953,1
+XSS-2.csv,deltatime,Not present in source schema,Column does not exist in this original CSV schema; not a missing-value case,False,,0
+normal_data.csv,No.,Retain for further assessment,No automatic exclusion trigger,True,0.0,4963
+normal_data.csv,Time,Retain for further assessment,No automatic exclusion trigger,True,0.0,4976
+normal_data.csv,Source,Retain for further assessment,No automatic exclusion trigger,True,0.0,7
+normal_data.csv,Destination,Retain for further assessment,No automatic exclusion trigger,True,0.0,6
+normal_data.csv,Protocol,Retain for further assessment,No automatic exclusion trigger,True,0.0,5
+normal_data.csv,Length,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,195
+normal_data.csv,Info,Retain for further assessment,No automatic exclusion trigger,True,0.0,3922
+normal_data.csv,frame number,Retain for further assessment,No automatic exclusion trigger,True,0.0,4963
+normal_data.csv,frame length,Review — exact duplicate candidate,Exact duplicate pair detected within this file sample,True,0.0,195
+normal_data.csv,Frame Time,Retain for further assessment,No automatic exclusion trigger,True,0.0,4981
+normal_data.csv,Frame Time (Epoch),Retain for further assessment,No automatic exclusion trigger,True,0.0,924
+normal_data.csv,Frame Protocols,Retain for further assessment,No automatic exclusion trigger,True,0.0,11
+normal_data.csv,Ethernet Source,Retain for further assessment,No automatic exclusion trigger,True,0.0,4
+normal_data.csv,Ethernet Destination,Retain for further assessment,No automatic exclusion trigger,True,0.0,5
+normal_data.csv,Ethernet Type,Retain for further assessment,No automatic exclusion trigger,True,0.0,3
+normal_data.csv,IP Source,Retain for further assessment,No automatic exclusion trigger,True,0.08,4
+normal_data.csv,IP Destination,Retain for further assessment,No automatic exclusion trigger,True,0.08,4
+normal_data.csv,IP Length,Retain for further assessment,No automatic exclusion trigger,True,0.08,220
+normal_data.csv,IP TTL,Retain for further assessment,No automatic exclusion trigger,True,0.08,2
+normal_data.csv,IP Flags,Retain for further assessment,No automatic exclusion trigger,True,0.08,2
+normal_data.csv,IP Fragment Offset,Retain for further assessment,No automatic exclusion trigger,True,0.08,2
+normal_data.csv,IP Protocol,Retain for further assessment,No automatic exclusion trigger,True,0.08,2
+normal_data.csv,IP Version,Retain for further assessment,No automatic exclusion trigger,True,0.06,3
+normal_data.csv,IP DSCP Field,Review — constant in this file sample,Only one observed non-missing value,True,0.08,1
+normal_data.csv,IP Checksum,Retain for further assessment,No automatic exclusion trigger,True,0.08,4500
+normal_data.csv,TCP Source Port,Retain for further assessment,No automatic exclusion trigger,True,0.58,2058
+normal_data.csv,TCP Destination Port,Retain for further assessment,No automatic exclusion trigger,True,0.58,2047
+normal_data.csv,TCP Length,Retain for further assessment,No automatic exclusion trigger,True,0.58,182
+normal_data.csv,TCP Sequence Number,Retain for further assessment,No automatic exclusion trigger,True,0.58,868
+normal_data.csv,TCP Acknowledgment Number,Retain for further assessment,No automatic exclusion trigger,True,0.58,928
+normal_data.csv,TCP Flags,Retain for further assessment,No automatic exclusion trigger,True,0.58,5
+normal_data.csv,TCP SYN Flag,Retain for further assessment,No automatic exclusion trigger,True,0.58,2
+normal_data.csv,TCP ACK Flag,Retain for further assessment,No automatic exclusion trigger,True,0.58,2
+normal_data.csv,TCP FIN Flag,Retain for further assessment,No automatic exclusion trigger,True,0.58,2
+normal_data.csv,TCP RST Flag,Review — constant in this file sample,Only one observed non-missing value,True,0.58,1
+normal_data.csv,TCP Window Size,Retain for further assessment,No automatic exclusion trigger,True,0.58,546
+normal_data.csv,TCP Checksum,Retain for further assessment,No automatic exclusion trigger,True,0.58,4305
+normal_data.csv,TCP Stream,Retain for further assessment,No automatic exclusion trigger,True,0.58,3836
+normal_data.csv,UDP Source Port,Review — very high missingness,Missingness is at least 95%,True,99.5,25
+normal_data.csv,UDP Destination Port,Review — constant in this file sample,Only one observed non-missing value,True,99.5,1
+normal_data.csv,UDP Length,Review — very high missingness,Missingness is at least 95%,True,99.5,11
+normal_data.csv,UDP Checksum,Review — very high missingness,Missingness is at least 95%,True,99.5,20
+normal_data.csv,ICMP Type,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+normal_data.csv,ICMP Checksum,Review — no observed values,Column exists in source schema but has no observed values in the EDA sample,True,100.0,0
+normal_data.csv,HTTP Request Method,Review — constant in this file sample,Only one observed non-missing value,True,91.34,1
+normal_data.csv,HTTP Request URI,Retain for further assessment,No automatic exclusion trigger,True,91.34,37
+normal_data.csv,HTTP Request Version,Retain for further assessment,No automatic exclusion trigger,True,91.34,2
+normal_data.csv,HTTP Full URI,Retain for further assessment,No automatic exclusion trigger,True,91.34,37
+normal_data.csv,HTTP Response Code,Retain for further assessment,No automatic exclusion trigger,True,91.0,5
+normal_data.csv,HTTP User-Agent,Retain for further assessment,No automatic exclusion trigger,True,93.46,3
+normal_data.csv,HTTP Content-Length,Retain for further assessment,No automatic exclusion trigger,True,91.38,19
+normal_data.csv,HTTP Content Type,Retain for further assessment,No automatic exclusion trigger,True,91.08,6
+normal_data.csv,HTTP Cookie,Review — very high missingness,Missingness is at least 95%,True,99.82,3
+normal_data.csv,HTTP Host,Retain for further assessment,No automatic exclusion trigger,True,91.34,2
+normal_data.csv,HTTP Referer,Review — very high missingness,Missingness is at least 95%,True,99.82,8
+normal_data.csv,HTTP Location,Review — constant in this file sample,Only one observed non-missing value,True,99.98,1
+normal_data.csv,HTTP Authorization,Review — constant in this file sample,Only one observed non-missing value,True,99.86,1
+normal_data.csv,HTTP Connection,Retain for further assessment,No automatic exclusion trigger,True,92.26,3
+normal_data.csv,DNS Query Name,Review — very high missingness,Missingness is at least 95%,True,99.5,13
+normal_data.csv,DNS Query Type,Review — very high missingness,Missingness is at least 95%,True,99.5,2
+normal_data.csv,deltatime,Not present in source schema,Column does not exist in this original CSV schema; not a missing-value case,False,,0

@@ -1,0 +1,226 @@
+﻿File Name,Feature,Source Column Present,Structural Absence,Source Relative Path,Rows in File Sample,Original Dtype,Non-Missing Values,Sample Missing (%),Unique Values,Unique Ratio Among Non-Missing,Numeric Parse Success (%)
+10.csv,IP Fragment Offset,True,False,Malicious\FTP Brute Force\10.csv,1219,str,1214,0.41,1,0.0008,100.0
+10.csv,IP DSCP Field,True,False,Malicious\FTP Brute Force\10.csv,1219,str,1214,0.41,1,0.0008,0.0
+10.csv,HTTP Response Code,True,False,Malicious\FTP Brute Force\10.csv,1219,float64,1,99.918,1,1.0,100.0
+10.csv,HTTP Content-Length,True,False,Malicious\FTP Brute Force\10.csv,1219,float64,1,99.918,1,1.0,100.0
+10.csv,HTTP Content Type,True,False,Malicious\FTP Brute Force\10.csv,1219,str,1,99.918,1,1.0,0.0
+10.csv,HTTP Connection,True,False,Malicious\FTP Brute Force\10.csv,1219,str,1,99.918,1,1.0,0.0
+10.csv,DNS Query Name,True,False,Malicious\FTP Brute Force\10.csv,1219,str,57,95.324,1,0.0175,0.0
+10.csv,DNS Query Type,True,False,Malicious\FTP Brute Force\10.csv,1219,str,57,95.324,1,0.0175,0.0
+12.csv,IP Fragment Offset,True,False,Malicious\SSH Brute Force\12.csv,1398,str,1385,0.93,1,0.0007,100.0
+12.csv,IP Version,True,False,Malicious\SSH Brute Force\12.csv,1398,str,1385,0.93,1,0.0007,100.0
+12.csv,IP DSCP Field,True,False,Malicious\SSH Brute Force\12.csv,1398,str,1385,0.93,1,0.0007,0.0
+12.csv,HTTP Request Method,True,False,Malicious\SSH Brute Force\12.csv,1398,str,1,99.928,1,1.0,0.0
+12.csv,HTTP Request URI,True,False,Malicious\SSH Brute Force\12.csv,1398,str,1,99.928,1,1.0,0.0
+12.csv,HTTP Request Version,True,False,Malicious\SSH Brute Force\12.csv,1398,str,1,99.928,1,1.0,0.0
+12.csv,HTTP Full URI,True,False,Malicious\SSH Brute Force\12.csv,1398,str,1,99.928,1,1.0,0.0
+12.csv,HTTP Host,True,False,Malicious\SSH Brute Force\12.csv,1398,str,1,99.928,1,1.0,0.0
+12.csv,HTTP Connection,True,False,Malicious\SSH Brute Force\12.csv,1398,str,1,99.928,1,1.0,0.0
+12.csv,DNS Query Name,True,False,Malicious\SSH Brute Force\12.csv,1398,str,95,93.205,1,0.0105,0.0
+12.csv,DNS Query Type,True,False,Malicious\SSH Brute Force\12.csv,1398,str,95,93.205,1,0.0105,0.0
+3.csv,Ethernet Type,True,False,Malicious\DDOS-UDP\3.csv,3182,str,3182,0.0,1,0.0003,0.0
+3.csv,UDP Destination Port,True,False,Malicious\DDOS-UDP\3.csv,3182,float64,3182,0.0,1,0.0003,100.0
+3.csv,UDP Length,True,False,Malicious\DDOS-UDP\3.csv,3182,float64,3182,0.0,1,0.0003,100.0
+3.csv,ICMP Type,True,False,Malicious\DDOS-UDP\3.csv,3182,float64,1496,52.986,1,0.0007,100.0
+5.csv,Ethernet Type,True,False,Malicious\Exploiting FTP\5.csv,1357,str,1357,0.0,1,0.0007,0.0
+5.csv,IP Fragment Offset,True,False,Malicious\Exploiting FTP\5.csv,1357,str,1357,0.0,1,0.0007,100.0
+5.csv,IP Version,True,False,Malicious\Exploiting FTP\5.csv,1357,str,1357,0.0,1,0.0007,100.0
+5.csv,UDP Destination Port,True,False,Malicious\Exploiting FTP\5.csv,1357,float64,5,99.632,1,0.2,100.0
+5.csv,UDP Length,True,False,Malicious\Exploiting FTP\5.csv,1357,float64,5,99.632,1,0.2,100.0
+5.csv,HTTP Response Code,True,False,Malicious\Exploiting FTP\5.csv,1357,float64,3,99.779,1,0.3333,100.0
+5.csv,HTTP Content-Length,True,False,Malicious\Exploiting FTP\5.csv,1357,float64,3,99.779,1,0.3333,100.0
+5.csv,HTTP Content Type,True,False,Malicious\Exploiting FTP\5.csv,1357,str,3,99.779,1,0.3333,0.0
+5.csv,HTTP Connection,True,False,Malicious\Exploiting FTP\5.csv,1357,str,3,99.779,1,0.3333,0.0
+6.csv,Ethernet Type,True,False,Malicious\Port Scanning\6.csv,1623,str,1623,0.0,1,0.0006,0.0
+6.csv,ICMP Type,True,False,Malicious\Port Scanning\6.csv,1623,float64,25,98.46,1,0.04,100.0
+6.csv,HTTP Request Version,True,False,Malicious\Port Scanning\6.csv,1623,str,4,99.754,1,0.25,0.0
+6.csv,HTTP User-Agent,True,False,Malicious\Port Scanning\6.csv,1623,str,4,99.754,1,0.25,0.0
+6.csv,HTTP Content Type,True,False,Malicious\Port Scanning\6.csv,1623,str,1,99.938,1,1.0,0.0
+6.csv,HTTP Host,True,False,Malicious\Port Scanning\6.csv,1623,str,4,99.754,1,0.25,0.0
+6.csv,HTTP Connection,True,False,Malicious\Port Scanning\6.csv,1623,str,6,99.63,1,0.1667,0.0
+7.csv,Ethernet Type,True,False,Malicious\Remote Code Execution\7.csv,2789,str,2789,0.0,1,0.0004,0.0
+7.csv,IP TTL,True,False,Malicious\Remote Code Execution\7.csv,2789,str,2789,0.0,1,0.0004,100.0
+7.csv,IP Flags,True,False,Malicious\Remote Code Execution\7.csv,2789,str,2789,0.0,1,0.0004,0.0
+7.csv,IP Fragment Offset,True,False,Malicious\Remote Code Execution\7.csv,2789,str,2789,0.0,1,0.0004,100.0
+7.csv,IP Version,True,False,Malicious\Remote Code Execution\7.csv,2789,str,2789,0.0,1,0.0004,100.0
+7.csv,UDP Source Port,True,False,Malicious\Remote Code Execution\7.csv,2789,float64,1,99.964,1,1.0,100.0
+7.csv,UDP Destination Port,True,False,Malicious\Remote Code Execution\7.csv,2789,float64,1,99.964,1,1.0,100.0
+7.csv,UDP Length,True,False,Malicious\Remote Code Execution\7.csv,2789,float64,1,99.964,1,1.0,100.0
+7.csv,UDP Checksum,True,False,Malicious\Remote Code Execution\7.csv,2789,str,1,99.964,1,1.0,0.0
+7.csv,HTTP Request Method,True,False,Malicious\Remote Code Execution\7.csv,2789,str,292,89.53,1,0.0034,0.0
+7.csv,HTTP Request Version,True,False,Malicious\Remote Code Execution\7.csv,2789,str,292,89.53,1,0.0034,0.0
+7.csv,HTTP Response Code,True,False,Malicious\Remote Code Execution\7.csv,2789,float64,266,90.463,1,0.0038,100.0
+7.csv,HTTP User-Agent,True,False,Malicious\Remote Code Execution\7.csv,2789,str,292,89.53,1,0.0034,0.0
+7.csv,HTTP Host,True,False,Malicious\Remote Code Execution\7.csv,2789,str,292,89.53,1,0.0034,0.0
+7.csv,DNS Query Name,True,False,Malicious\Remote Code Execution\7.csv,2789,str,1,99.964,1,1.0,0.0
+7.csv,DNS Query Type,True,False,Malicious\Remote Code Execution\7.csv,2789,str,1,99.964,1,1.0,0.0
+9.csv,Ethernet Type,True,False,Malicious\XSS\9.csv,2128,str,2128,0.0,1,0.0005,0.0
+9.csv,IP TTL,True,False,Malicious\XSS\9.csv,2128,str,2128,0.0,1,0.0005,100.0
+9.csv,IP Flags,True,False,Malicious\XSS\9.csv,2128,str,2128,0.0,1,0.0005,0.0
+9.csv,IP Fragment Offset,True,False,Malicious\XSS\9.csv,2128,str,2128,0.0,1,0.0005,100.0
+9.csv,IP Version,True,False,Malicious\XSS\9.csv,2128,str,2128,0.0,1,0.0005,100.0
+9.csv,IP DSCP Field,True,False,Malicious\XSS\9.csv,2128,str,2128,0.0,1,0.0005,0.0
+9.csv,TCP RST Flag,True,False,Malicious\XSS\9.csv,2128,str,2124,0.188,1,0.0005,0.0
+9.csv,UDP Source Port,True,False,Malicious\XSS\9.csv,2128,float64,4,99.812,1,0.25,100.0
+9.csv,UDP Destination Port,True,False,Malicious\XSS\9.csv,2128,float64,4,99.812,1,0.25,100.0
+9.csv,HTTP Request Version,True,False,Malicious\XSS\9.csv,2128,str,558,73.778,1,0.0018,0.0
+9.csv,HTTP User-Agent,True,False,Malicious\XSS\9.csv,2128,str,558,73.778,1,0.0018,0.0
+9.csv,HTTP Host,True,False,Malicious\XSS\9.csv,2128,str,558,73.778,1,0.0018,0.0
+9.csv,HTTP Location,True,False,Malicious\XSS\9.csv,2128,str,1,99.953,1,1.0,0.0
+9.csv,HTTP Authorization,True,False,Malicious\XSS\9.csv,2128,str,510,76.034,1,0.002,0.0
+DDOS ICMP.csv,Protocol,True,False,Malicious\DDOS icmp\DDOS ICMP.csv,2000,str,2000,0.0,1,0.0005,0.0
+DDOS ICMP.csv,Frame Protocols,True,False,Malicious\DDOS icmp\DDOS ICMP.csv,2000,str,2000,0.0,1,0.0005,0.0
+DDOS ICMP.csv,Ethernet Type,True,False,Malicious\DDOS icmp\DDOS ICMP.csv,2000,str,2000,0.0,1,0.0005,0.0
+DDOS ICMP.csv,IP TTL,True,False,Malicious\DDOS icmp\DDOS ICMP.csv,2000,str,2000,0.0,1,0.0005,100.0
+DDOS ICMP.csv,IP Flags,True,False,Malicious\DDOS icmp\DDOS ICMP.csv,2000,str,2000,0.0,1,0.0005,0.0
+DDOS ICMP.csv,IP Fragment Offset,True,False,Malicious\DDOS icmp\DDOS ICMP.csv,2000,str,2000,0.0,1,0.0005,100.0
+DDOS ICMP.csv,IP Protocol,True,False,Malicious\DDOS icmp\DDOS ICMP.csv,2000,str,2000,0.0,1,0.0005,0.0
+DDOS ICMP.csv,IP Version,True,False,Malicious\DDOS icmp\DDOS ICMP.csv,2000,str,2000,0.0,1,0.0005,100.0
+DDOS ICMP.csv,IP DSCP Field,True,False,Malicious\DDOS icmp\DDOS ICMP.csv,2000,str,2000,0.0,1,0.0005,0.0
+DDOS ICMP.csv,ICMP Type,True,False,Malicious\DDOS icmp\DDOS ICMP.csv,2000,float64,2000,0.0,1,0.0005,100.0
+DDOSRAW.csv,Source,True,False,Malicious\DDOS RAW\DDOSRAW.csv,3265,str,3265,0.0,1,0.0003,0.0
+DDOSRAW.csv,Destination,True,False,Malicious\DDOS RAW\DDOSRAW.csv,3265,str,3265,0.0,1,0.0003,0.0
+DDOSRAW.csv,Protocol,True,False,Malicious\DDOS RAW\DDOSRAW.csv,3265,str,3265,0.0,1,0.0003,0.0
+DDOSRAW.csv,Frame Protocols,True,False,Malicious\DDOS RAW\DDOSRAW.csv,3265,str,3265,0.0,1,0.0003,0.0
+DDOSRAW.csv,Ethernet Source,True,False,Malicious\DDOS RAW\DDOSRAW.csv,3265,str,3265,0.0,1,0.0003,0.0
+DDOSRAW.csv,Ethernet Destination,True,False,Malicious\DDOS RAW\DDOSRAW.csv,3265,str,3265,0.0,1,0.0003,0.0
+DDOSRAW.csv,Ethernet Type,True,False,Malicious\DDOS RAW\DDOSRAW.csv,3265,str,3265,0.0,1,0.0003,0.0
+DDOSRAW.csv,IP Source,True,False,Malicious\DDOS RAW\DDOSRAW.csv,3265,str,3265,0.0,1,0.0003,0.0
+DDOSRAW.csv,IP Destination,True,False,Malicious\DDOS RAW\DDOSRAW.csv,3265,str,3265,0.0,1,0.0003,0.0
+DDOSRAW.csv,IP TTL,True,False,Malicious\DDOS RAW\DDOSRAW.csv,3265,str,3265,0.0,1,0.0003,100.0
+DDOSRAW.csv,IP Flags,True,False,Malicious\DDOS RAW\DDOSRAW.csv,3265,str,3265,0.0,1,0.0003,0.0
+DDOSRAW.csv,IP Fragment Offset,True,False,Malicious\DDOS RAW\DDOSRAW.csv,3265,str,3265,0.0,1,0.0003,100.0
+DDOSRAW.csv,IP Protocol,True,False,Malicious\DDOS RAW\DDOSRAW.csv,3265,str,3265,0.0,1,0.0003,0.0
+DDOSRAW.csv,IP Version,True,False,Malicious\DDOS RAW\DDOSRAW.csv,3265,str,3265,0.0,1,0.0003,100.0
+DDOSRAW.csv,IP DSCP Field,True,False,Malicious\DDOS RAW\DDOSRAW.csv,3265,str,3265,0.0,1,0.0003,0.0
+DDOSRAW.csv,TCP Source Port,True,False,Malicious\DDOS RAW\DDOSRAW.csv,3265,float64,3265,0.0,1,0.0003,100.0
+DDOSRAW.csv,TCP Destination Port,True,False,Malicious\DDOS RAW\DDOSRAW.csv,3265,float64,3265,0.0,1,0.0003,100.0
+DDOSRAW.csv,TCP Sequence Number,True,False,Malicious\DDOS RAW\DDOSRAW.csv,3265,float64,3265,0.0,1,0.0003,100.0
+DDOSRAW.csv,TCP Acknowledgment Number,True,False,Malicious\DDOS RAW\DDOSRAW.csv,3265,float64,3265,0.0,1,0.0003,100.0
+DDOSRAW.csv,TCP Flags,True,False,Malicious\DDOS RAW\DDOSRAW.csv,3265,str,3265,0.0,1,0.0003,0.0
+DDOSRAW.csv,TCP SYN Flag,True,False,Malicious\DDOS RAW\DDOSRAW.csv,3265,str,3265,0.0,1,0.0003,0.0
+DDOSRAW.csv,TCP ACK Flag,True,False,Malicious\DDOS RAW\DDOSRAW.csv,3265,str,3265,0.0,1,0.0003,0.0
+DDOSRAW.csv,TCP FIN Flag,True,False,Malicious\DDOS RAW\DDOSRAW.csv,3265,str,3265,0.0,1,0.0003,0.0
+DDOSRAW.csv,TCP RST Flag,True,False,Malicious\DDOS RAW\DDOSRAW.csv,3265,str,3265,0.0,1,0.0003,0.0
+DDOSRAW.csv,TCP Window Size,True,False,Malicious\DDOS RAW\DDOSRAW.csv,3265,float64,3265,0.0,1,0.0003,100.0
+DDOSRAW.csv,TCP Checksum,True,False,Malicious\DDOS RAW\DDOSRAW.csv,3265,str,3265,0.0,1,0.0003,0.0
+DDOSRAW.csv,TCP Stream,True,False,Malicious\DDOS RAW\DDOSRAW.csv,3265,float64,3265,0.0,1,0.0003,100.0
+DOS_csvvvv.csv,Ethernet Type,True,False,Malicious\DOS\DOS_csvvvv.csv,3693,str,3693,0.0,1,0.0003,0.0
+DOS_csvvvv.csv,IP Fragment Offset,True,False,Malicious\DOS\DOS_csvvvv.csv,3693,str,3693,0.0,1,0.0003,100.0
+DOS_csvvvv.csv,IP Version,True,False,Malicious\DOS\DOS_csvvvv.csv,3693,str,3693,0.0,1,0.0003,100.0
+DOS_csvvvv.csv,IP DSCP Field,True,False,Malicious\DOS\DOS_csvvvv.csv,3693,str,3693,0.0,1,0.0003,0.0
+DOS_csvvvv.csv,TCP RST Flag,True,False,Malicious\DOS\DOS_csvvvv.csv,3693,str,2786,24.56,1,0.0004,0.0
+DOS_csvvvv.csv,UDP Source Port,True,False,Malicious\DOS\DOS_csvvvv.csv,3693,float64,1,99.973,1,1.0,100.0
+DOS_csvvvv.csv,UDP Destination Port,True,False,Malicious\DOS\DOS_csvvvv.csv,3693,float64,1,99.973,1,1.0,100.0
+DOS_csvvvv.csv,UDP Length,True,False,Malicious\DOS\DOS_csvvvv.csv,3693,float64,1,99.973,1,1.0,100.0
+DOS_csvvvv.csv,UDP Checksum,True,False,Malicious\DOS\DOS_csvvvv.csv,3693,str,1,99.973,1,1.0,0.0
+DOS_csvvvv.csv,ICMP Type,True,False,Malicious\DOS\DOS_csvvvv.csv,3693,float64,906,75.467,1,0.0011,100.0
+DOS_csvvvv.csv,HTTP Request Method,True,False,Malicious\DOS\DOS_csvvvv.csv,3693,str,236,93.61,1,0.0042,0.0
+DOS_csvvvv.csv,HTTP Request Version,True,False,Malicious\DOS\DOS_csvvvv.csv,3693,str,236,93.61,1,0.0042,0.0
+DOS_csvvvv.csv,HTTP Response Code,True,False,Malicious\DOS\DOS_csvvvv.csv,3693,float64,181,95.099,1,0.0055,100.0
+DOS_csvvvv.csv,HTTP Content-Length,True,False,Malicious\DOS\DOS_csvvvv.csv,3693,float64,181,95.099,1,0.0055,100.0
+DOS_csvvvv.csv,HTTP Content Type,True,False,Malicious\DOS\DOS_csvvvv.csv,3693,str,181,95.099,1,0.0055,0.0
+DOS_csvvvv.csv,HTTP Host,True,False,Malicious\DOS\DOS_csvvvv.csv,3693,str,236,93.61,1,0.0042,0.0
+DOS_csvvvv.csv,DNS Query Name,True,False,Malicious\DOS\DOS_csvvvv.csv,3693,str,1,99.973,1,1.0,0.0
+DOS_csvvvv.csv,DNS Query Type,True,False,Malicious\DOS\DOS_csvvvv.csv,3693,str,1,99.973,1,1.0,0.0
+FTP_EXP1.csv,Ethernet Type,True,False,Malicious\Exploiting FTP\FTP_EXP1.csv,721,str,721,0.0,1,0.0014,0.0
+FTP_EXP1.csv,IP Fragment Offset,True,False,Malicious\Exploiting FTP\FTP_EXP1.csv,721,str,721,0.0,1,0.0014,100.0
+FTP_EXP1.csv,IP Protocol,True,False,Malicious\Exploiting FTP\FTP_EXP1.csv,721,str,721,0.0,1,0.0014,0.0
+FTP_EXP1.csv,IP Version,True,False,Malicious\Exploiting FTP\FTP_EXP1.csv,721,str,721,0.0,1,0.0014,100.0
+FTP_EXP1.csv,IP DSCP Field,True,False,Malicious\Exploiting FTP\FTP_EXP1.csv,721,str,721,0.0,1,0.0014,0.0
+Fuzzing.csv,Ethernet Type,True,False,Malicious\Fuzzing\Fuzzing.csv,1176,str,1176,0.0,1,0.0009,0.0
+Fuzzing.csv,IP TTL,True,False,Malicious\Fuzzing\Fuzzing.csv,1176,str,1176,0.0,1,0.0009,100.0
+Fuzzing.csv,IP Flags,True,False,Malicious\Fuzzing\Fuzzing.csv,1176,str,1176,0.0,1,0.0009,0.0
+Fuzzing.csv,IP Fragment Offset,True,False,Malicious\Fuzzing\Fuzzing.csv,1176,str,1176,0.0,1,0.0009,100.0
+Fuzzing.csv,IP Version,True,False,Malicious\Fuzzing\Fuzzing.csv,1176,str,1176,0.0,1,0.0009,100.0
+Fuzzing.csv,IP DSCP Field,True,False,Malicious\Fuzzing\Fuzzing.csv,1176,str,1176,0.0,1,0.0009,0.0
+Fuzzing.csv,TCP RST Flag,True,False,Malicious\Fuzzing\Fuzzing.csv,1176,str,1175,0.085,1,0.0009,0.0
+Fuzzing.csv,UDP Source Port,True,False,Malicious\Fuzzing\Fuzzing.csv,1176,float64,1,99.915,1,1.0,100.0
+Fuzzing.csv,UDP Destination Port,True,False,Malicious\Fuzzing\Fuzzing.csv,1176,float64,1,99.915,1,1.0,100.0
+Fuzzing.csv,UDP Length,True,False,Malicious\Fuzzing\Fuzzing.csv,1176,float64,1,99.915,1,1.0,100.0
+Fuzzing.csv,UDP Checksum,True,False,Malicious\Fuzzing\Fuzzing.csv,1176,str,1,99.915,1,1.0,0.0
+Fuzzing.csv,HTTP Request Method,True,False,Malicious\Fuzzing\Fuzzing.csv,1176,str,456,61.224,1,0.0022,0.0
+Fuzzing.csv,HTTP Request Version,True,False,Malicious\Fuzzing\Fuzzing.csv,1176,str,456,61.224,1,0.0022,0.0
+Fuzzing.csv,HTTP Cookie,True,False,Malicious\Fuzzing\Fuzzing.csv,1176,str,47,96.003,1,0.0213,0.0
+Fuzzing.csv,HTTP Location,True,False,Malicious\Fuzzing\Fuzzing.csv,1176,str,102,91.327,1,0.0098,0.0
+Fuzzing.csv,HTTP Connection,True,False,Malicious\Fuzzing\Fuzzing.csv,1176,str,4,99.66,1,0.25,0.0
+ICMP-Flood.csv,Protocol,True,False,Malicious\ICMP Flood\ICMP-Flood.csv,2401,str,2401,0.0,1,0.0004,0.0
+ICMP-Flood.csv,Frame Protocols,True,False,Malicious\ICMP Flood\ICMP-Flood.csv,2401,str,2401,0.0,1,0.0004,0.0
+ICMP-Flood.csv,Ethernet Type,True,False,Malicious\ICMP Flood\ICMP-Flood.csv,2401,str,2401,0.0,1,0.0004,0.0
+ICMP-Flood.csv,IP Flags,True,False,Malicious\ICMP Flood\ICMP-Flood.csv,2401,str,2401,0.0,1,0.0004,0.0
+ICMP-Flood.csv,IP Fragment Offset,True,False,Malicious\ICMP Flood\ICMP-Flood.csv,2401,str,2401,0.0,1,0.0004,100.0
+ICMP-Flood.csv,IP Protocol,True,False,Malicious\ICMP Flood\ICMP-Flood.csv,2401,str,2401,0.0,1,0.0004,0.0
+ICMP-Flood.csv,IP Version,True,False,Malicious\ICMP Flood\ICMP-Flood.csv,2401,str,2401,0.0,1,0.0004,100.0
+ICMP-Flood.csv,IP DSCP Field,True,False,Malicious\ICMP Flood\ICMP-Flood.csv,2401,str,2401,0.0,1,0.0004,0.0
+ICMP-Flood.csv,ICMP Type,True,False,Malicious\ICMP Flood\ICMP-Flood.csv,2401,float64,2401,0.0,1,0.0004,100.0
+MITM-ARP Spoofing.csv,Source,True,False,Malicious\ARP-spoof\MITM-ARP Spoofing.csv,969,str,969,0.0,1,0.001,0.0
+MITM-ARP Spoofing.csv,Protocol,True,False,Malicious\ARP-spoof\MITM-ARP Spoofing.csv,969,str,969,0.0,1,0.001,0.0
+MITM-ARP Spoofing.csv,Length,True,False,Malicious\ARP-spoof\MITM-ARP Spoofing.csv,969,int64,969,0.0,1,0.001,100.0
+MITM-ARP Spoofing.csv,frame length,True,False,Malicious\ARP-spoof\MITM-ARP Spoofing.csv,969,int64,969,0.0,1,0.001,100.0
+MITM-ARP Spoofing.csv,Frame Protocols,True,False,Malicious\ARP-spoof\MITM-ARP Spoofing.csv,969,str,969,0.0,1,0.001,0.0
+MITM-ARP Spoofing.csv,Ethernet Source,True,False,Malicious\ARP-spoof\MITM-ARP Spoofing.csv,969,str,969,0.0,1,0.001,0.0
+MITM-ARP Spoofing.csv,Ethernet Type,True,False,Malicious\ARP-spoof\MITM-ARP Spoofing.csv,969,str,969,0.0,1,0.001,0.0
+SQL Injection.csv,IP Fragment Offset,True,False,Malicious\SQL injection\SQL Injection.csv,271,str,264,2.583,1,0.0038,100.0
+SQL Injection.csv,IP DSCP Field,True,False,Malicious\SQL injection\SQL Injection.csv,271,str,264,2.583,1,0.0038,0.0
+SQL Injection.csv,TCP RST Flag,True,False,Malicious\SQL injection\SQL Injection.csv,271,str,251,7.38,1,0.004,0.0
+SQL Injection.csv,HTTP Request Version,True,False,Malicious\SQL injection\SQL Injection.csv,271,str,24,91.144,1,0.0417,0.0
+SQL Injection.csv,HTTP Cookie,True,False,Malicious\SQL injection\SQL Injection.csv,271,str,16,94.096,1,0.0625,0.0
+SQL Injection.csv,HTTP Referer,True,False,Malicious\SQL injection\SQL Injection.csv,271,str,16,94.096,1,0.0625,0.0
+SQL Injection.csv,HTTP Connection,True,False,Malicious\SQL injection\SQL Injection.csv,271,str,33,87.823,1,0.0303,0.0
+SQL-Injection2.csv,ICMP Type,True,False,Malicious\SQL injection\SQL-Injection2.csv,5000,float64,1,99.98,1,1.0,100.0
+SQL-Injection2.csv,ICMP Checksum,True,False,Malicious\SQL injection\SQL-Injection2.csv,5000,str,1,99.98,1,1.0,0.0
+SQL-Injection2.csv,HTTP Request Version,True,False,Malicious\SQL injection\SQL-Injection2.csv,5000,str,298,94.04,1,0.0034,0.0
+SQL-Injection2.csv,HTTP Response Code,True,False,Malicious\SQL injection\SQL-Injection2.csv,5000,float64,283,94.34,1,0.0035,100.0
+SQL-Injection2.csv,HTTP Host,True,False,Malicious\SQL injection\SQL-Injection2.csv,5000,str,298,94.04,1,0.0034,0.0
+SQL-Injection2.csv,HTTP Connection,True,False,Malicious\SQL injection\SQL-Injection2.csv,5000,str,581,88.38,1,0.0017,0.0
+SQLinjection-UPDATED.csv,Ethernet Type,True,False,Malicious\SQL injection\SQLinjection-UPDATED.csv,2696,str,2696,0.0,1,0.0004,0.0
+SQLinjection-UPDATED.csv,IP Fragment Offset,True,False,Malicious\SQL injection\SQLinjection-UPDATED.csv,2696,str,2696,0.0,1,0.0004,100.0
+SQLinjection-UPDATED.csv,IP Version,True,False,Malicious\SQL injection\SQLinjection-UPDATED.csv,2696,str,2696,0.0,1,0.0004,100.0
+SQLinjection-UPDATED.csv,IP DSCP Field,True,False,Malicious\SQL injection\SQLinjection-UPDATED.csv,2696,str,2696,0.0,1,0.0004,0.0
+SQLinjection-UPDATED.csv,TCP RST Flag,True,False,Malicious\SQL injection\SQLinjection-UPDATED.csv,2696,str,2695,0.037,1,0.0004,0.0
+SQLinjection-UPDATED.csv,UDP Source Port,True,False,Malicious\SQL injection\SQLinjection-UPDATED.csv,2696,float64,1,99.963,1,1.0,100.0
+SQLinjection-UPDATED.csv,UDP Destination Port,True,False,Malicious\SQL injection\SQLinjection-UPDATED.csv,2696,float64,1,99.963,1,1.0,100.0
+SQLinjection-UPDATED.csv,UDP Length,True,False,Malicious\SQL injection\SQLinjection-UPDATED.csv,2696,float64,1,99.963,1,1.0,100.0
+SQLinjection-UPDATED.csv,UDP Checksum,True,False,Malicious\SQL injection\SQLinjection-UPDATED.csv,2696,str,1,99.963,1,1.0,0.0
+SQLinjection-UPDATED.csv,HTTP Request Method,True,False,Malicious\SQL injection\SQLinjection-UPDATED.csv,2696,str,231,91.432,1,0.0043,0.0
+SQLinjection-UPDATED.csv,HTTP Request Version,True,False,Malicious\SQL injection\SQLinjection-UPDATED.csv,2696,str,231,91.432,1,0.0043,0.0
+SQLinjection-UPDATED.csv,HTTP Host,True,False,Malicious\SQL injection\SQLinjection-UPDATED.csv,2696,str,231,91.432,1,0.0043,0.0
+SQLinjection-UPDATED.csv,HTTP Referer,True,False,Malicious\SQL injection\SQLinjection-UPDATED.csv,2696,str,231,91.432,1,0.0043,0.0
+SQLinjection-UPDATED.csv,HTTP Location,True,False,Malicious\SQL injection\SQLinjection-UPDATED.csv,2696,str,35,98.702,1,0.0286,0.0
+SQLinjection-UPDATED.csv,HTTP Connection,True,False,Malicious\SQL injection\SQLinjection-UPDATED.csv,2696,str,460,82.938,1,0.0022,0.0
+SQLinjection-UPDATED.csv,DNS Query Name,True,False,Malicious\SQL injection\SQLinjection-UPDATED.csv,2696,str,1,99.963,1,1.0,0.0
+SQLinjection-UPDATED.csv,DNS Query Type,True,False,Malicious\SQL injection\SQLinjection-UPDATED.csv,2696,str,1,99.963,1,1.0,0.0
+SYN-Flood.csv,Ethernet Type,True,False,Malicious\syn flood\SYN-Flood.csv,1999,str,1999,0.0,1,0.0005,0.0
+SYN-Flood.csv,IP TTL,True,False,Malicious\syn flood\SYN-Flood.csv,1999,str,1999,0.0,1,0.0005,100.0
+SYN-Flood.csv,IP Fragment Offset,True,False,Malicious\syn flood\SYN-Flood.csv,1999,str,1999,0.0,1,0.0005,100.0
+SYN-Flood.csv,IP Protocol,True,False,Malicious\syn flood\SYN-Flood.csv,1999,str,1999,0.0,1,0.0005,0.0
+SYN-Flood.csv,IP Version,True,False,Malicious\syn flood\SYN-Flood.csv,1999,str,1999,0.0,1,0.0005,100.0
+SYN-Flood.csv,IP DSCP Field,True,False,Malicious\syn flood\SYN-Flood.csv,1999,str,1999,0.0,1,0.0005,0.0
+SYN-Flood.csv,TCP FIN Flag,True,False,Malicious\syn flood\SYN-Flood.csv,1999,str,1999,0.0,1,0.0005,0.0
+XSS-1.csv,IP Fragment Offset,True,False,Malicious\XSS\XSS-1.csv,2318,str,2274,1.898,1,0.0004,100.0
+XSS-1.csv,IP DSCP Field,True,False,Malicious\XSS\XSS-1.csv,2318,str,2274,1.898,1,0.0004,0.0
+XSS-1.csv,TCP RST Flag,True,False,Malicious\XSS\XSS-1.csv,2318,str,1575,32.053,1,0.0006,0.0
+XSS-1.csv,HTTP Request Method,True,False,Malicious\XSS\XSS-1.csv,2318,str,132,94.305,1,0.0076,0.0
+XSS-1.csv,HTTP Request Version,True,False,Malicious\XSS\XSS-1.csv,2318,str,132,94.305,1,0.0076,0.0
+XSS-1.csv,HTTP Content Type,True,False,Malicious\XSS\XSS-1.csv,2318,str,91,96.074,1,0.011,0.0
+XSS-1.csv,HTTP Cookie,True,False,Malicious\XSS\XSS-1.csv,2318,str,1,99.957,1,1.0,0.0
+XSS-1.csv,HTTP Referer,True,False,Malicious\XSS\XSS-1.csv,2318,str,1,99.957,1,1.0,0.0
+XSS-2.csv,IP Fragment Offset,True,False,Malicious\XSS\XSS-2.csv,2131,str,2130,0.047,1,0.0005,100.0
+XSS-2.csv,IP Version,True,False,Malicious\XSS\XSS-2.csv,2131,str,2130,0.047,1,0.0005,100.0
+XSS-2.csv,IP DSCP Field,True,False,Malicious\XSS\XSS-2.csv,2131,str,2130,0.047,1,0.0005,0.0
+XSS-2.csv,TCP RST Flag,True,False,Malicious\XSS\XSS-2.csv,2131,str,2129,0.094,1,0.0005,0.0
+XSS-2.csv,UDP Source Port,True,False,Malicious\XSS\XSS-2.csv,2131,float64,1,99.953,1,1.0,100.0
+XSS-2.csv,UDP Destination Port,True,False,Malicious\XSS\XSS-2.csv,2131,float64,1,99.953,1,1.0,100.0
+XSS-2.csv,UDP Length,True,False,Malicious\XSS\XSS-2.csv,2131,float64,1,99.953,1,1.0,100.0
+XSS-2.csv,UDP Checksum,True,False,Malicious\XSS\XSS-2.csv,2131,str,1,99.953,1,1.0,0.0
+XSS-2.csv,HTTP Request Version,True,False,Malicious\XSS\XSS-2.csv,2131,str,206,90.333,1,0.0049,0.0
+XSS-2.csv,HTTP Host,True,False,Malicious\XSS\XSS-2.csv,2131,str,206,90.333,1,0.0049,0.0
+XSS-2.csv,HTTP Referer,True,False,Malicious\XSS\XSS-2.csv,2131,str,1,99.953,1,1.0,0.0
+XSS-2.csv,DNS Query Name,True,False,Malicious\XSS\XSS-2.csv,2131,str,1,99.953,1,1.0,0.0
+XSS-2.csv,DNS Query Type,True,False,Malicious\XSS\XSS-2.csv,2131,str,1,99.953,1,1.0,0.0
+normal_data.csv,IP DSCP Field,True,False,Benign\normal_data.csv,5000,str,4996,0.08,1,0.0002,0.0
+normal_data.csv,TCP RST Flag,True,False,Benign\normal_data.csv,5000,str,4971,0.58,1,0.0002,0.0
+normal_data.csv,UDP Destination Port,True,False,Benign\normal_data.csv,5000,float64,25,99.5,1,0.04,100.0
+normal_data.csv,HTTP Request Method,True,False,Benign\normal_data.csv,5000,str,433,91.34,1,0.0023,0.0
+normal_data.csv,HTTP Location,True,False,Benign\normal_data.csv,5000,str,1,99.98,1,1.0,0.0
+normal_data.csv,HTTP Authorization,True,False,Benign\normal_data.csv,5000,str,7,99.86,1,0.1429,0.0

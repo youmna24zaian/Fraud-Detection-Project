@@ -1,0 +1,22 @@
+﻿File Name,Rows_With_Label,Unique_Observed_Labels,Observed_Labels
+10.csv,0,0,
+12.csv,0,0,
+3.csv,0,0,
+5.csv,1357,1,Exploiting-FTP
+6.csv,0,0,
+7.csv,0,0,
+9.csv,0,0,
+DDOS ICMP.csv,0,0,
+DDOSRAW.csv,0,0,
+DOS_csvvvv.csv,0,0,
+FTP_EXP1.csv,0,0,
+Fuzzing.csv,1176,1,fuzzing
+ICMP-Flood.csv,0,0,
+MITM-ARP Spoofing.csv,969,1,MITM-ARP-Spoofing
+SQL Injection.csv,0,0,
+SQL-Injection2.csv,0,0,
+SQLinjection-UPDATED.csv,0,0,
+SYN-Flood.csv,0,0,
+XSS-1.csv,0,0,
+XSS-2.csv,0,0,
+normal_data.csv,5000,1,normal

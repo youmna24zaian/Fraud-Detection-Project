@@ -1,0 +1,405 @@
+﻿File Name,Feature,Non-Missing Values,Numeric Parse Success (%),Converted Numeric Unique Values,Assessment
+10.csv,No.,1219,100.0,1219,Fully numeric-convertible
+10.csv,Time,1219,100.0,1219,Fully numeric-convertible
+10.csv,Length,1219,100.0,21,Fully numeric-convertible
+10.csv,frame number,1219,100.0,1219,Fully numeric-convertible
+10.csv,frame length,1219,100.0,21,Fully numeric-convertible
+10.csv,Frame Time (Epoch),1219,100.0,1219,Fully numeric-convertible
+10.csv,IP Length,1214,100.0,21,Fully numeric-convertible
+10.csv,IP TTL,1214,100.0,13,Fully numeric-convertible
+10.csv,IP Fragment Offset,1214,100.0,1,Fully numeric-convertible
+10.csv,IP Version,1215,100.0,2,Fully numeric-convertible
+10.csv,TCP Source Port,1157,100.0,635,Fully numeric-convertible
+10.csv,TCP Destination Port,1157,100.0,453,Fully numeric-convertible
+10.csv,TCP Length,1157,100.0,17,Fully numeric-convertible
+10.csv,TCP Sequence Number,1157,100.0,93,Fully numeric-convertible
+10.csv,TCP Acknowledgment Number,1157,100.0,72,Fully numeric-convertible
+10.csv,TCP Window Size,1157,100.0,8,Fully numeric-convertible
+10.csv,TCP Stream,1157,100.0,1024,Fully numeric-convertible
+10.csv,UDP Source Port,57,100.0,37,Fully numeric-convertible
+10.csv,UDP Destination Port,57,100.0,22,Fully numeric-convertible
+10.csv,UDP Length,57,100.0,2,Fully numeric-convertible
+10.csv,HTTP Response Code,1,100.0,1,Fully numeric-convertible
+10.csv,HTTP Content-Length,1,100.0,1,Fully numeric-convertible
+12.csv,No.,1398,100.0,1398,Fully numeric-convertible
+12.csv,Time,1398,100.0,1398,Fully numeric-convertible
+12.csv,Length,1398,100.0,21,Fully numeric-convertible
+12.csv,frame number,1398,100.0,1398,Fully numeric-convertible
+12.csv,frame length,1398,100.0,21,Fully numeric-convertible
+12.csv,Frame Time (Epoch),1398,100.0,1397,Fully numeric-convertible
+12.csv,IP Length,1385,100.0,21,Fully numeric-convertible
+12.csv,IP TTL,1385,100.0,19,Fully numeric-convertible
+12.csv,IP Fragment Offset,1385,100.0,1,Fully numeric-convertible
+12.csv,IP Version,1385,100.0,1,Fully numeric-convertible
+12.csv,TCP Source Port,1289,100.0,568,Fully numeric-convertible
+12.csv,TCP Destination Port,1289,100.0,614,Fully numeric-convertible
+12.csv,TCP Length,1289,100.0,15,Fully numeric-convertible
+12.csv,TCP Sequence Number,1289,100.0,27,Fully numeric-convertible
+12.csv,TCP Acknowledgment Number,1289,100.0,31,Fully numeric-convertible
+12.csv,TCP Window Size,1289,100.0,13,Fully numeric-convertible
+12.csv,TCP Stream,1289,100.0,1144,Fully numeric-convertible
+12.csv,UDP Source Port,96,100.0,55,Fully numeric-convertible
+12.csv,UDP Destination Port,96,100.0,44,Fully numeric-convertible
+12.csv,UDP Length,96,100.0,3,Fully numeric-convertible
+3.csv,No.,3182,100.0,3182,Fully numeric-convertible
+3.csv,Time,3182,100.0,3182,Fully numeric-convertible
+3.csv,Length,3182,100.0,2,Fully numeric-convertible
+3.csv,frame number,3182,100.0,3182,Fully numeric-convertible
+3.csv,frame length,3182,100.0,2,Fully numeric-convertible
+3.csv,Frame Time (Epoch),3182,100.0,3111,Fully numeric-convertible
+3.csv,IP Length,3182,52.986,1,Partially numeric — inspect mixed values
+3.csv,IP TTL,3182,52.986,1,Partially numeric — inspect mixed values
+3.csv,IP Fragment Offset,3182,52.986,1,Partially numeric — inspect mixed values
+3.csv,IP Version,3182,52.986,1,Partially numeric — inspect mixed values
+3.csv,UDP Source Port,3182,100.0,3119,Fully numeric-convertible
+3.csv,UDP Destination Port,3182,100.0,1,Fully numeric-convertible
+3.csv,UDP Length,3182,100.0,1,Fully numeric-convertible
+3.csv,ICMP Type,1496,100.0,1,Fully numeric-convertible
+5.csv,No.,1357,100.0,1357,Fully numeric-convertible
+5.csv,Time,1357,100.0,1357,Fully numeric-convertible
+5.csv,Length,1357,100.0,15,Fully numeric-convertible
+5.csv,frame number,1357,100.0,1357,Fully numeric-convertible
+5.csv,frame length,1357,100.0,15,Fully numeric-convertible
+5.csv,Frame Time (Epoch),1357,100.0,45,Fully numeric-convertible
+5.csv,IP Length,1357,100.0,16,Fully numeric-convertible
+5.csv,IP TTL,1357,100.0,24,Fully numeric-convertible
+5.csv,IP Fragment Offset,1357,100.0,1,Fully numeric-convertible
+5.csv,IP Version,1357,100.0,1,Fully numeric-convertible
+5.csv,TCP Source Port,1352,100.0,711,Fully numeric-convertible
+5.csv,TCP Destination Port,1352,100.0,667,Fully numeric-convertible
+5.csv,TCP Length,1352,100.0,13,Fully numeric-convertible
+5.csv,TCP Sequence Number,1352,100.0,16,Fully numeric-convertible
+5.csv,TCP Acknowledgment Number,1352,100.0,22,Fully numeric-convertible
+5.csv,TCP Window Size,1352,100.0,9,Fully numeric-convertible
+5.csv,TCP Stream,1352,100.0,1343,Fully numeric-convertible
+5.csv,UDP Source Port,5,100.0,5,Fully numeric-convertible
+5.csv,UDP Destination Port,5,100.0,1,Fully numeric-convertible
+5.csv,UDP Length,5,100.0,1,Fully numeric-convertible
+5.csv,HTTP Response Code,3,100.0,1,Fully numeric-convertible
+5.csv,HTTP Content-Length,3,100.0,1,Fully numeric-convertible
+6.csv,No.,1623,100.0,1623,Fully numeric-convertible
+6.csv,Time,1623,100.0,1623,Fully numeric-convertible
+6.csv,Length,1623,100.0,56,Fully numeric-convertible
+6.csv,frame number,1623,100.0,1623,Fully numeric-convertible
+6.csv,frame length,1623,100.0,56,Fully numeric-convertible
+6.csv,Frame Time (Epoch),1623,100.0,1614,Fully numeric-convertible
+6.csv,IP Length,1623,98.46,50,Partially numeric — inspect mixed values
+6.csv,IP TTL,1623,98.46,22,Partially numeric — inspect mixed values
+6.csv,IP Fragment Offset,1623,98.46,2,Partially numeric — inspect mixed values
+6.csv,IP Version,1623,98.46,1,Partially numeric — inspect mixed values
+6.csv,TCP Source Port,1566,100.0,270,Fully numeric-convertible
+6.csv,TCP Destination Port,1566,100.0,275,Fully numeric-convertible
+6.csv,TCP Length,1566,100.0,36,Fully numeric-convertible
+6.csv,TCP Sequence Number,1566,100.0,805,Fully numeric-convertible
+6.csv,TCP Acknowledgment Number,1566,100.0,521,Fully numeric-convertible
+6.csv,TCP Window Size,1566,100.0,13,Fully numeric-convertible
+6.csv,TCP Stream,1566,100.0,337,Fully numeric-convertible
+6.csv,UDP Source Port,56,100.0,17,Fully numeric-convertible
+6.csv,UDP Destination Port,56,100.0,51,Fully numeric-convertible
+6.csv,UDP Length,56,100.0,17,Fully numeric-convertible
+6.csv,ICMP Type,25,100.0,1,Fully numeric-convertible
+6.csv,HTTP Response Code,3,100.0,3,Fully numeric-convertible
+6.csv,HTTP Content-Length,3,100.0,3,Fully numeric-convertible
+7.csv,No.,2789,100.0,2789,Fully numeric-convertible
+7.csv,Time,2789,100.0,2789,Fully numeric-convertible
+7.csv,Length,2789,100.0,41,Fully numeric-convertible
+7.csv,frame number,2789,100.0,2789,Fully numeric-convertible
+7.csv,frame length,2789,100.0,41,Fully numeric-convertible
+7.csv,Frame Time (Epoch),2789,100.0,2783,Fully numeric-convertible
+7.csv,IP Length,2789,100.0,41,Fully numeric-convertible
+7.csv,IP TTL,2789,100.0,1,Fully numeric-convertible
+7.csv,IP Fragment Offset,2789,100.0,1,Fully numeric-convertible
+7.csv,IP Version,2789,100.0,1,Fully numeric-convertible
+7.csv,TCP Source Port,2788,100.0,1579,Fully numeric-convertible
+7.csv,TCP Destination Port,2788,100.0,1106,Fully numeric-convertible
+7.csv,TCP Length,2788,100.0,38,Fully numeric-convertible
+7.csv,TCP Sequence Number,2788,100.0,46,Fully numeric-convertible
+7.csv,TCP Acknowledgment Number,2788,100.0,48,Fully numeric-convertible
+7.csv,TCP Window Size,2788,100.0,9,Fully numeric-convertible
+7.csv,TCP Stream,2788,100.0,2661,Fully numeric-convertible
+7.csv,UDP Source Port,1,100.0,1,Fully numeric-convertible
+7.csv,UDP Destination Port,1,100.0,1,Fully numeric-convertible
+7.csv,UDP Length,1,100.0,1,Fully numeric-convertible
+7.csv,HTTP Response Code,266,100.0,1,Fully numeric-convertible
+7.csv,HTTP Content-Length,266,100.0,17,Fully numeric-convertible
+9.csv,No.,2128,100.0,2128,Fully numeric-convertible
+9.csv,Time,2128,100.0,2128,Fully numeric-convertible
+9.csv,Length,2128,100.0,203,Fully numeric-convertible
+9.csv,frame number,2128,100.0,2128,Fully numeric-convertible
+9.csv,frame length,2128,100.0,203,Fully numeric-convertible
+9.csv,Frame Time (Epoch),2128,100.0,1764,Fully numeric-convertible
+9.csv,IP Length,2128,100.0,203,Fully numeric-convertible
+9.csv,IP TTL,2128,100.0,1,Fully numeric-convertible
+9.csv,IP Fragment Offset,2128,100.0,1,Fully numeric-convertible
+9.csv,IP Version,2128,100.0,1,Fully numeric-convertible
+9.csv,TCP Source Port,2124,100.0,46,Fully numeric-convertible
+9.csv,TCP Destination Port,2124,100.0,46,Fully numeric-convertible
+9.csv,TCP Length,2124,100.0,200,Fully numeric-convertible
+9.csv,TCP Sequence Number,2124,100.0,1087,Fully numeric-convertible
+9.csv,TCP Acknowledgment Number,2124,100.0,1115,Fully numeric-convertible
+9.csv,TCP Window Size,2124,100.0,322,Fully numeric-convertible
+9.csv,TCP Stream,2124,100.0,45,Fully numeric-convertible
+9.csv,UDP Source Port,4,100.0,1,Fully numeric-convertible
+9.csv,UDP Destination Port,4,100.0,1,Fully numeric-convertible
+9.csv,UDP Length,4,100.0,2,Fully numeric-convertible
+9.csv,HTTP Response Code,547,100.0,4,Fully numeric-convertible
+9.csv,HTTP Content-Length,71,100.0,51,Fully numeric-convertible
+DDOS ICMP.csv,No.,2000,100.0,2000,Fully numeric-convertible
+DDOS ICMP.csv,Time,2000,100.0,2000,Fully numeric-convertible
+DDOS ICMP.csv,Length,2000,100.0,9,Fully numeric-convertible
+DDOS ICMP.csv,frame number,2000,100.0,2000,Fully numeric-convertible
+DDOS ICMP.csv,frame length,2000,100.0,9,Fully numeric-convertible
+DDOS ICMP.csv,Frame Time (Epoch),2000,100.0,1998,Fully numeric-convertible
+DDOS ICMP.csv,IP Length,2000,100.0,10,Fully numeric-convertible
+DDOS ICMP.csv,IP TTL,2000,100.0,1,Fully numeric-convertible
+DDOS ICMP.csv,IP Fragment Offset,2000,100.0,1,Fully numeric-convertible
+DDOS ICMP.csv,IP Version,2000,100.0,1,Fully numeric-convertible
+DDOS ICMP.csv,ICMP Type,2000,100.0,1,Fully numeric-convertible
+DDOSRAW.csv,No.,3265,100.0,3265,Fully numeric-convertible
+DDOSRAW.csv,Time,3265,100.0,3265,Fully numeric-convertible
+DDOSRAW.csv,Length,3265,100.0,46,Fully numeric-convertible
+DDOSRAW.csv,frame number,3265,100.0,3265,Fully numeric-convertible
+DDOSRAW.csv,frame length,3265,100.0,46,Fully numeric-convertible
+DDOSRAW.csv,Frame Time (Epoch),3265,100.0,3258,Fully numeric-convertible
+DDOSRAW.csv,IP Length,3265,100.0,46,Fully numeric-convertible
+DDOSRAW.csv,IP TTL,3265,100.0,1,Fully numeric-convertible
+DDOSRAW.csv,IP Fragment Offset,3265,100.0,1,Fully numeric-convertible
+DDOSRAW.csv,IP Version,3265,100.0,1,Fully numeric-convertible
+DDOSRAW.csv,TCP Source Port,3265,100.0,1,Fully numeric-convertible
+DDOSRAW.csv,TCP Destination Port,3265,100.0,1,Fully numeric-convertible
+DDOSRAW.csv,TCP Length,3265,100.0,46,Fully numeric-convertible
+DDOSRAW.csv,TCP Sequence Number,3265,100.0,1,Fully numeric-convertible
+DDOSRAW.csv,TCP Acknowledgment Number,3265,100.0,1,Fully numeric-convertible
+DDOSRAW.csv,TCP Window Size,3265,100.0,1,Fully numeric-convertible
+DDOSRAW.csv,TCP Stream,3265,100.0,1,Fully numeric-convertible
+DDOSRAW.csv,deltatime,3265,100.0,2200,Fully numeric-convertible
+DOS_csvvvv.csv,No.,3693,100.0,3693,Fully numeric-convertible
+DOS_csvvvv.csv,Time,3693,100.0,3641,Fully numeric-convertible
+DOS_csvvvv.csv,Length,3693,100.0,54,Fully numeric-convertible
+DOS_csvvvv.csv,frame length,3693,100.0,54,Fully numeric-convertible
+DOS_csvvvv.csv,Frame Time (Epoch),3693,100.0,3627,Fully numeric-convertible
+DOS_csvvvv.csv,IP Length,3693,100.0,55,Fully numeric-convertible
+DOS_csvvvv.csv,IP TTL,3693,100.0,2,Fully numeric-convertible
+DOS_csvvvv.csv,IP Fragment Offset,3693,100.0,1,Fully numeric-convertible
+DOS_csvvvv.csv,IP Version,3693,100.0,1,Fully numeric-convertible
+DOS_csvvvv.csv,TCP Source Port,2786,100.0,1558,Fully numeric-convertible
+DOS_csvvvv.csv,TCP Destination Port,2786,100.0,1083,Fully numeric-convertible
+DOS_csvvvv.csv,TCP Length,2786,100.0,51,Fully numeric-convertible
+DOS_csvvvv.csv,TCP Sequence Number,2786,100.0,90,Fully numeric-convertible
+DOS_csvvvv.csv,TCP Acknowledgment Number,2786,100.0,86,Fully numeric-convertible
+DOS_csvvvv.csv,TCP Window Size,2786,100.0,12,Fully numeric-convertible
+DOS_csvvvv.csv,TCP Stream,2786,100.0,2582,Fully numeric-convertible
+DOS_csvvvv.csv,UDP Source Port,1,100.0,1,Fully numeric-convertible
+DOS_csvvvv.csv,UDP Destination Port,1,100.0,1,Fully numeric-convertible
+DOS_csvvvv.csv,UDP Length,1,100.0,1,Fully numeric-convertible
+DOS_csvvvv.csv,ICMP Type,906,100.0,1,Fully numeric-convertible
+DOS_csvvvv.csv,HTTP Response Code,181,100.0,1,Fully numeric-convertible
+DOS_csvvvv.csv,HTTP Content-Length,181,100.0,1,Fully numeric-convertible
+FTP_EXP1.csv,No.,721,100.0,721,Fully numeric-convertible
+FTP_EXP1.csv,Time,721,100.0,721,Fully numeric-convertible
+FTP_EXP1.csv,Length,721,100.0,16,Fully numeric-convertible
+FTP_EXP1.csv,frame number,721,100.0,721,Fully numeric-convertible
+FTP_EXP1.csv,frame length,721,100.0,16,Fully numeric-convertible
+FTP_EXP1.csv,Frame Time (Epoch),721,100.0,717,Fully numeric-convertible
+FTP_EXP1.csv,IP Length,721,100.0,17,Fully numeric-convertible
+FTP_EXP1.csv,IP TTL,721,100.0,9,Fully numeric-convertible
+FTP_EXP1.csv,IP Fragment Offset,721,100.0,1,Fully numeric-convertible
+FTP_EXP1.csv,IP Version,721,100.0,1,Fully numeric-convertible
+FTP_EXP1.csv,TCP Source Port,721,100.0,346,Fully numeric-convertible
+FTP_EXP1.csv,TCP Destination Port,721,100.0,339,Fully numeric-convertible
+FTP_EXP1.csv,TCP Length,721,100.0,14,Fully numeric-convertible
+FTP_EXP1.csv,TCP Sequence Number,721,100.0,29,Fully numeric-convertible
+FTP_EXP1.csv,TCP Acknowledgment Number,721,100.0,34,Fully numeric-convertible
+FTP_EXP1.csv,TCP Window Size,721,100.0,6,Fully numeric-convertible
+FTP_EXP1.csv,TCP Stream,721,100.0,652,Fully numeric-convertible
+FTP_EXP1.csv,deltatime,721,100.0,674,Fully numeric-convertible
+Fuzzing.csv,No.,1176,100.0,1176,Fully numeric-convertible
+Fuzzing.csv,Time,1176,100.0,1176,Fully numeric-convertible
+Fuzzing.csv,Length,1176,100.0,89,Fully numeric-convertible
+Fuzzing.csv,frame number,1176,100.0,1176,Fully numeric-convertible
+Fuzzing.csv,frame length,1176,100.0,89,Fully numeric-convertible
+Fuzzing.csv,Frame Time (Epoch),1176,100.0,180,Fully numeric-convertible
+Fuzzing.csv,IP Length,1176,100.0,89,Fully numeric-convertible
+Fuzzing.csv,IP TTL,1176,100.0,1,Fully numeric-convertible
+Fuzzing.csv,IP Fragment Offset,1176,100.0,1,Fully numeric-convertible
+Fuzzing.csv,IP Version,1176,100.0,1,Fully numeric-convertible
+Fuzzing.csv,TCP Source Port,1175,100.0,331,Fully numeric-convertible
+Fuzzing.csv,TCP Destination Port,1175,100.0,380,Fully numeric-convertible
+Fuzzing.csv,TCP Length,1175,100.0,86,Fully numeric-convertible
+Fuzzing.csv,TCP Sequence Number,1175,100.0,979,Fully numeric-convertible
+Fuzzing.csv,TCP Acknowledgment Number,1175,100.0,1044,Fully numeric-convertible
+Fuzzing.csv,TCP Window Size,1175,100.0,63,Fully numeric-convertible
+Fuzzing.csv,TCP Stream,1175,100.0,496,Fully numeric-convertible
+Fuzzing.csv,UDP Source Port,1,100.0,1,Fully numeric-convertible
+Fuzzing.csv,UDP Destination Port,1,100.0,1,Fully numeric-convertible
+Fuzzing.csv,UDP Length,1,100.0,1,Fully numeric-convertible
+Fuzzing.csv,HTTP Response Code,433,100.0,2,Fully numeric-convertible
+Fuzzing.csv,HTTP Content-Length,433,100.0,23,Fully numeric-convertible
+ICMP-Flood.csv,No.,2401,100.0,2401,Fully numeric-convertible
+ICMP-Flood.csv,Time,2401,100.0,2401,Fully numeric-convertible
+ICMP-Flood.csv,Length,2401,100.0,778,Fully numeric-convertible
+ICMP-Flood.csv,frame number,2401,100.0,2401,Fully numeric-convertible
+ICMP-Flood.csv,frame length,2401,100.0,778,Fully numeric-convertible
+ICMP-Flood.csv,Frame Time (Epoch),2401,100.0,2365,Fully numeric-convertible
+ICMP-Flood.csv,IP Length,2401,100.0,511,Fully numeric-convertible
+ICMP-Flood.csv,IP TTL,2401,100.0,2,Fully numeric-convertible
+ICMP-Flood.csv,IP Fragment Offset,2401,100.0,1,Fully numeric-convertible
+ICMP-Flood.csv,IP Version,2401,100.0,1,Fully numeric-convertible
+ICMP-Flood.csv,ICMP Type,2401,100.0,1,Fully numeric-convertible
+MITM-ARP Spoofing.csv,No.,969,100.0,969,Fully numeric-convertible
+MITM-ARP Spoofing.csv,Time,969,100.0,969,Fully numeric-convertible
+MITM-ARP Spoofing.csv,Length,969,100.0,1,Fully numeric-convertible
+MITM-ARP Spoofing.csv,frame number,969,100.0,969,Fully numeric-convertible
+MITM-ARP Spoofing.csv,frame length,969,100.0,1,Fully numeric-convertible
+MITM-ARP Spoofing.csv,Frame Time (Epoch),969,100.0,200,Fully numeric-convertible
+SQL Injection.csv,No.,271,100.0,271,Fully numeric-convertible
+SQL Injection.csv,Time,271,100.0,271,Fully numeric-convertible
+SQL Injection.csv,Length,271,100.0,43,Fully numeric-convertible
+SQL Injection.csv,frame number,271,100.0,271,Fully numeric-convertible
+SQL Injection.csv,frame length,271,100.0,43,Fully numeric-convertible
+SQL Injection.csv,Frame Time (Epoch),271,100.0,230,Fully numeric-convertible
+SQL Injection.csv,IP Length,264,100.0,39,Fully numeric-convertible
+SQL Injection.csv,IP TTL,264,100.0,4,Fully numeric-convertible
+SQL Injection.csv,IP Fragment Offset,264,100.0,1,Fully numeric-convertible
+SQL Injection.csv,IP Version,267,100.0,2,Fully numeric-convertible
+SQL Injection.csv,TCP Source Port,251,100.0,23,Fully numeric-convertible
+SQL Injection.csv,TCP Destination Port,251,100.0,23,Fully numeric-convertible
+SQL Injection.csv,TCP Length,251,100.0,30,Fully numeric-convertible
+SQL Injection.csv,TCP Sequence Number,251,100.0,33,Fully numeric-convertible
+SQL Injection.csv,TCP Acknowledgment Number,251,100.0,46,Fully numeric-convertible
+SQL Injection.csv,TCP Window Size,251,100.0,12,Fully numeric-convertible
+SQL Injection.csv,TCP Stream,251,100.0,22,Fully numeric-convertible
+SQL Injection.csv,UDP Source Port,16,100.0,7,Fully numeric-convertible
+SQL Injection.csv,UDP Destination Port,16,100.0,6,Fully numeric-convertible
+SQL Injection.csv,UDP Length,16,100.0,8,Fully numeric-convertible
+SQL Injection.csv,HTTP Response Code,16,100.0,2,Fully numeric-convertible
+SQL Injection.csv,HTTP Content-Length,31,100.0,24,Fully numeric-convertible
+SQL-Injection2.csv,No.,5000,100.0,5000,Fully numeric-convertible
+SQL-Injection2.csv,Time,5000,100.0,5000,Fully numeric-convertible
+SQL-Injection2.csv,Length,5000,100.0,449,Fully numeric-convertible
+SQL-Injection2.csv,frame number,5000,100.0,5000,Fully numeric-convertible
+SQL-Injection2.csv,frame length,5000,100.0,449,Fully numeric-convertible
+SQL-Injection2.csv,Frame Time (Epoch),5000,100.0,4811,Fully numeric-convertible
+SQL-Injection2.csv,IP Length,4991,99.98,447,Partially numeric — inspect mixed values
+SQL-Injection2.csv,IP TTL,4991,99.98,2,Partially numeric — inspect mixed values
+SQL-Injection2.csv,IP Fragment Offset,4991,99.98,1,Partially numeric — inspect mixed values
+SQL-Injection2.csv,IP Version,4991,99.98,1,Partially numeric — inspect mixed values
+SQL-Injection2.csv,TCP Source Port,3661,100.0,945,Fully numeric-convertible
+SQL-Injection2.csv,TCP Destination Port,3661,100.0,900,Fully numeric-convertible
+SQL-Injection2.csv,TCP Length,3661,100.0,344,Fully numeric-convertible
+SQL-Injection2.csv,TCP Sequence Number,3661,100.0,426,Fully numeric-convertible
+SQL-Injection2.csv,TCP Acknowledgment Number,3661,100.0,525,Fully numeric-convertible
+SQL-Injection2.csv,TCP Window Size,3661,100.0,29,Fully numeric-convertible
+SQL-Injection2.csv,TCP Stream,3661,100.0,1093,Fully numeric-convertible
+SQL-Injection2.csv,UDP Source Port,1330,100.0,652,Fully numeric-convertible
+SQL-Injection2.csv,UDP Destination Port,1330,100.0,661,Fully numeric-convertible
+SQL-Injection2.csv,UDP Length,1330,100.0,124,Fully numeric-convertible
+SQL-Injection2.csv,ICMP Type,1,100.0,1,Fully numeric-convertible
+SQL-Injection2.csv,HTTP Response Code,283,100.0,1,Fully numeric-convertible
+SQL-Injection2.csv,HTTP Content-Length,334,100.0,152,Fully numeric-convertible
+SQLinjection-UPDATED.csv,No.,2696,100.0,2696,Fully numeric-convertible
+SQLinjection-UPDATED.csv,Time,2696,100.0,2696,Fully numeric-convertible
+SQLinjection-UPDATED.csv,Length,2696,100.0,222,Fully numeric-convertible
+SQLinjection-UPDATED.csv,frame number,2696,100.0,2696,Fully numeric-convertible
+SQLinjection-UPDATED.csv,frame length,2696,100.0,222,Fully numeric-convertible
+SQLinjection-UPDATED.csv,Frame Time (Epoch),2696,100.0,2687,Fully numeric-convertible
+SQLinjection-UPDATED.csv,IP Length,2696,100.0,222,Fully numeric-convertible
+SQLinjection-UPDATED.csv,IP TTL,2696,100.0,2,Fully numeric-convertible
+SQLinjection-UPDATED.csv,IP Fragment Offset,2696,100.0,1,Fully numeric-convertible
+SQLinjection-UPDATED.csv,IP Version,2696,100.0,1,Fully numeric-convertible
+SQLinjection-UPDATED.csv,TCP Source Port,2695,100.0,1371,Fully numeric-convertible
+SQLinjection-UPDATED.csv,TCP Destination Port,2695,100.0,1172,Fully numeric-convertible
+SQLinjection-UPDATED.csv,TCP Length,2695,100.0,219,Fully numeric-convertible
+SQLinjection-UPDATED.csv,TCP Sequence Number,2695,100.0,398,Fully numeric-convertible
+SQLinjection-UPDATED.csv,TCP Acknowledgment Number,2695,100.0,466,Fully numeric-convertible
+SQLinjection-UPDATED.csv,TCP Window Size,2695,100.0,24,Fully numeric-convertible
+SQLinjection-UPDATED.csv,TCP Stream,2695,100.0,2567,Fully numeric-convertible
+SQLinjection-UPDATED.csv,UDP Source Port,1,100.0,1,Fully numeric-convertible
+SQLinjection-UPDATED.csv,UDP Destination Port,1,100.0,1,Fully numeric-convertible
+SQLinjection-UPDATED.csv,UDP Length,1,100.0,1,Fully numeric-convertible
+SQLinjection-UPDATED.csv,HTTP Response Code,229,100.0,4,Fully numeric-convertible
+SQLinjection-UPDATED.csv,HTTP Content-Length,229,100.0,99,Fully numeric-convertible
+SYN-Flood.csv,No.,1999,100.0,1999,Fully numeric-convertible
+SYN-Flood.csv,Time,1999,100.0,1999,Fully numeric-convertible
+SYN-Flood.csv,Length,1999,100.0,92,Fully numeric-convertible
+SYN-Flood.csv,frame number,1999,100.0,1999,Fully numeric-convertible
+SYN-Flood.csv,frame length,1999,100.0,92,Fully numeric-convertible
+SYN-Flood.csv,Frame Time (Epoch),1999,100.0,1994,Fully numeric-convertible
+SYN-Flood.csv,IP Length,1999,100.0,92,Fully numeric-convertible
+SYN-Flood.csv,IP TTL,1999,100.0,1,Fully numeric-convertible
+SYN-Flood.csv,IP Fragment Offset,1999,100.0,1,Fully numeric-convertible
+SYN-Flood.csv,IP Version,1999,100.0,1,Fully numeric-convertible
+SYN-Flood.csv,TCP Source Port,1999,100.0,1006,Fully numeric-convertible
+SYN-Flood.csv,TCP Destination Port,1999,100.0,960,Fully numeric-convertible
+SYN-Flood.csv,TCP Length,1999,100.0,92,Fully numeric-convertible
+SYN-Flood.csv,TCP Sequence Number,1999,100.0,2,Fully numeric-convertible
+SYN-Flood.csv,TCP Acknowledgment Number,1999,100.0,1122,Fully numeric-convertible
+SYN-Flood.csv,TCP Window Size,1999,100.0,2,Fully numeric-convertible
+SYN-Flood.csv,TCP Stream,1999,100.0,1995,Fully numeric-convertible
+SYN-Flood.csv,deltatime,1999,100.0,749,Fully numeric-convertible
+XSS-1.csv,No.,2318,100.0,2318,Fully numeric-convertible
+XSS-1.csv,Time,2318,100.0,2318,Fully numeric-convertible
+XSS-1.csv,Length,2318,100.0,193,Fully numeric-convertible
+XSS-1.csv,frame number,2318,100.0,2318,Fully numeric-convertible
+XSS-1.csv,frame length,2318,100.0,193,Fully numeric-convertible
+XSS-1.csv,Frame Time (Epoch),2318,100.0,2041,Fully numeric-convertible
+XSS-1.csv,IP Length,2274,100.0,191,Fully numeric-convertible
+XSS-1.csv,IP TTL,2274,100.0,3,Fully numeric-convertible
+XSS-1.csv,IP Fragment Offset,2274,100.0,1,Fully numeric-convertible
+XSS-1.csv,IP Version,2276,100.0,2,Fully numeric-convertible
+XSS-1.csv,TCP Source Port,1575,100.0,139,Fully numeric-convertible
+XSS-1.csv,TCP Destination Port,1575,100.0,137,Fully numeric-convertible
+XSS-1.csv,TCP Length,1575,100.0,115,Fully numeric-convertible
+XSS-1.csv,TCP Sequence Number,1575,100.0,128,Fully numeric-convertible
+XSS-1.csv,TCP Acknowledgment Number,1575,100.0,141,Fully numeric-convertible
+XSS-1.csv,TCP Window Size,1575,100.0,18,Fully numeric-convertible
+XSS-1.csv,TCP Stream,1575,100.0,137,Fully numeric-convertible
+XSS-1.csv,UDP Source Port,700,100.0,338,Fully numeric-convertible
+XSS-1.csv,UDP Destination Port,700,100.0,338,Fully numeric-convertible
+XSS-1.csv,UDP Length,700,100.0,76,Fully numeric-convertible
+XSS-1.csv,HTTP Response Code,92,100.0,2,Fully numeric-convertible
+XSS-1.csv,HTTP Content-Length,91,100.0,42,Fully numeric-convertible
+XSS-2.csv,No.,2131,100.0,2131,Fully numeric-convertible
+XSS-2.csv,Time,2131,100.0,2131,Fully numeric-convertible
+XSS-2.csv,Length,2131,100.0,116,Fully numeric-convertible
+XSS-2.csv,frame number,2131,100.0,2131,Fully numeric-convertible
+XSS-2.csv,frame length,2131,100.0,116,Fully numeric-convertible
+XSS-2.csv,Frame Time (Epoch),2131,100.0,2122,Fully numeric-convertible
+XSS-2.csv,IP Length,2130,100.0,116,Fully numeric-convertible
+XSS-2.csv,IP TTL,2130,100.0,2,Fully numeric-convertible
+XSS-2.csv,IP Fragment Offset,2130,100.0,1,Fully numeric-convertible
+XSS-2.csv,IP Version,2130,100.0,1,Fully numeric-convertible
+XSS-2.csv,TCP Source Port,2129,100.0,1037,Fully numeric-convertible
+XSS-2.csv,TCP Destination Port,2129,100.0,968,Fully numeric-convertible
+XSS-2.csv,TCP Length,2129,100.0,113,Fully numeric-convertible
+XSS-2.csv,TCP Sequence Number,2129,100.0,185,Fully numeric-convertible
+XSS-2.csv,TCP Acknowledgment Number,2129,100.0,227,Fully numeric-convertible
+XSS-2.csv,TCP Window Size,2129,100.0,23,Fully numeric-convertible
+XSS-2.csv,TCP Stream,2129,100.0,2029,Fully numeric-convertible
+XSS-2.csv,UDP Source Port,1,100.0,1,Fully numeric-convertible
+XSS-2.csv,UDP Destination Port,1,100.0,1,Fully numeric-convertible
+XSS-2.csv,UDP Length,1,100.0,1,Fully numeric-convertible
+XSS-2.csv,HTTP Response Code,189,100.0,4,Fully numeric-convertible
+XSS-2.csv,HTTP Content-Length,195,100.0,47,Fully numeric-convertible
+normal_data.csv,No.,5000,100.0,4963,Fully numeric-convertible
+normal_data.csv,Time,5000,100.0,4976,Fully numeric-convertible
+normal_data.csv,Length,5000,100.0,195,Fully numeric-convertible
+normal_data.csv,frame number,5000,100.0,4963,Fully numeric-convertible
+normal_data.csv,frame length,5000,100.0,195,Fully numeric-convertible
+normal_data.csv,Frame Time (Epoch),5000,100.0,924,Fully numeric-convertible
+normal_data.csv,IP Length,4996,100.0,192,Fully numeric-convertible
+normal_data.csv,IP TTL,4996,100.0,1,Fully numeric-convertible
+normal_data.csv,IP Fragment Offset,4996,100.0,1,Fully numeric-convertible
+normal_data.csv,IP Version,4997,100.0,2,Fully numeric-convertible
+normal_data.csv,TCP Source Port,4971,100.0,2058,Fully numeric-convertible
+normal_data.csv,TCP Destination Port,4971,100.0,2047,Fully numeric-convertible
+normal_data.csv,TCP Length,4971,100.0,182,Fully numeric-convertible
+normal_data.csv,TCP Sequence Number,4971,100.0,868,Fully numeric-convertible
+normal_data.csv,TCP Acknowledgment Number,4971,100.0,928,Fully numeric-convertible
+normal_data.csv,TCP Window Size,4971,100.0,546,Fully numeric-convertible
+normal_data.csv,TCP Stream,4971,100.0,3836,Fully numeric-convertible
+normal_data.csv,UDP Source Port,25,100.0,25,Fully numeric-convertible
+normal_data.csv,UDP Destination Port,25,100.0,1,Fully numeric-convertible
+normal_data.csv,UDP Length,25,100.0,11,Fully numeric-convertible
+normal_data.csv,HTTP Response Code,450,100.0,5,Fully numeric-convertible
+normal_data.csv,HTTP Content-Length,431,100.0,19,Fully numeric-convertible

@@ -1,0 +1,1282 @@
+﻿File Name,Feature,Source Column Present,Structural Absence,Rows in File Sample,Non-Missing Values,Sample Missing (%)
+10.csv,ICMP Type,True,False,1219,0,100.0
+10.csv,ICMP Checksum,True,False,1219,0,100.0
+10.csv,HTTP Request Method,True,False,1219,0,100.0
+10.csv,HTTP Request URI,True,False,1219,0,100.0
+10.csv,HTTP Request Version,True,False,1219,0,100.0
+10.csv,HTTP Full URI,True,False,1219,0,100.0
+10.csv,HTTP User-Agent,True,False,1219,0,100.0
+10.csv,HTTP Cookie,True,False,1219,0,100.0
+10.csv,HTTP Host,True,False,1219,0,100.0
+10.csv,HTTP Referer,True,False,1219,0,100.0
+10.csv,HTTP Location,True,False,1219,0,100.0
+10.csv,HTTP Authorization,True,False,1219,0,100.0
+12.csv,ICMP Type,True,False,1398,0,100.0
+12.csv,ICMP Checksum,True,False,1398,0,100.0
+12.csv,HTTP Response Code,True,False,1398,0,100.0
+12.csv,HTTP User-Agent,True,False,1398,0,100.0
+12.csv,HTTP Content-Length,True,False,1398,0,100.0
+12.csv,HTTP Content Type,True,False,1398,0,100.0
+12.csv,HTTP Cookie,True,False,1398,0,100.0
+12.csv,HTTP Referer,True,False,1398,0,100.0
+12.csv,HTTP Location,True,False,1398,0,100.0
+12.csv,HTTP Authorization,True,False,1398,0,100.0
+3.csv,TCP Source Port,True,False,3182,0,100.0
+3.csv,TCP Destination Port,True,False,3182,0,100.0
+3.csv,TCP Length,True,False,3182,0,100.0
+3.csv,TCP Sequence Number,True,False,3182,0,100.0
+3.csv,TCP Acknowledgment Number,True,False,3182,0,100.0
+3.csv,TCP Flags,True,False,3182,0,100.0
+3.csv,TCP SYN Flag,True,False,3182,0,100.0
+3.csv,TCP ACK Flag,True,False,3182,0,100.0
+3.csv,TCP FIN Flag,True,False,3182,0,100.0
+3.csv,TCP RST Flag,True,False,3182,0,100.0
+3.csv,TCP Window Size,True,False,3182,0,100.0
+3.csv,TCP Checksum,True,False,3182,0,100.0
+3.csv,TCP Stream,True,False,3182,0,100.0
+3.csv,HTTP Request Method,True,False,3182,0,100.0
+3.csv,HTTP Request URI,True,False,3182,0,100.0
+3.csv,HTTP Request Version,True,False,3182,0,100.0
+3.csv,HTTP Full URI,True,False,3182,0,100.0
+3.csv,HTTP Response Code,True,False,3182,0,100.0
+3.csv,HTTP User-Agent,True,False,3182,0,100.0
+3.csv,HTTP Content-Length,True,False,3182,0,100.0
+3.csv,HTTP Content Type,True,False,3182,0,100.0
+3.csv,HTTP Cookie,True,False,3182,0,100.0
+3.csv,HTTP Host,True,False,3182,0,100.0
+3.csv,HTTP Referer,True,False,3182,0,100.0
+3.csv,HTTP Location,True,False,3182,0,100.0
+3.csv,HTTP Authorization,True,False,3182,0,100.0
+3.csv,HTTP Connection,True,False,3182,0,100.0
+3.csv,DNS Query Name,True,False,3182,0,100.0
+3.csv,DNS Query Type,True,False,3182,0,100.0
+5.csv,ICMP Type,True,False,1357,0,100.0
+5.csv,ICMP Checksum,True,False,1357,0,100.0
+5.csv,HTTP Request Method,True,False,1357,0,100.0
+5.csv,HTTP Request URI,True,False,1357,0,100.0
+5.csv,HTTP Request Version,True,False,1357,0,100.0
+5.csv,HTTP Full URI,True,False,1357,0,100.0
+5.csv,HTTP User-Agent,True,False,1357,0,100.0
+5.csv,HTTP Cookie,True,False,1357,0,100.0
+5.csv,HTTP Host,True,False,1357,0,100.0
+5.csv,HTTP Referer,True,False,1357,0,100.0
+5.csv,HTTP Location,True,False,1357,0,100.0
+5.csv,HTTP Authorization,True,False,1357,0,100.0
+6.csv,HTTP Cookie,True,False,1623,0,100.0
+6.csv,HTTP Referer,True,False,1623,0,100.0
+6.csv,HTTP Location,True,False,1623,0,100.0
+6.csv,HTTP Authorization,True,False,1623,0,100.0
+7.csv,ICMP Type,True,False,2789,0,100.0
+7.csv,ICMP Checksum,True,False,2789,0,100.0
+7.csv,HTTP Cookie,True,False,2789,0,100.0
+7.csv,HTTP Referer,True,False,2789,0,100.0
+7.csv,HTTP Location,True,False,2789,0,100.0
+7.csv,HTTP Authorization,True,False,2789,0,100.0
+7.csv,HTTP Connection,True,False,2789,0,100.0
+9.csv,ICMP Type,True,False,2128,0,100.0
+9.csv,ICMP Checksum,True,False,2128,0,100.0
+9.csv,DNS Query Name,True,False,2128,0,100.0
+9.csv,DNS Query Type,True,False,2128,0,100.0
+DDOS ICMP.csv,TCP Source Port,True,False,2000,0,100.0
+DDOS ICMP.csv,TCP Destination Port,True,False,2000,0,100.0
+DDOS ICMP.csv,TCP Length,True,False,2000,0,100.0
+DDOS ICMP.csv,TCP Sequence Number,True,False,2000,0,100.0
+DDOS ICMP.csv,TCP Acknowledgment Number,True,False,2000,0,100.0
+DDOS ICMP.csv,TCP Flags,True,False,2000,0,100.0
+DDOS ICMP.csv,TCP SYN Flag,True,False,2000,0,100.0
+DDOS ICMP.csv,TCP ACK Flag,True,False,2000,0,100.0
+DDOS ICMP.csv,TCP FIN Flag,True,False,2000,0,100.0
+DDOS ICMP.csv,TCP RST Flag,True,False,2000,0,100.0
+DDOS ICMP.csv,TCP Window Size,True,False,2000,0,100.0
+DDOS ICMP.csv,TCP Checksum,True,False,2000,0,100.0
+DDOS ICMP.csv,TCP Stream,True,False,2000,0,100.0
+DDOS ICMP.csv,UDP Source Port,True,False,2000,0,100.0
+DDOS ICMP.csv,UDP Destination Port,True,False,2000,0,100.0
+DDOS ICMP.csv,UDP Length,True,False,2000,0,100.0
+DDOS ICMP.csv,UDP Checksum,True,False,2000,0,100.0
+DDOS ICMP.csv,HTTP Request Method,True,False,2000,0,100.0
+DDOS ICMP.csv,HTTP Request URI,True,False,2000,0,100.0
+DDOS ICMP.csv,HTTP Request Version,True,False,2000,0,100.0
+DDOS ICMP.csv,HTTP Full URI,True,False,2000,0,100.0
+DDOS ICMP.csv,HTTP Response Code,True,False,2000,0,100.0
+DDOS ICMP.csv,HTTP User-Agent,True,False,2000,0,100.0
+DDOS ICMP.csv,HTTP Content-Length,True,False,2000,0,100.0
+DDOS ICMP.csv,HTTP Content Type,True,False,2000,0,100.0
+DDOS ICMP.csv,HTTP Cookie,True,False,2000,0,100.0
+DDOS ICMP.csv,HTTP Host,True,False,2000,0,100.0
+DDOS ICMP.csv,HTTP Referer,True,False,2000,0,100.0
+DDOS ICMP.csv,HTTP Location,True,False,2000,0,100.0
+DDOS ICMP.csv,HTTP Authorization,True,False,2000,0,100.0
+DDOS ICMP.csv,HTTP Connection,True,False,2000,0,100.0
+DDOS ICMP.csv,DNS Query Name,True,False,2000,0,100.0
+DDOS ICMP.csv,DNS Query Type,True,False,2000,0,100.0
+DDOS ICMP.csv,deltatime,True,False,2000,0,100.0
+DDOSRAW.csv,UDP Source Port,True,False,3265,0,100.0
+DDOSRAW.csv,UDP Destination Port,True,False,3265,0,100.0
+DDOSRAW.csv,UDP Length,True,False,3265,0,100.0
+DDOSRAW.csv,UDP Checksum,True,False,3265,0,100.0
+DDOSRAW.csv,ICMP Type,True,False,3265,0,100.0
+DDOSRAW.csv,ICMP Checksum,True,False,3265,0,100.0
+DDOSRAW.csv,HTTP Request Method,True,False,3265,0,100.0
+DDOSRAW.csv,HTTP Request URI,True,False,3265,0,100.0
+DDOSRAW.csv,HTTP Request Version,True,False,3265,0,100.0
+DDOSRAW.csv,HTTP Full URI,True,False,3265,0,100.0
+DDOSRAW.csv,HTTP Response Code,True,False,3265,0,100.0
+DDOSRAW.csv,HTTP User-Agent,True,False,3265,0,100.0
+DDOSRAW.csv,HTTP Content-Length,True,False,3265,0,100.0
+DDOSRAW.csv,HTTP Content Type,True,False,3265,0,100.0
+DDOSRAW.csv,HTTP Cookie,True,False,3265,0,100.0
+DDOSRAW.csv,HTTP Host,True,False,3265,0,100.0
+DDOSRAW.csv,HTTP Referer,True,False,3265,0,100.0
+DDOSRAW.csv,HTTP Location,True,False,3265,0,100.0
+DDOSRAW.csv,HTTP Authorization,True,False,3265,0,100.0
+DDOSRAW.csv,HTTP Connection,True,False,3265,0,100.0
+DDOSRAW.csv,DNS Query Name,True,False,3265,0,100.0
+DDOSRAW.csv,DNS Query Type,True,False,3265,0,100.0
+DOS_csvvvv.csv,HTTP Cookie,True,False,3693,0,100.0
+DOS_csvvvv.csv,HTTP Location,True,False,3693,0,100.0
+DOS_csvvvv.csv,HTTP Authorization,True,False,3693,0,100.0
+FTP_EXP1.csv,UDP Source Port,True,False,721,0,100.0
+FTP_EXP1.csv,UDP Destination Port,True,False,721,0,100.0
+FTP_EXP1.csv,UDP Length,True,False,721,0,100.0
+FTP_EXP1.csv,UDP Checksum,True,False,721,0,100.0
+FTP_EXP1.csv,ICMP Type,True,False,721,0,100.0
+FTP_EXP1.csv,ICMP Checksum,True,False,721,0,100.0
+FTP_EXP1.csv,HTTP Request Method,True,False,721,0,100.0
+FTP_EXP1.csv,HTTP Request URI,True,False,721,0,100.0
+FTP_EXP1.csv,HTTP Request Version,True,False,721,0,100.0
+FTP_EXP1.csv,HTTP Full URI,True,False,721,0,100.0
+FTP_EXP1.csv,HTTP Response Code,True,False,721,0,100.0
+FTP_EXP1.csv,HTTP User-Agent,True,False,721,0,100.0
+FTP_EXP1.csv,HTTP Content-Length,True,False,721,0,100.0
+FTP_EXP1.csv,HTTP Content Type,True,False,721,0,100.0
+FTP_EXP1.csv,HTTP Cookie,True,False,721,0,100.0
+FTP_EXP1.csv,HTTP Host,True,False,721,0,100.0
+FTP_EXP1.csv,HTTP Referer,True,False,721,0,100.0
+FTP_EXP1.csv,HTTP Location,True,False,721,0,100.0
+FTP_EXP1.csv,HTTP Authorization,True,False,721,0,100.0
+FTP_EXP1.csv,HTTP Connection,True,False,721,0,100.0
+FTP_EXP1.csv,DNS Query Name,True,False,721,0,100.0
+FTP_EXP1.csv,DNS Query Type,True,False,721,0,100.0
+Fuzzing.csv,ICMP Type,True,False,1176,0,100.0
+Fuzzing.csv,ICMP Checksum,True,False,1176,0,100.0
+Fuzzing.csv,HTTP Referer,True,False,1176,0,100.0
+Fuzzing.csv,HTTP Authorization,True,False,1176,0,100.0
+Fuzzing.csv,DNS Query Name,True,False,1176,0,100.0
+Fuzzing.csv,DNS Query Type,True,False,1176,0,100.0
+ICMP-Flood.csv,TCP Source Port,True,False,2401,0,100.0
+ICMP-Flood.csv,TCP Destination Port,True,False,2401,0,100.0
+ICMP-Flood.csv,TCP Length,True,False,2401,0,100.0
+ICMP-Flood.csv,TCP Sequence Number,True,False,2401,0,100.0
+ICMP-Flood.csv,TCP Acknowledgment Number,True,False,2401,0,100.0
+ICMP-Flood.csv,TCP Flags,True,False,2401,0,100.0
+ICMP-Flood.csv,TCP SYN Flag,True,False,2401,0,100.0
+ICMP-Flood.csv,TCP ACK Flag,True,False,2401,0,100.0
+ICMP-Flood.csv,TCP FIN Flag,True,False,2401,0,100.0
+ICMP-Flood.csv,TCP RST Flag,True,False,2401,0,100.0
+ICMP-Flood.csv,TCP Window Size,True,False,2401,0,100.0
+ICMP-Flood.csv,TCP Checksum,True,False,2401,0,100.0
+ICMP-Flood.csv,TCP Stream,True,False,2401,0,100.0
+ICMP-Flood.csv,UDP Source Port,True,False,2401,0,100.0
+ICMP-Flood.csv,UDP Destination Port,True,False,2401,0,100.0
+ICMP-Flood.csv,UDP Length,True,False,2401,0,100.0
+ICMP-Flood.csv,UDP Checksum,True,False,2401,0,100.0
+ICMP-Flood.csv,HTTP Request Method,True,False,2401,0,100.0
+ICMP-Flood.csv,HTTP Request URI,True,False,2401,0,100.0
+ICMP-Flood.csv,HTTP Request Version,True,False,2401,0,100.0
+ICMP-Flood.csv,HTTP Full URI,True,False,2401,0,100.0
+ICMP-Flood.csv,HTTP Response Code,True,False,2401,0,100.0
+ICMP-Flood.csv,HTTP User-Agent,True,False,2401,0,100.0
+ICMP-Flood.csv,HTTP Content-Length,True,False,2401,0,100.0
+ICMP-Flood.csv,HTTP Content Type,True,False,2401,0,100.0
+ICMP-Flood.csv,HTTP Cookie,True,False,2401,0,100.0
+ICMP-Flood.csv,HTTP Host,True,False,2401,0,100.0
+ICMP-Flood.csv,HTTP Referer,True,False,2401,0,100.0
+ICMP-Flood.csv,HTTP Location,True,False,2401,0,100.0
+ICMP-Flood.csv,HTTP Authorization,True,False,2401,0,100.0
+ICMP-Flood.csv,HTTP Connection,True,False,2401,0,100.0
+ICMP-Flood.csv,DNS Query Name,True,False,2401,0,100.0
+ICMP-Flood.csv,DNS Query Type,True,False,2401,0,100.0
+MITM-ARP Spoofing.csv,IP Source,True,False,969,0,100.0
+MITM-ARP Spoofing.csv,IP Destination,True,False,969,0,100.0
+MITM-ARP Spoofing.csv,IP Length,True,False,969,0,100.0
+MITM-ARP Spoofing.csv,IP TTL,True,False,969,0,100.0
+MITM-ARP Spoofing.csv,IP Flags,True,False,969,0,100.0
+MITM-ARP Spoofing.csv,IP Fragment Offset,True,False,969,0,100.0
+MITM-ARP Spoofing.csv,IP Protocol,True,False,969,0,100.0
+MITM-ARP Spoofing.csv,IP Version,True,False,969,0,100.0
+MITM-ARP Spoofing.csv,IP DSCP Field,True,False,969,0,100.0
+MITM-ARP Spoofing.csv,IP Checksum,True,False,969,0,100.0
+MITM-ARP Spoofing.csv,TCP Source Port,True,False,969,0,100.0
+MITM-ARP Spoofing.csv,TCP Destination Port,True,False,969,0,100.0
+MITM-ARP Spoofing.csv,TCP Length,True,False,969,0,100.0
+MITM-ARP Spoofing.csv,TCP Sequence Number,True,False,969,0,100.0
+MITM-ARP Spoofing.csv,TCP Acknowledgment Number,True,False,969,0,100.0
+MITM-ARP Spoofing.csv,TCP Flags,True,False,969,0,100.0
+MITM-ARP Spoofing.csv,TCP SYN Flag,True,False,969,0,100.0
+MITM-ARP Spoofing.csv,TCP ACK Flag,True,False,969,0,100.0
+MITM-ARP Spoofing.csv,TCP FIN Flag,True,False,969,0,100.0
+MITM-ARP Spoofing.csv,TCP RST Flag,True,False,969,0,100.0
+MITM-ARP Spoofing.csv,TCP Window Size,True,False,969,0,100.0
+MITM-ARP Spoofing.csv,TCP Checksum,True,False,969,0,100.0
+MITM-ARP Spoofing.csv,TCP Stream,True,False,969,0,100.0
+MITM-ARP Spoofing.csv,UDP Source Port,True,False,969,0,100.0
+MITM-ARP Spoofing.csv,UDP Destination Port,True,False,969,0,100.0
+MITM-ARP Spoofing.csv,UDP Length,True,False,969,0,100.0
+MITM-ARP Spoofing.csv,UDP Checksum,True,False,969,0,100.0
+MITM-ARP Spoofing.csv,ICMP Type,True,False,969,0,100.0
+MITM-ARP Spoofing.csv,ICMP Checksum,True,False,969,0,100.0
+MITM-ARP Spoofing.csv,HTTP Request Method,True,False,969,0,100.0
+MITM-ARP Spoofing.csv,HTTP Request URI,True,False,969,0,100.0
+MITM-ARP Spoofing.csv,HTTP Request Version,True,False,969,0,100.0
+MITM-ARP Spoofing.csv,HTTP Full URI,True,False,969,0,100.0
+MITM-ARP Spoofing.csv,HTTP Response Code,True,False,969,0,100.0
+MITM-ARP Spoofing.csv,HTTP User-Agent,True,False,969,0,100.0
+MITM-ARP Spoofing.csv,HTTP Content-Length,True,False,969,0,100.0
+MITM-ARP Spoofing.csv,HTTP Content Type,True,False,969,0,100.0
+MITM-ARP Spoofing.csv,HTTP Cookie,True,False,969,0,100.0
+MITM-ARP Spoofing.csv,HTTP Host,True,False,969,0,100.0
+MITM-ARP Spoofing.csv,HTTP Referer,True,False,969,0,100.0
+MITM-ARP Spoofing.csv,HTTP Location,True,False,969,0,100.0
+MITM-ARP Spoofing.csv,HTTP Authorization,True,False,969,0,100.0
+MITM-ARP Spoofing.csv,HTTP Connection,True,False,969,0,100.0
+MITM-ARP Spoofing.csv,DNS Query Name,True,False,969,0,100.0
+MITM-ARP Spoofing.csv,DNS Query Type,True,False,969,0,100.0
+SQL Injection.csv,ICMP Type,True,False,271,0,100.0
+SQL Injection.csv,ICMP Checksum,True,False,271,0,100.0
+SQL Injection.csv,HTTP Location,True,False,271,0,100.0
+SQL Injection.csv,HTTP Authorization,True,False,271,0,100.0
+SQL-Injection2.csv,HTTP Location,True,False,5000,0,100.0
+SQL-Injection2.csv,HTTP Authorization,True,False,5000,0,100.0
+SQLinjection-UPDATED.csv,ICMP Type,True,False,2696,0,100.0
+SQLinjection-UPDATED.csv,ICMP Checksum,True,False,2696,0,100.0
+SQLinjection-UPDATED.csv,HTTP Authorization,True,False,2696,0,100.0
+SYN-Flood.csv,UDP Source Port,True,False,1999,0,100.0
+SYN-Flood.csv,UDP Destination Port,True,False,1999,0,100.0
+SYN-Flood.csv,UDP Length,True,False,1999,0,100.0
+SYN-Flood.csv,UDP Checksum,True,False,1999,0,100.0
+SYN-Flood.csv,ICMP Type,True,False,1999,0,100.0
+SYN-Flood.csv,ICMP Checksum,True,False,1999,0,100.0
+SYN-Flood.csv,HTTP Request Method,True,False,1999,0,100.0
+SYN-Flood.csv,HTTP Request URI,True,False,1999,0,100.0
+SYN-Flood.csv,HTTP Request Version,True,False,1999,0,100.0
+SYN-Flood.csv,HTTP Full URI,True,False,1999,0,100.0
+SYN-Flood.csv,HTTP Response Code,True,False,1999,0,100.0
+SYN-Flood.csv,HTTP User-Agent,True,False,1999,0,100.0
+SYN-Flood.csv,HTTP Content-Length,True,False,1999,0,100.0
+SYN-Flood.csv,HTTP Content Type,True,False,1999,0,100.0
+SYN-Flood.csv,HTTP Cookie,True,False,1999,0,100.0
+SYN-Flood.csv,HTTP Host,True,False,1999,0,100.0
+SYN-Flood.csv,HTTP Referer,True,False,1999,0,100.0
+SYN-Flood.csv,HTTP Location,True,False,1999,0,100.0
+SYN-Flood.csv,HTTP Authorization,True,False,1999,0,100.0
+SYN-Flood.csv,HTTP Connection,True,False,1999,0,100.0
+SYN-Flood.csv,DNS Query Name,True,False,1999,0,100.0
+SYN-Flood.csv,DNS Query Type,True,False,1999,0,100.0
+XSS-1.csv,ICMP Type,True,False,2318,0,100.0
+XSS-1.csv,ICMP Checksum,True,False,2318,0,100.0
+XSS-1.csv,HTTP Location,True,False,2318,0,100.0
+XSS-1.csv,HTTP Authorization,True,False,2318,0,100.0
+XSS-2.csv,ICMP Type,True,False,2131,0,100.0
+XSS-2.csv,ICMP Checksum,True,False,2131,0,100.0
+XSS-2.csv,HTTP Authorization,True,False,2131,0,100.0
+normal_data.csv,ICMP Type,True,False,5000,0,100.0
+normal_data.csv,ICMP Checksum,True,False,5000,0,100.0
+SQL-Injection2.csv,ICMP Type,True,False,5000,1,99.98
+SQL-Injection2.csv,ICMP Checksum,True,False,5000,1,99.98
+normal_data.csv,HTTP Location,True,False,5000,1,99.98
+DOS_csvvvv.csv,UDP Source Port,True,False,3693,1,99.973
+DOS_csvvvv.csv,UDP Destination Port,True,False,3693,1,99.973
+DOS_csvvvv.csv,UDP Length,True,False,3693,1,99.973
+DOS_csvvvv.csv,UDP Checksum,True,False,3693,1,99.973
+DOS_csvvvv.csv,DNS Query Name,True,False,3693,1,99.973
+DOS_csvvvv.csv,DNS Query Type,True,False,3693,1,99.973
+7.csv,UDP Source Port,True,False,2789,1,99.964
+7.csv,UDP Destination Port,True,False,2789,1,99.964
+7.csv,UDP Length,True,False,2789,1,99.964
+7.csv,UDP Checksum,True,False,2789,1,99.964
+7.csv,DNS Query Name,True,False,2789,1,99.964
+7.csv,DNS Query Type,True,False,2789,1,99.964
+SQLinjection-UPDATED.csv,UDP Source Port,True,False,2696,1,99.963
+SQLinjection-UPDATED.csv,UDP Destination Port,True,False,2696,1,99.963
+SQLinjection-UPDATED.csv,UDP Length,True,False,2696,1,99.963
+SQLinjection-UPDATED.csv,UDP Checksum,True,False,2696,1,99.963
+SQLinjection-UPDATED.csv,DNS Query Name,True,False,2696,1,99.963
+SQLinjection-UPDATED.csv,DNS Query Type,True,False,2696,1,99.963
+XSS-1.csv,HTTP Cookie,True,False,2318,1,99.957
+XSS-1.csv,HTTP Referer,True,False,2318,1,99.957
+9.csv,HTTP Location,True,False,2128,1,99.953
+XSS-2.csv,UDP Source Port,True,False,2131,1,99.953
+XSS-2.csv,UDP Destination Port,True,False,2131,1,99.953
+XSS-2.csv,UDP Length,True,False,2131,1,99.953
+XSS-2.csv,UDP Checksum,True,False,2131,1,99.953
+XSS-2.csv,HTTP Referer,True,False,2131,1,99.953
+XSS-2.csv,DNS Query Name,True,False,2131,1,99.953
+XSS-2.csv,DNS Query Type,True,False,2131,1,99.953
+6.csv,HTTP Content Type,True,False,1623,1,99.938
+12.csv,HTTP Request Method,True,False,1398,1,99.928
+12.csv,HTTP Request URI,True,False,1398,1,99.928
+12.csv,HTTP Request Version,True,False,1398,1,99.928
+12.csv,HTTP Full URI,True,False,1398,1,99.928
+12.csv,HTTP Host,True,False,1398,1,99.928
+12.csv,HTTP Connection,True,False,1398,1,99.928
+10.csv,HTTP Response Code,True,False,1219,1,99.918
+10.csv,HTTP Content-Length,True,False,1219,1,99.918
+10.csv,HTTP Content Type,True,False,1219,1,99.918
+10.csv,HTTP Connection,True,False,1219,1,99.918
+Fuzzing.csv,UDP Source Port,True,False,1176,1,99.915
+Fuzzing.csv,UDP Destination Port,True,False,1176,1,99.915
+Fuzzing.csv,UDP Length,True,False,1176,1,99.915
+Fuzzing.csv,UDP Checksum,True,False,1176,1,99.915
+normal_data.csv,HTTP Authorization,True,False,5000,7,99.86
+normal_data.csv,HTTP Cookie,True,False,5000,9,99.82
+normal_data.csv,HTTP Referer,True,False,5000,9,99.82
+6.csv,HTTP Response Code,True,False,1623,3,99.815
+6.csv,HTTP Content-Length,True,False,1623,3,99.815
+9.csv,UDP Source Port,True,False,2128,4,99.812
+9.csv,UDP Destination Port,True,False,2128,4,99.812
+9.csv,UDP Length,True,False,2128,4,99.812
+9.csv,UDP Checksum,True,False,2128,4,99.812
+5.csv,HTTP Response Code,True,False,1357,3,99.779
+5.csv,HTTP Content-Length,True,False,1357,3,99.779
+5.csv,HTTP Content Type,True,False,1357,3,99.779
+5.csv,HTTP Connection,True,False,1357,3,99.779
+XSS-2.csv,HTTP Cookie,True,False,2131,5,99.765
+6.csv,HTTP Request Method,True,False,1623,4,99.754
+6.csv,HTTP Request URI,True,False,1623,4,99.754
+6.csv,HTTP Request Version,True,False,1623,4,99.754
+6.csv,HTTP Full URI,True,False,1623,4,99.754
+6.csv,HTTP User-Agent,True,False,1623,4,99.754
+6.csv,HTTP Host,True,False,1623,4,99.754
+6.csv,DNS Query Name,True,False,1623,4,99.754
+6.csv,DNS Query Type,True,False,1623,4,99.754
+Fuzzing.csv,HTTP Connection,True,False,1176,4,99.66
+5.csv,UDP Source Port,True,False,1357,5,99.632
+5.csv,UDP Destination Port,True,False,1357,5,99.632
+5.csv,UDP Length,True,False,1357,5,99.632
+5.csv,UDP Checksum,True,False,1357,5,99.632
+6.csv,HTTP Connection,True,False,1623,6,99.63
+XSS-2.csv,HTTP Location,True,False,2131,8,99.625
+5.csv,DNS Query Name,True,False,1357,6,99.558
+5.csv,DNS Query Type,True,False,1357,6,99.558
+normal_data.csv,UDP Source Port,True,False,5000,25,99.5
+normal_data.csv,UDP Destination Port,True,False,5000,25,99.5
+normal_data.csv,UDP Length,True,False,5000,25,99.5
+normal_data.csv,UDP Checksum,True,False,5000,25,99.5
+normal_data.csv,DNS Query Name,True,False,5000,25,99.5
+normal_data.csv,DNS Query Type,True,False,5000,25,99.5
+SQLinjection-UPDATED.csv,HTTP Location,True,False,2696,35,98.702
+6.csv,ICMP Type,True,False,1623,25,98.46
+6.csv,ICMP Checksum,True,False,1623,25,98.46
+SQL Injection.csv,DNS Query Name,True,False,271,7,97.417
+SQL Injection.csv,DNS Query Type,True,False,271,7,97.417
+9.csv,HTTP Content-Length,True,False,2128,71,96.664
+6.csv,UDP Source Port,True,False,1623,56,96.55
+6.csv,UDP Destination Port,True,False,1623,56,96.55
+6.csv,UDP Length,True,False,1623,56,96.55
+6.csv,UDP Checksum,True,False,1623,56,96.55
+SQL-Injection2.csv,HTTP Cookie,True,False,5000,182,96.36
+XSS-1.csv,HTTP Content-Length,True,False,2318,91,96.074
+XSS-1.csv,HTTP Content Type,True,False,2318,91,96.074
+XSS-1.csv,HTTP Response Code,True,False,2318,92,96.031
+9.csv,HTTP Content Type,True,False,2128,85,96.006
+Fuzzing.csv,HTTP Cookie,True,False,1176,47,96.003
+10.csv,UDP Source Port,True,False,1219,57,95.324
+10.csv,UDP Destination Port,True,False,1219,57,95.324
+10.csv,UDP Length,True,False,1219,57,95.324
+10.csv,UDP Checksum,True,False,1219,57,95.324
+10.csv,DNS Query Name,True,False,1219,57,95.324
+10.csv,DNS Query Type,True,False,1219,57,95.324
+DOS_csvvvv.csv,HTTP Response Code,True,False,3693,181,95.099
+DOS_csvvvv.csv,HTTP Content-Length,True,False,3693,181,95.099
+DOS_csvvvv.csv,HTTP Content Type,True,False,3693,181,95.099
+XSS-1.csv,HTTP User-Agent,True,False,2318,131,94.349
+SQL-Injection2.csv,HTTP Response Code,True,False,5000,283,94.34
+XSS-1.csv,HTTP Request Method,True,False,2318,132,94.305
+XSS-1.csv,HTTP Request URI,True,False,2318,132,94.305
+XSS-1.csv,HTTP Request Version,True,False,2318,132,94.305
+XSS-1.csv,HTTP Full URI,True,False,2318,132,94.305
+XSS-1.csv,HTTP Host,True,False,2318,132,94.305
+SQL Injection.csv,UDP Source Port,True,False,271,16,94.096
+SQL Injection.csv,UDP Destination Port,True,False,271,16,94.096
+SQL Injection.csv,UDP Length,True,False,271,16,94.096
+SQL Injection.csv,UDP Checksum,True,False,271,16,94.096
+SQL Injection.csv,HTTP Response Code,True,False,271,16,94.096
+SQL Injection.csv,HTTP Cookie,True,False,271,16,94.096
+SQL Injection.csv,HTTP Referer,True,False,271,16,94.096
+SQL-Injection2.csv,HTTP Request Method,True,False,5000,298,94.04
+SQL-Injection2.csv,HTTP Request URI,True,False,5000,298,94.04
+SQL-Injection2.csv,HTTP Request Version,True,False,5000,298,94.04
+SQL-Injection2.csv,HTTP Full URI,True,False,5000,298,94.04
+SQL-Injection2.csv,HTTP User-Agent,True,False,5000,298,94.04
+SQL-Injection2.csv,HTTP Host,True,False,5000,298,94.04
+SQL-Injection2.csv,HTTP Referer,True,False,5000,298,94.04
+DOS_csvvvv.csv,HTTP Request Method,True,False,3693,236,93.61
+DOS_csvvvv.csv,HTTP Request URI,True,False,3693,236,93.61
+DOS_csvvvv.csv,HTTP Request Version,True,False,3693,236,93.61
+DOS_csvvvv.csv,HTTP Full URI,True,False,3693,236,93.61
+DOS_csvvvv.csv,HTTP User-Agent,True,False,3693,236,93.61
+DOS_csvvvv.csv,HTTP Host,True,False,3693,236,93.61
+DOS_csvvvv.csv,HTTP Referer,True,False,3693,236,93.61
+normal_data.csv,HTTP User-Agent,True,False,5000,327,93.46
+SQL-Injection2.csv,HTTP Content-Length,True,False,5000,334,93.32
+SQL-Injection2.csv,HTTP Content Type,True,False,5000,334,93.32
+12.csv,DNS Query Name,True,False,1398,95,93.205
+12.csv,DNS Query Type,True,False,1398,95,93.205
+12.csv,UDP Source Port,True,False,1398,96,93.133
+12.csv,UDP Destination Port,True,False,1398,96,93.133
+12.csv,UDP Length,True,False,1398,96,93.133
+12.csv,UDP Checksum,True,False,1398,96,93.133
+normal_data.csv,HTTP Connection,True,False,5000,387,92.26
+SQL Injection.csv,HTTP User-Agent,True,False,271,23,91.513
+SQLinjection-UPDATED.csv,HTTP Response Code,True,False,2696,229,91.506
+SQLinjection-UPDATED.csv,HTTP Content-Length,True,False,2696,229,91.506
+SQLinjection-UPDATED.csv,HTTP Content Type,True,False,2696,229,91.506
+SQLinjection-UPDATED.csv,HTTP Request Method,True,False,2696,231,91.432
+SQLinjection-UPDATED.csv,HTTP Request URI,True,False,2696,231,91.432
+SQLinjection-UPDATED.csv,HTTP Request Version,True,False,2696,231,91.432
+SQLinjection-UPDATED.csv,HTTP Full URI,True,False,2696,231,91.432
+SQLinjection-UPDATED.csv,HTTP User-Agent,True,False,2696,231,91.432
+SQLinjection-UPDATED.csv,HTTP Cookie,True,False,2696,231,91.432
+SQLinjection-UPDATED.csv,HTTP Host,True,False,2696,231,91.432
+SQLinjection-UPDATED.csv,HTTP Referer,True,False,2696,231,91.432
+normal_data.csv,HTTP Content-Length,True,False,5000,431,91.38
+normal_data.csv,HTTP Request Method,True,False,5000,433,91.34
+normal_data.csv,HTTP Request URI,True,False,5000,433,91.34
+normal_data.csv,HTTP Request Version,True,False,5000,433,91.34
+normal_data.csv,HTTP Full URI,True,False,5000,433,91.34
+normal_data.csv,HTTP Host,True,False,5000,433,91.34
+Fuzzing.csv,HTTP Location,True,False,1176,102,91.327
+SQL Injection.csv,HTTP Request Method,True,False,271,24,91.144
+SQL Injection.csv,HTTP Request URI,True,False,271,24,91.144
+SQL Injection.csv,HTTP Request Version,True,False,271,24,91.144
+SQL Injection.csv,HTTP Full URI,True,False,271,24,91.144
+SQL Injection.csv,HTTP Host,True,False,271,24,91.144
+XSS-2.csv,HTTP Response Code,True,False,2131,189,91.131
+normal_data.csv,HTTP Content Type,True,False,5000,446,91.08
+normal_data.csv,HTTP Response Code,True,False,5000,450,91.0
+XSS-2.csv,HTTP Content-Length,True,False,2131,195,90.849
+XSS-2.csv,HTTP Content Type,True,False,2131,197,90.756
+7.csv,HTTP Response Code,True,False,2789,266,90.463
+7.csv,HTTP Content-Length,True,False,2789,266,90.463
+XSS-1.csv,HTTP Connection,True,False,2318,224,90.336
+XSS-2.csv,HTTP Request Method,True,False,2131,206,90.333
+XSS-2.csv,HTTP Request URI,True,False,2131,206,90.333
+XSS-2.csv,HTTP Request Version,True,False,2131,206,90.333
+XSS-2.csv,HTTP Full URI,True,False,2131,206,90.333
+XSS-2.csv,HTTP User-Agent,True,False,2131,206,90.333
+XSS-2.csv,HTTP Host,True,False,2131,206,90.333
+7.csv,HTTP Request Method,True,False,2789,292,89.53
+7.csv,HTTP Request URI,True,False,2789,292,89.53
+7.csv,HTTP Request Version,True,False,2789,292,89.53
+7.csv,HTTP Full URI,True,False,2789,292,89.53
+7.csv,HTTP User-Agent,True,False,2789,292,89.53
+7.csv,HTTP Host,True,False,2789,292,89.53
+DOS_csvvvv.csv,HTTP Connection,True,False,3693,417,88.708
+SQL Injection.csv,HTTP Content-Length,True,False,271,31,88.561
+SQL Injection.csv,HTTP Content Type,True,False,271,31,88.561
+SQL-Injection2.csv,HTTP Connection,True,False,5000,581,88.38
+SQL Injection.csv,HTTP Connection,True,False,271,33,87.823
+SQLinjection-UPDATED.csv,HTTP Connection,True,False,2696,460,82.938
+XSS-2.csv,HTTP Connection,True,False,2131,395,81.464
+7.csv,HTTP Content Type,True,False,2789,558,79.993
+9.csv,HTTP Authorization,True,False,2128,510,76.034
+DOS_csvvvv.csv,ICMP Type,True,False,3693,906,75.467
+DOS_csvvvv.csv,ICMP Checksum,True,False,3693,906,75.467
+9.csv,HTTP Response Code,True,False,2128,547,74.295
+9.csv,HTTP Referer,True,False,2128,557,73.825
+9.csv,HTTP Request Method,True,False,2128,558,73.778
+9.csv,HTTP Request URI,True,False,2128,558,73.778
+9.csv,HTTP Request Version,True,False,2128,558,73.778
+9.csv,HTTP Full URI,True,False,2128,558,73.778
+9.csv,HTTP User-Agent,True,False,2128,558,73.778
+9.csv,HTTP Cookie,True,False,2128,558,73.778
+9.csv,HTTP Host,True,False,2128,558,73.778
+SQL-Injection2.csv,DNS Query Name,True,False,5000,1328,73.44
+SQL-Injection2.csv,DNS Query Type,True,False,5000,1328,73.44
+SQL-Injection2.csv,UDP Source Port,True,False,5000,1330,73.4
+SQL-Injection2.csv,UDP Destination Port,True,False,5000,1330,73.4
+SQL-Injection2.csv,UDP Length,True,False,5000,1330,73.4
+SQL-Injection2.csv,UDP Checksum,True,False,5000,1330,73.4
+XSS-1.csv,DNS Query Name,True,False,2318,682,70.578
+XSS-1.csv,DNS Query Type,True,False,2318,682,70.578
+XSS-1.csv,UDP Source Port,True,False,2318,700,69.802
+XSS-1.csv,UDP Destination Port,True,False,2318,700,69.802
+XSS-1.csv,UDP Length,True,False,2318,700,69.802
+XSS-1.csv,UDP Checksum,True,False,2318,700,69.802
+Fuzzing.csv,HTTP Response Code,True,False,1176,433,63.18
+Fuzzing.csv,HTTP Content-Length,True,False,1176,433,63.18
+Fuzzing.csv,HTTP Content Type,True,False,1176,433,63.18
+Fuzzing.csv,HTTP Request Method,True,False,1176,456,61.224
+Fuzzing.csv,HTTP Request URI,True,False,1176,456,61.224
+Fuzzing.csv,HTTP Request Version,True,False,1176,456,61.224
+Fuzzing.csv,HTTP Full URI,True,False,1176,456,61.224
+Fuzzing.csv,HTTP User-Agent,True,False,1176,456,61.224
+Fuzzing.csv,HTTP Host,True,False,1176,456,61.224
+3.csv,ICMP Type,True,False,3182,1496,52.986
+3.csv,ICMP Checksum,True,False,3182,1496,52.986
+9.csv,HTTP Connection,True,False,2128,1105,48.073
+XSS-1.csv,TCP Source Port,True,False,2318,1575,32.053
+XSS-1.csv,TCP Destination Port,True,False,2318,1575,32.053
+XSS-1.csv,TCP Length,True,False,2318,1575,32.053
+XSS-1.csv,TCP Sequence Number,True,False,2318,1575,32.053
+XSS-1.csv,TCP Acknowledgment Number,True,False,2318,1575,32.053
+XSS-1.csv,TCP Flags,True,False,2318,1575,32.053
+XSS-1.csv,TCP SYN Flag,True,False,2318,1575,32.053
+XSS-1.csv,TCP ACK Flag,True,False,2318,1575,32.053
+XSS-1.csv,TCP FIN Flag,True,False,2318,1575,32.053
+XSS-1.csv,TCP RST Flag,True,False,2318,1575,32.053
+XSS-1.csv,TCP Window Size,True,False,2318,1575,32.053
+XSS-1.csv,TCP Checksum,True,False,2318,1575,32.053
+XSS-1.csv,TCP Stream,True,False,2318,1575,32.053
+SQL-Injection2.csv,TCP Source Port,True,False,5000,3661,26.78
+SQL-Injection2.csv,TCP Destination Port,True,False,5000,3661,26.78
+SQL-Injection2.csv,TCP Length,True,False,5000,3661,26.78
+SQL-Injection2.csv,TCP Sequence Number,True,False,5000,3661,26.78
+SQL-Injection2.csv,TCP Acknowledgment Number,True,False,5000,3661,26.78
+SQL-Injection2.csv,TCP Flags,True,False,5000,3661,26.78
+SQL-Injection2.csv,TCP SYN Flag,True,False,5000,3661,26.78
+SQL-Injection2.csv,TCP ACK Flag,True,False,5000,3661,26.78
+SQL-Injection2.csv,TCP FIN Flag,True,False,5000,3661,26.78
+SQL-Injection2.csv,TCP RST Flag,True,False,5000,3661,26.78
+SQL-Injection2.csv,TCP Window Size,True,False,5000,3661,26.78
+SQL-Injection2.csv,TCP Checksum,True,False,5000,3661,26.78
+SQL-Injection2.csv,TCP Stream,True,False,5000,3661,26.78
+DOS_csvvvv.csv,TCP Source Port,True,False,3693,2786,24.56
+DOS_csvvvv.csv,TCP Destination Port,True,False,3693,2786,24.56
+DOS_csvvvv.csv,TCP Length,True,False,3693,2786,24.56
+DOS_csvvvv.csv,TCP Sequence Number,True,False,3693,2786,24.56
+DOS_csvvvv.csv,TCP Acknowledgment Number,True,False,3693,2786,24.56
+DOS_csvvvv.csv,TCP Flags,True,False,3693,2786,24.56
+DOS_csvvvv.csv,TCP SYN Flag,True,False,3693,2786,24.56
+DOS_csvvvv.csv,TCP ACK Flag,True,False,3693,2786,24.56
+DOS_csvvvv.csv,TCP FIN Flag,True,False,3693,2786,24.56
+DOS_csvvvv.csv,TCP RST Flag,True,False,3693,2786,24.56
+DOS_csvvvv.csv,TCP Window Size,True,False,3693,2786,24.56
+DOS_csvvvv.csv,TCP Checksum,True,False,3693,2786,24.56
+DOS_csvvvv.csv,TCP Stream,True,False,3693,2786,24.56
+12.csv,TCP Source Port,True,False,1398,1289,7.797
+12.csv,TCP Destination Port,True,False,1398,1289,7.797
+12.csv,TCP Length,True,False,1398,1289,7.797
+12.csv,TCP Sequence Number,True,False,1398,1289,7.797
+12.csv,TCP Acknowledgment Number,True,False,1398,1289,7.797
+12.csv,TCP Flags,True,False,1398,1289,7.797
+12.csv,TCP SYN Flag,True,False,1398,1289,7.797
+12.csv,TCP ACK Flag,True,False,1398,1289,7.797
+12.csv,TCP FIN Flag,True,False,1398,1289,7.797
+12.csv,TCP RST Flag,True,False,1398,1289,7.797
+12.csv,TCP Window Size,True,False,1398,1289,7.797
+12.csv,TCP Checksum,True,False,1398,1289,7.797
+12.csv,TCP Stream,True,False,1398,1289,7.797
+SQL Injection.csv,TCP Source Port,True,False,271,251,7.38
+SQL Injection.csv,TCP Destination Port,True,False,271,251,7.38
+SQL Injection.csv,TCP Length,True,False,271,251,7.38
+SQL Injection.csv,TCP Sequence Number,True,False,271,251,7.38
+SQL Injection.csv,TCP Acknowledgment Number,True,False,271,251,7.38
+SQL Injection.csv,TCP Flags,True,False,271,251,7.38
+SQL Injection.csv,TCP SYN Flag,True,False,271,251,7.38
+SQL Injection.csv,TCP ACK Flag,True,False,271,251,7.38
+SQL Injection.csv,TCP FIN Flag,True,False,271,251,7.38
+SQL Injection.csv,TCP RST Flag,True,False,271,251,7.38
+SQL Injection.csv,TCP Window Size,True,False,271,251,7.38
+SQL Injection.csv,TCP Checksum,True,False,271,251,7.38
+SQL Injection.csv,TCP Stream,True,False,271,251,7.38
+10.csv,TCP Source Port,True,False,1219,1157,5.086
+10.csv,TCP Destination Port,True,False,1219,1157,5.086
+10.csv,TCP Length,True,False,1219,1157,5.086
+10.csv,TCP Sequence Number,True,False,1219,1157,5.086
+10.csv,TCP Acknowledgment Number,True,False,1219,1157,5.086
+10.csv,TCP Flags,True,False,1219,1157,5.086
+10.csv,TCP SYN Flag,True,False,1219,1157,5.086
+10.csv,TCP ACK Flag,True,False,1219,1157,5.086
+10.csv,TCP FIN Flag,True,False,1219,1157,5.086
+10.csv,TCP RST Flag,True,False,1219,1157,5.086
+10.csv,TCP Window Size,True,False,1219,1157,5.086
+10.csv,TCP Checksum,True,False,1219,1157,5.086
+10.csv,TCP Stream,True,False,1219,1157,5.086
+6.csv,TCP Source Port,True,False,1623,1566,3.512
+6.csv,TCP Destination Port,True,False,1623,1566,3.512
+6.csv,TCP Length,True,False,1623,1566,3.512
+6.csv,TCP Sequence Number,True,False,1623,1566,3.512
+6.csv,TCP Acknowledgment Number,True,False,1623,1566,3.512
+6.csv,TCP Flags,True,False,1623,1566,3.512
+6.csv,TCP SYN Flag,True,False,1623,1566,3.512
+6.csv,TCP ACK Flag,True,False,1623,1566,3.512
+6.csv,TCP FIN Flag,True,False,1623,1566,3.512
+6.csv,TCP RST Flag,True,False,1623,1566,3.512
+6.csv,TCP Window Size,True,False,1623,1566,3.512
+6.csv,TCP Checksum,True,False,1623,1566,3.512
+6.csv,TCP Stream,True,False,1623,1566,3.512
+SQL Injection.csv,IP Source,True,False,271,264,2.583
+SQL Injection.csv,IP Destination,True,False,271,264,2.583
+SQL Injection.csv,IP Length,True,False,271,264,2.583
+SQL Injection.csv,IP TTL,True,False,271,264,2.583
+SQL Injection.csv,IP Flags,True,False,271,264,2.583
+SQL Injection.csv,IP Fragment Offset,True,False,271,264,2.583
+SQL Injection.csv,IP Protocol,True,False,271,264,2.583
+SQL Injection.csv,IP DSCP Field,True,False,271,264,2.583
+SQL Injection.csv,IP Checksum,True,False,271,264,2.583
+XSS-1.csv,IP Source,True,False,2318,2274,1.898
+XSS-1.csv,IP Destination,True,False,2318,2274,1.898
+XSS-1.csv,IP Length,True,False,2318,2274,1.898
+XSS-1.csv,IP TTL,True,False,2318,2274,1.898
+XSS-1.csv,IP Flags,True,False,2318,2274,1.898
+XSS-1.csv,IP Fragment Offset,True,False,2318,2274,1.898
+XSS-1.csv,IP Protocol,True,False,2318,2274,1.898
+XSS-1.csv,IP DSCP Field,True,False,2318,2274,1.898
+XSS-1.csv,IP Checksum,True,False,2318,2274,1.898
+XSS-1.csv,IP Version,True,False,2318,2276,1.812
+SQL Injection.csv,IP Version,True,False,271,267,1.476
+12.csv,IP Source,True,False,1398,1385,0.93
+12.csv,IP Destination,True,False,1398,1385,0.93
+12.csv,IP Length,True,False,1398,1385,0.93
+12.csv,IP TTL,True,False,1398,1385,0.93
+12.csv,IP Flags,True,False,1398,1385,0.93
+12.csv,IP Fragment Offset,True,False,1398,1385,0.93
+12.csv,IP Protocol,True,False,1398,1385,0.93
+12.csv,IP Version,True,False,1398,1385,0.93
+12.csv,IP DSCP Field,True,False,1398,1385,0.93
+12.csv,IP Checksum,True,False,1398,1385,0.93
+normal_data.csv,TCP Source Port,True,False,5000,4971,0.58
+normal_data.csv,TCP Destination Port,True,False,5000,4971,0.58
+normal_data.csv,TCP Length,True,False,5000,4971,0.58
+normal_data.csv,TCP Sequence Number,True,False,5000,4971,0.58
+normal_data.csv,TCP Acknowledgment Number,True,False,5000,4971,0.58
+normal_data.csv,TCP Flags,True,False,5000,4971,0.58
+normal_data.csv,TCP SYN Flag,True,False,5000,4971,0.58
+normal_data.csv,TCP ACK Flag,True,False,5000,4971,0.58
+normal_data.csv,TCP FIN Flag,True,False,5000,4971,0.58
+normal_data.csv,TCP RST Flag,True,False,5000,4971,0.58
+normal_data.csv,TCP Window Size,True,False,5000,4971,0.58
+normal_data.csv,TCP Checksum,True,False,5000,4971,0.58
+normal_data.csv,TCP Stream,True,False,5000,4971,0.58
+10.csv,IP Source,True,False,1219,1214,0.41
+10.csv,IP Destination,True,False,1219,1214,0.41
+10.csv,IP Length,True,False,1219,1214,0.41
+10.csv,IP TTL,True,False,1219,1214,0.41
+10.csv,IP Flags,True,False,1219,1214,0.41
+10.csv,IP Fragment Offset,True,False,1219,1214,0.41
+10.csv,IP Protocol,True,False,1219,1214,0.41
+10.csv,IP DSCP Field,True,False,1219,1214,0.41
+10.csv,IP Checksum,True,False,1219,1214,0.41
+5.csv,TCP Source Port,True,False,1357,1352,0.368
+5.csv,TCP Destination Port,True,False,1357,1352,0.368
+5.csv,TCP Length,True,False,1357,1352,0.368
+5.csv,TCP Sequence Number,True,False,1357,1352,0.368
+5.csv,TCP Acknowledgment Number,True,False,1357,1352,0.368
+5.csv,TCP Flags,True,False,1357,1352,0.368
+5.csv,TCP SYN Flag,True,False,1357,1352,0.368
+5.csv,TCP ACK Flag,True,False,1357,1352,0.368
+5.csv,TCP FIN Flag,True,False,1357,1352,0.368
+5.csv,TCP RST Flag,True,False,1357,1352,0.368
+5.csv,TCP Window Size,True,False,1357,1352,0.368
+5.csv,TCP Checksum,True,False,1357,1352,0.368
+5.csv,TCP Stream,True,False,1357,1352,0.368
+10.csv,IP Version,True,False,1219,1215,0.328
+9.csv,TCP Source Port,True,False,2128,2124,0.188
+9.csv,TCP Destination Port,True,False,2128,2124,0.188
+9.csv,TCP Length,True,False,2128,2124,0.188
+9.csv,TCP Sequence Number,True,False,2128,2124,0.188
+9.csv,TCP Acknowledgment Number,True,False,2128,2124,0.188
+9.csv,TCP Flags,True,False,2128,2124,0.188
+9.csv,TCP SYN Flag,True,False,2128,2124,0.188
+9.csv,TCP ACK Flag,True,False,2128,2124,0.188
+9.csv,TCP FIN Flag,True,False,2128,2124,0.188
+9.csv,TCP RST Flag,True,False,2128,2124,0.188
+9.csv,TCP Window Size,True,False,2128,2124,0.188
+9.csv,TCP Checksum,True,False,2128,2124,0.188
+9.csv,TCP Stream,True,False,2128,2124,0.188
+SQL-Injection2.csv,IP Source,True,False,5000,4991,0.18
+SQL-Injection2.csv,IP Destination,True,False,5000,4991,0.18
+SQL-Injection2.csv,IP Length,True,False,5000,4991,0.18
+SQL-Injection2.csv,IP TTL,True,False,5000,4991,0.18
+SQL-Injection2.csv,IP Flags,True,False,5000,4991,0.18
+SQL-Injection2.csv,IP Fragment Offset,True,False,5000,4991,0.18
+SQL-Injection2.csv,IP Protocol,True,False,5000,4991,0.18
+SQL-Injection2.csv,IP Version,True,False,5000,4991,0.18
+SQL-Injection2.csv,IP DSCP Field,True,False,5000,4991,0.18
+SQL-Injection2.csv,IP Checksum,True,False,5000,4991,0.18
+XSS-2.csv,TCP Source Port,True,False,2131,2129,0.094
+XSS-2.csv,TCP Destination Port,True,False,2131,2129,0.094
+XSS-2.csv,TCP Length,True,False,2131,2129,0.094
+XSS-2.csv,TCP Sequence Number,True,False,2131,2129,0.094
+XSS-2.csv,TCP Acknowledgment Number,True,False,2131,2129,0.094
+XSS-2.csv,TCP Flags,True,False,2131,2129,0.094
+XSS-2.csv,TCP SYN Flag,True,False,2131,2129,0.094
+XSS-2.csv,TCP ACK Flag,True,False,2131,2129,0.094
+XSS-2.csv,TCP FIN Flag,True,False,2131,2129,0.094
+XSS-2.csv,TCP RST Flag,True,False,2131,2129,0.094
+XSS-2.csv,TCP Window Size,True,False,2131,2129,0.094
+XSS-2.csv,TCP Checksum,True,False,2131,2129,0.094
+XSS-2.csv,TCP Stream,True,False,2131,2129,0.094
+Fuzzing.csv,TCP Source Port,True,False,1176,1175,0.085
+Fuzzing.csv,TCP Destination Port,True,False,1176,1175,0.085
+Fuzzing.csv,TCP Length,True,False,1176,1175,0.085
+Fuzzing.csv,TCP Sequence Number,True,False,1176,1175,0.085
+Fuzzing.csv,TCP Acknowledgment Number,True,False,1176,1175,0.085
+Fuzzing.csv,TCP Flags,True,False,1176,1175,0.085
+Fuzzing.csv,TCP SYN Flag,True,False,1176,1175,0.085
+Fuzzing.csv,TCP ACK Flag,True,False,1176,1175,0.085
+Fuzzing.csv,TCP FIN Flag,True,False,1176,1175,0.085
+Fuzzing.csv,TCP RST Flag,True,False,1176,1175,0.085
+Fuzzing.csv,TCP Window Size,True,False,1176,1175,0.085
+Fuzzing.csv,TCP Checksum,True,False,1176,1175,0.085
+Fuzzing.csv,TCP Stream,True,False,1176,1175,0.085
+normal_data.csv,IP Source,True,False,5000,4996,0.08
+normal_data.csv,IP Destination,True,False,5000,4996,0.08
+normal_data.csv,IP Length,True,False,5000,4996,0.08
+normal_data.csv,IP TTL,True,False,5000,4996,0.08
+normal_data.csv,IP Flags,True,False,5000,4996,0.08
+normal_data.csv,IP Fragment Offset,True,False,5000,4996,0.08
+normal_data.csv,IP Protocol,True,False,5000,4996,0.08
+normal_data.csv,IP DSCP Field,True,False,5000,4996,0.08
+normal_data.csv,IP Checksum,True,False,5000,4996,0.08
+normal_data.csv,IP Version,True,False,5000,4997,0.06
+XSS-2.csv,IP Source,True,False,2131,2130,0.047
+XSS-2.csv,IP Destination,True,False,2131,2130,0.047
+XSS-2.csv,IP Length,True,False,2131,2130,0.047
+XSS-2.csv,IP TTL,True,False,2131,2130,0.047
+XSS-2.csv,IP Flags,True,False,2131,2130,0.047
+XSS-2.csv,IP Fragment Offset,True,False,2131,2130,0.047
+XSS-2.csv,IP Protocol,True,False,2131,2130,0.047
+XSS-2.csv,IP Version,True,False,2131,2130,0.047
+XSS-2.csv,IP DSCP Field,True,False,2131,2130,0.047
+XSS-2.csv,IP Checksum,True,False,2131,2130,0.047
+SQLinjection-UPDATED.csv,TCP Source Port,True,False,2696,2695,0.037
+SQLinjection-UPDATED.csv,TCP Destination Port,True,False,2696,2695,0.037
+SQLinjection-UPDATED.csv,TCP Length,True,False,2696,2695,0.037
+SQLinjection-UPDATED.csv,TCP Sequence Number,True,False,2696,2695,0.037
+SQLinjection-UPDATED.csv,TCP Acknowledgment Number,True,False,2696,2695,0.037
+SQLinjection-UPDATED.csv,TCP Flags,True,False,2696,2695,0.037
+SQLinjection-UPDATED.csv,TCP SYN Flag,True,False,2696,2695,0.037
+SQLinjection-UPDATED.csv,TCP ACK Flag,True,False,2696,2695,0.037
+SQLinjection-UPDATED.csv,TCP FIN Flag,True,False,2696,2695,0.037
+SQLinjection-UPDATED.csv,TCP RST Flag,True,False,2696,2695,0.037
+SQLinjection-UPDATED.csv,TCP Window Size,True,False,2696,2695,0.037
+SQLinjection-UPDATED.csv,TCP Checksum,True,False,2696,2695,0.037
+SQLinjection-UPDATED.csv,TCP Stream,True,False,2696,2695,0.037
+7.csv,TCP Source Port,True,False,2789,2788,0.036
+7.csv,TCP Destination Port,True,False,2789,2788,0.036
+7.csv,TCP Length,True,False,2789,2788,0.036
+7.csv,TCP Sequence Number,True,False,2789,2788,0.036
+7.csv,TCP Acknowledgment Number,True,False,2789,2788,0.036
+7.csv,TCP Flags,True,False,2789,2788,0.036
+7.csv,TCP SYN Flag,True,False,2789,2788,0.036
+7.csv,TCP ACK Flag,True,False,2789,2788,0.036
+7.csv,TCP FIN Flag,True,False,2789,2788,0.036
+7.csv,TCP RST Flag,True,False,2789,2788,0.036
+7.csv,TCP Window Size,True,False,2789,2788,0.036
+7.csv,TCP Checksum,True,False,2789,2788,0.036
+7.csv,TCP Stream,True,False,2789,2788,0.036
+10.csv,No.,True,False,1219,1219,0.0
+10.csv,Time,True,False,1219,1219,0.0
+10.csv,Source,True,False,1219,1219,0.0
+10.csv,Destination,True,False,1219,1219,0.0
+10.csv,Protocol,True,False,1219,1219,0.0
+10.csv,Length,True,False,1219,1219,0.0
+10.csv,Info,True,False,1219,1219,0.0
+10.csv,frame number,True,False,1219,1219,0.0
+10.csv,frame length,True,False,1219,1219,0.0
+10.csv,Frame Time,True,False,1219,1219,0.0
+10.csv,Frame Time (Epoch),True,False,1219,1219,0.0
+10.csv,Frame Protocols,True,False,1219,1219,0.0
+10.csv,Ethernet Source,True,False,1219,1219,0.0
+10.csv,Ethernet Destination,True,False,1219,1219,0.0
+10.csv,Ethernet Type,True,False,1219,1219,0.0
+12.csv,No.,True,False,1398,1398,0.0
+12.csv,Time,True,False,1398,1398,0.0
+12.csv,Source,True,False,1398,1398,0.0
+12.csv,Destination,True,False,1398,1398,0.0
+12.csv,Protocol,True,False,1398,1398,0.0
+12.csv,Length,True,False,1398,1398,0.0
+12.csv,Info,True,False,1398,1398,0.0
+12.csv,frame number,True,False,1398,1398,0.0
+12.csv,frame length,True,False,1398,1398,0.0
+12.csv,Frame Time,True,False,1398,1398,0.0
+12.csv,Frame Time (Epoch),True,False,1398,1398,0.0
+12.csv,Frame Protocols,True,False,1398,1398,0.0
+12.csv,Ethernet Source,True,False,1398,1398,0.0
+12.csv,Ethernet Destination,True,False,1398,1398,0.0
+12.csv,Ethernet Type,True,False,1398,1398,0.0
+3.csv,No.,True,False,3182,3182,0.0
+3.csv,Time,True,False,3182,3182,0.0
+3.csv,Source,True,False,3182,3182,0.0
+3.csv,Destination,True,False,3182,3182,0.0
+3.csv,Protocol,True,False,3182,3182,0.0
+3.csv,Length,True,False,3182,3182,0.0
+3.csv,Info,True,False,3182,3182,0.0
+3.csv,frame number,True,False,3182,3182,0.0
+3.csv,frame length,True,False,3182,3182,0.0
+3.csv,Frame Time,True,False,3182,3182,0.0
+3.csv,Frame Time (Epoch),True,False,3182,3182,0.0
+3.csv,Frame Protocols,True,False,3182,3182,0.0
+3.csv,Ethernet Source,True,False,3182,3182,0.0
+3.csv,Ethernet Destination,True,False,3182,3182,0.0
+3.csv,Ethernet Type,True,False,3182,3182,0.0
+3.csv,IP Source,True,False,3182,3182,0.0
+3.csv,IP Destination,True,False,3182,3182,0.0
+3.csv,IP Length,True,False,3182,3182,0.0
+3.csv,IP TTL,True,False,3182,3182,0.0
+3.csv,IP Flags,True,False,3182,3182,0.0
+3.csv,IP Fragment Offset,True,False,3182,3182,0.0
+3.csv,IP Protocol,True,False,3182,3182,0.0
+3.csv,IP Version,True,False,3182,3182,0.0
+3.csv,IP DSCP Field,True,False,3182,3182,0.0
+3.csv,IP Checksum,True,False,3182,3182,0.0
+3.csv,UDP Source Port,True,False,3182,3182,0.0
+3.csv,UDP Destination Port,True,False,3182,3182,0.0
+3.csv,UDP Length,True,False,3182,3182,0.0
+3.csv,UDP Checksum,True,False,3182,3182,0.0
+5.csv,No.,True,False,1357,1357,0.0
+5.csv,Time,True,False,1357,1357,0.0
+5.csv,Source,True,False,1357,1357,0.0
+5.csv,Destination,True,False,1357,1357,0.0
+5.csv,Protocol,True,False,1357,1357,0.0
+5.csv,Length,True,False,1357,1357,0.0
+5.csv,Info,True,False,1357,1357,0.0
+5.csv,frame number,True,False,1357,1357,0.0
+5.csv,frame length,True,False,1357,1357,0.0
+5.csv,Frame Time,True,False,1357,1357,0.0
+5.csv,Frame Time (Epoch),True,False,1357,1357,0.0
+5.csv,Frame Protocols,True,False,1357,1357,0.0
+5.csv,Ethernet Source,True,False,1357,1357,0.0
+5.csv,Ethernet Destination,True,False,1357,1357,0.0
+5.csv,Ethernet Type,True,False,1357,1357,0.0
+5.csv,IP Source,True,False,1357,1357,0.0
+5.csv,IP Destination,True,False,1357,1357,0.0
+5.csv,IP Length,True,False,1357,1357,0.0
+5.csv,IP TTL,True,False,1357,1357,0.0
+5.csv,IP Flags,True,False,1357,1357,0.0
+5.csv,IP Fragment Offset,True,False,1357,1357,0.0
+5.csv,IP Protocol,True,False,1357,1357,0.0
+5.csv,IP Version,True,False,1357,1357,0.0
+5.csv,IP DSCP Field,True,False,1357,1357,0.0
+5.csv,IP Checksum,True,False,1357,1357,0.0
+6.csv,No.,True,False,1623,1623,0.0
+6.csv,Time,True,False,1623,1623,0.0
+6.csv,Source,True,False,1623,1623,0.0
+6.csv,Destination,True,False,1623,1623,0.0
+6.csv,Protocol,True,False,1623,1623,0.0
+6.csv,Length,True,False,1623,1623,0.0
+6.csv,Info,True,False,1623,1623,0.0
+6.csv,frame number,True,False,1623,1623,0.0
+6.csv,frame length,True,False,1623,1623,0.0
+6.csv,Frame Time,True,False,1623,1623,0.0
+6.csv,Frame Time (Epoch),True,False,1623,1623,0.0
+6.csv,Frame Protocols,True,False,1623,1623,0.0
+6.csv,Ethernet Source,True,False,1623,1623,0.0
+6.csv,Ethernet Destination,True,False,1623,1623,0.0
+6.csv,Ethernet Type,True,False,1623,1623,0.0
+6.csv,IP Source,True,False,1623,1623,0.0
+6.csv,IP Destination,True,False,1623,1623,0.0
+6.csv,IP Length,True,False,1623,1623,0.0
+6.csv,IP TTL,True,False,1623,1623,0.0
+6.csv,IP Flags,True,False,1623,1623,0.0
+6.csv,IP Fragment Offset,True,False,1623,1623,0.0
+6.csv,IP Protocol,True,False,1623,1623,0.0
+6.csv,IP Version,True,False,1623,1623,0.0
+6.csv,IP DSCP Field,True,False,1623,1623,0.0
+6.csv,IP Checksum,True,False,1623,1623,0.0
+7.csv,No.,True,False,2789,2789,0.0
+7.csv,Time,True,False,2789,2789,0.0
+7.csv,Source,True,False,2789,2789,0.0
+7.csv,Destination,True,False,2789,2789,0.0
+7.csv,Protocol,True,False,2789,2789,0.0
+7.csv,Length,True,False,2789,2789,0.0
+7.csv,Info,True,False,2789,2789,0.0
+7.csv,frame number,True,False,2789,2789,0.0
+7.csv,frame length,True,False,2789,2789,0.0
+7.csv,Frame Time,True,False,2789,2789,0.0
+7.csv,Frame Time (Epoch),True,False,2789,2789,0.0
+7.csv,Frame Protocols,True,False,2789,2789,0.0
+7.csv,Ethernet Source,True,False,2789,2789,0.0
+7.csv,Ethernet Destination,True,False,2789,2789,0.0
+7.csv,Ethernet Type,True,False,2789,2789,0.0
+7.csv,IP Source,True,False,2789,2789,0.0
+7.csv,IP Destination,True,False,2789,2789,0.0
+7.csv,IP Length,True,False,2789,2789,0.0
+7.csv,IP TTL,True,False,2789,2789,0.0
+7.csv,IP Flags,True,False,2789,2789,0.0
+7.csv,IP Fragment Offset,True,False,2789,2789,0.0
+7.csv,IP Protocol,True,False,2789,2789,0.0
+7.csv,IP Version,True,False,2789,2789,0.0
+7.csv,IP DSCP Field,True,False,2789,2789,0.0
+7.csv,IP Checksum,True,False,2789,2789,0.0
+9.csv,No.,True,False,2128,2128,0.0
+9.csv,Time,True,False,2128,2128,0.0
+9.csv,Source,True,False,2128,2128,0.0
+9.csv,Destination,True,False,2128,2128,0.0
+9.csv,Protocol,True,False,2128,2128,0.0
+9.csv,Length,True,False,2128,2128,0.0
+9.csv,Info,True,False,2128,2128,0.0
+9.csv,frame number,True,False,2128,2128,0.0
+9.csv,frame length,True,False,2128,2128,0.0
+9.csv,Frame Time,True,False,2128,2128,0.0
+9.csv,Frame Time (Epoch),True,False,2128,2128,0.0
+9.csv,Frame Protocols,True,False,2128,2128,0.0
+9.csv,Ethernet Source,True,False,2128,2128,0.0
+9.csv,Ethernet Destination,True,False,2128,2128,0.0
+9.csv,Ethernet Type,True,False,2128,2128,0.0
+9.csv,IP Source,True,False,2128,2128,0.0
+9.csv,IP Destination,True,False,2128,2128,0.0
+9.csv,IP Length,True,False,2128,2128,0.0
+9.csv,IP TTL,True,False,2128,2128,0.0
+9.csv,IP Flags,True,False,2128,2128,0.0
+9.csv,IP Fragment Offset,True,False,2128,2128,0.0
+9.csv,IP Protocol,True,False,2128,2128,0.0
+9.csv,IP Version,True,False,2128,2128,0.0
+9.csv,IP DSCP Field,True,False,2128,2128,0.0
+9.csv,IP Checksum,True,False,2128,2128,0.0
+DDOS ICMP.csv,No.,True,False,2000,2000,0.0
+DDOS ICMP.csv,Time,True,False,2000,2000,0.0
+DDOS ICMP.csv,Source,True,False,2000,2000,0.0
+DDOS ICMP.csv,Destination,True,False,2000,2000,0.0
+DDOS ICMP.csv,Protocol,True,False,2000,2000,0.0
+DDOS ICMP.csv,Length,True,False,2000,2000,0.0
+DDOS ICMP.csv,Info,True,False,2000,2000,0.0
+DDOS ICMP.csv,frame number,True,False,2000,2000,0.0
+DDOS ICMP.csv,frame length,True,False,2000,2000,0.0
+DDOS ICMP.csv,Frame Time,True,False,2000,2000,0.0
+DDOS ICMP.csv,Frame Time (Epoch),True,False,2000,2000,0.0
+DDOS ICMP.csv,Frame Protocols,True,False,2000,2000,0.0
+DDOS ICMP.csv,Ethernet Source,True,False,2000,2000,0.0
+DDOS ICMP.csv,Ethernet Destination,True,False,2000,2000,0.0
+DDOS ICMP.csv,Ethernet Type,True,False,2000,2000,0.0
+DDOS ICMP.csv,IP Source,True,False,2000,2000,0.0
+DDOS ICMP.csv,IP Destination,True,False,2000,2000,0.0
+DDOS ICMP.csv,IP Length,True,False,2000,2000,0.0
+DDOS ICMP.csv,IP TTL,True,False,2000,2000,0.0
+DDOS ICMP.csv,IP Flags,True,False,2000,2000,0.0
+DDOS ICMP.csv,IP Fragment Offset,True,False,2000,2000,0.0
+DDOS ICMP.csv,IP Protocol,True,False,2000,2000,0.0
+DDOS ICMP.csv,IP Version,True,False,2000,2000,0.0
+DDOS ICMP.csv,IP DSCP Field,True,False,2000,2000,0.0
+DDOS ICMP.csv,IP Checksum,True,False,2000,2000,0.0
+DDOS ICMP.csv,ICMP Type,True,False,2000,2000,0.0
+DDOS ICMP.csv,ICMP Checksum,True,False,2000,2000,0.0
+DDOSRAW.csv,No.,True,False,3265,3265,0.0
+DDOSRAW.csv,Time,True,False,3265,3265,0.0
+DDOSRAW.csv,Source,True,False,3265,3265,0.0
+DDOSRAW.csv,Destination,True,False,3265,3265,0.0
+DDOSRAW.csv,Protocol,True,False,3265,3265,0.0
+DDOSRAW.csv,Length,True,False,3265,3265,0.0
+DDOSRAW.csv,Info,True,False,3265,3265,0.0
+DDOSRAW.csv,frame number,True,False,3265,3265,0.0
+DDOSRAW.csv,frame length,True,False,3265,3265,0.0
+DDOSRAW.csv,Frame Time,True,False,3265,3265,0.0
+DDOSRAW.csv,Frame Time (Epoch),True,False,3265,3265,0.0
+DDOSRAW.csv,Frame Protocols,True,False,3265,3265,0.0
+DDOSRAW.csv,Ethernet Source,True,False,3265,3265,0.0
+DDOSRAW.csv,Ethernet Destination,True,False,3265,3265,0.0
+DDOSRAW.csv,Ethernet Type,True,False,3265,3265,0.0
+DDOSRAW.csv,IP Source,True,False,3265,3265,0.0
+DDOSRAW.csv,IP Destination,True,False,3265,3265,0.0
+DDOSRAW.csv,IP Length,True,False,3265,3265,0.0
+DDOSRAW.csv,IP TTL,True,False,3265,3265,0.0
+DDOSRAW.csv,IP Flags,True,False,3265,3265,0.0
+DDOSRAW.csv,IP Fragment Offset,True,False,3265,3265,0.0
+DDOSRAW.csv,IP Protocol,True,False,3265,3265,0.0
+DDOSRAW.csv,IP Version,True,False,3265,3265,0.0
+DDOSRAW.csv,IP DSCP Field,True,False,3265,3265,0.0
+DDOSRAW.csv,IP Checksum,True,False,3265,3265,0.0
+DDOSRAW.csv,TCP Source Port,True,False,3265,3265,0.0
+DDOSRAW.csv,TCP Destination Port,True,False,3265,3265,0.0
+DDOSRAW.csv,TCP Length,True,False,3265,3265,0.0
+DDOSRAW.csv,TCP Sequence Number,True,False,3265,3265,0.0
+DDOSRAW.csv,TCP Acknowledgment Number,True,False,3265,3265,0.0
+DDOSRAW.csv,TCP Flags,True,False,3265,3265,0.0
+DDOSRAW.csv,TCP SYN Flag,True,False,3265,3265,0.0
+DDOSRAW.csv,TCP ACK Flag,True,False,3265,3265,0.0
+DDOSRAW.csv,TCP FIN Flag,True,False,3265,3265,0.0
+DDOSRAW.csv,TCP RST Flag,True,False,3265,3265,0.0
+DDOSRAW.csv,TCP Window Size,True,False,3265,3265,0.0
+DDOSRAW.csv,TCP Checksum,True,False,3265,3265,0.0
+DDOSRAW.csv,TCP Stream,True,False,3265,3265,0.0
+DDOSRAW.csv,deltatime,True,False,3265,3265,0.0
+DOS_csvvvv.csv,No.,True,False,3693,3693,0.0
+DOS_csvvvv.csv,Time,True,False,3693,3693,0.0
+DOS_csvvvv.csv,Source,True,False,3693,3693,0.0
+DOS_csvvvv.csv,Destination,True,False,3693,3693,0.0
+DOS_csvvvv.csv,Protocol,True,False,3693,3693,0.0
+DOS_csvvvv.csv,Length,True,False,3693,3693,0.0
+DOS_csvvvv.csv,Info,True,False,3693,3693,0.0
+DOS_csvvvv.csv,frame length,True,False,3693,3693,0.0
+DOS_csvvvv.csv,Frame Time,True,False,3693,3693,0.0
+DOS_csvvvv.csv,Frame Time (Epoch),True,False,3693,3693,0.0
+DOS_csvvvv.csv,Frame Protocols,True,False,3693,3693,0.0
+DOS_csvvvv.csv,Ethernet Source,True,False,3693,3693,0.0
+DOS_csvvvv.csv,Ethernet Destination,True,False,3693,3693,0.0
+DOS_csvvvv.csv,Ethernet Type,True,False,3693,3693,0.0
+DOS_csvvvv.csv,IP Source,True,False,3693,3693,0.0
+DOS_csvvvv.csv,IP Destination,True,False,3693,3693,0.0
+DOS_csvvvv.csv,IP Length,True,False,3693,3693,0.0
+DOS_csvvvv.csv,IP TTL,True,False,3693,3693,0.0
+DOS_csvvvv.csv,IP Flags,True,False,3693,3693,0.0
+DOS_csvvvv.csv,IP Fragment Offset,True,False,3693,3693,0.0
+DOS_csvvvv.csv,IP Protocol,True,False,3693,3693,0.0
+DOS_csvvvv.csv,IP Version,True,False,3693,3693,0.0
+DOS_csvvvv.csv,IP DSCP Field,True,False,3693,3693,0.0
+DOS_csvvvv.csv,IP Checksum,True,False,3693,3693,0.0
+FTP_EXP1.csv,No.,True,False,721,721,0.0
+FTP_EXP1.csv,Time,True,False,721,721,0.0
+FTP_EXP1.csv,Source,True,False,721,721,0.0
+FTP_EXP1.csv,Destination,True,False,721,721,0.0
+FTP_EXP1.csv,Protocol,True,False,721,721,0.0
+FTP_EXP1.csv,Length,True,False,721,721,0.0
+FTP_EXP1.csv,Info,True,False,721,721,0.0
+FTP_EXP1.csv,frame number,True,False,721,721,0.0
+FTP_EXP1.csv,frame length,True,False,721,721,0.0
+FTP_EXP1.csv,Frame Time,True,False,721,721,0.0
+FTP_EXP1.csv,Frame Time (Epoch),True,False,721,721,0.0
+FTP_EXP1.csv,Frame Protocols,True,False,721,721,0.0
+FTP_EXP1.csv,Ethernet Source,True,False,721,721,0.0
+FTP_EXP1.csv,Ethernet Destination,True,False,721,721,0.0
+FTP_EXP1.csv,Ethernet Type,True,False,721,721,0.0
+FTP_EXP1.csv,IP Source,True,False,721,721,0.0
+FTP_EXP1.csv,IP Destination,True,False,721,721,0.0
+FTP_EXP1.csv,IP Length,True,False,721,721,0.0
+FTP_EXP1.csv,IP TTL,True,False,721,721,0.0
+FTP_EXP1.csv,IP Flags,True,False,721,721,0.0
+FTP_EXP1.csv,IP Fragment Offset,True,False,721,721,0.0
+FTP_EXP1.csv,IP Protocol,True,False,721,721,0.0
+FTP_EXP1.csv,IP Version,True,False,721,721,0.0
+FTP_EXP1.csv,IP DSCP Field,True,False,721,721,0.0
+FTP_EXP1.csv,IP Checksum,True,False,721,721,0.0
+FTP_EXP1.csv,TCP Source Port,True,False,721,721,0.0
+FTP_EXP1.csv,TCP Destination Port,True,False,721,721,0.0
+FTP_EXP1.csv,TCP Length,True,False,721,721,0.0
+FTP_EXP1.csv,TCP Sequence Number,True,False,721,721,0.0
+FTP_EXP1.csv,TCP Acknowledgment Number,True,False,721,721,0.0
+FTP_EXP1.csv,TCP Flags,True,False,721,721,0.0
+FTP_EXP1.csv,TCP SYN Flag,True,False,721,721,0.0
+FTP_EXP1.csv,TCP ACK Flag,True,False,721,721,0.0
+FTP_EXP1.csv,TCP FIN Flag,True,False,721,721,0.0
+FTP_EXP1.csv,TCP RST Flag,True,False,721,721,0.0
+FTP_EXP1.csv,TCP Window Size,True,False,721,721,0.0
+FTP_EXP1.csv,TCP Checksum,True,False,721,721,0.0
+FTP_EXP1.csv,TCP Stream,True,False,721,721,0.0
+FTP_EXP1.csv,deltatime,True,False,721,721,0.0
+Fuzzing.csv,No.,True,False,1176,1176,0.0
+Fuzzing.csv,Time,True,False,1176,1176,0.0
+Fuzzing.csv,Source,True,False,1176,1176,0.0
+Fuzzing.csv,Destination,True,False,1176,1176,0.0
+Fuzzing.csv,Protocol,True,False,1176,1176,0.0
+Fuzzing.csv,Length,True,False,1176,1176,0.0
+Fuzzing.csv,Info,True,False,1176,1176,0.0
+Fuzzing.csv,frame number,True,False,1176,1176,0.0
+Fuzzing.csv,frame length,True,False,1176,1176,0.0
+Fuzzing.csv,Frame Time,True,False,1176,1176,0.0
+Fuzzing.csv,Frame Time (Epoch),True,False,1176,1176,0.0
+Fuzzing.csv,Frame Protocols,True,False,1176,1176,0.0
+Fuzzing.csv,Ethernet Source,True,False,1176,1176,0.0
+Fuzzing.csv,Ethernet Destination,True,False,1176,1176,0.0
+Fuzzing.csv,Ethernet Type,True,False,1176,1176,0.0
+Fuzzing.csv,IP Source,True,False,1176,1176,0.0
+Fuzzing.csv,IP Destination,True,False,1176,1176,0.0
+Fuzzing.csv,IP Length,True,False,1176,1176,0.0
+Fuzzing.csv,IP TTL,True,False,1176,1176,0.0
+Fuzzing.csv,IP Flags,True,False,1176,1176,0.0
+Fuzzing.csv,IP Fragment Offset,True,False,1176,1176,0.0
+Fuzzing.csv,IP Protocol,True,False,1176,1176,0.0
+Fuzzing.csv,IP Version,True,False,1176,1176,0.0
+Fuzzing.csv,IP DSCP Field,True,False,1176,1176,0.0
+Fuzzing.csv,IP Checksum,True,False,1176,1176,0.0
+ICMP-Flood.csv,No.,True,False,2401,2401,0.0
+ICMP-Flood.csv,Time,True,False,2401,2401,0.0
+ICMP-Flood.csv,Source,True,False,2401,2401,0.0
+ICMP-Flood.csv,Destination,True,False,2401,2401,0.0
+ICMP-Flood.csv,Protocol,True,False,2401,2401,0.0
+ICMP-Flood.csv,Length,True,False,2401,2401,0.0
+ICMP-Flood.csv,Info,True,False,2401,2401,0.0
+ICMP-Flood.csv,frame number,True,False,2401,2401,0.0
+ICMP-Flood.csv,frame length,True,False,2401,2401,0.0
+ICMP-Flood.csv,Frame Time,True,False,2401,2401,0.0
+ICMP-Flood.csv,Frame Time (Epoch),True,False,2401,2401,0.0
+ICMP-Flood.csv,Frame Protocols,True,False,2401,2401,0.0
+ICMP-Flood.csv,Ethernet Source,True,False,2401,2401,0.0
+ICMP-Flood.csv,Ethernet Destination,True,False,2401,2401,0.0
+ICMP-Flood.csv,Ethernet Type,True,False,2401,2401,0.0
+ICMP-Flood.csv,IP Source,True,False,2401,2401,0.0
+ICMP-Flood.csv,IP Destination,True,False,2401,2401,0.0
+ICMP-Flood.csv,IP Length,True,False,2401,2401,0.0
+ICMP-Flood.csv,IP TTL,True,False,2401,2401,0.0
+ICMP-Flood.csv,IP Flags,True,False,2401,2401,0.0
+ICMP-Flood.csv,IP Fragment Offset,True,False,2401,2401,0.0
+ICMP-Flood.csv,IP Protocol,True,False,2401,2401,0.0
+ICMP-Flood.csv,IP Version,True,False,2401,2401,0.0
+ICMP-Flood.csv,IP DSCP Field,True,False,2401,2401,0.0
+ICMP-Flood.csv,IP Checksum,True,False,2401,2401,0.0
+ICMP-Flood.csv,ICMP Type,True,False,2401,2401,0.0
+ICMP-Flood.csv,ICMP Checksum,True,False,2401,2401,0.0
+MITM-ARP Spoofing.csv,No.,True,False,969,969,0.0
+MITM-ARP Spoofing.csv,Time,True,False,969,969,0.0
+MITM-ARP Spoofing.csv,Source,True,False,969,969,0.0
+MITM-ARP Spoofing.csv,Destination,True,False,969,969,0.0
+MITM-ARP Spoofing.csv,Protocol,True,False,969,969,0.0
+MITM-ARP Spoofing.csv,Length,True,False,969,969,0.0
+MITM-ARP Spoofing.csv,Info,True,False,969,969,0.0
+MITM-ARP Spoofing.csv,frame number,True,False,969,969,0.0
+MITM-ARP Spoofing.csv,frame length,True,False,969,969,0.0
+MITM-ARP Spoofing.csv,Frame Time,True,False,969,969,0.0
+MITM-ARP Spoofing.csv,Frame Time (Epoch),True,False,969,969,0.0
+MITM-ARP Spoofing.csv,Frame Protocols,True,False,969,969,0.0
+MITM-ARP Spoofing.csv,Ethernet Source,True,False,969,969,0.0
+MITM-ARP Spoofing.csv,Ethernet Destination,True,False,969,969,0.0
+MITM-ARP Spoofing.csv,Ethernet Type,True,False,969,969,0.0
+SQL Injection.csv,No.,True,False,271,271,0.0
+SQL Injection.csv,Time,True,False,271,271,0.0
+SQL Injection.csv,Source,True,False,271,271,0.0
+SQL Injection.csv,Destination,True,False,271,271,0.0
+SQL Injection.csv,Protocol,True,False,271,271,0.0
+SQL Injection.csv,Length,True,False,271,271,0.0
+SQL Injection.csv,Info,True,False,271,271,0.0
+SQL Injection.csv,frame number,True,False,271,271,0.0
+SQL Injection.csv,frame length,True,False,271,271,0.0
+SQL Injection.csv,Frame Time,True,False,271,271,0.0
+SQL Injection.csv,Frame Time (Epoch),True,False,271,271,0.0
+SQL Injection.csv,Frame Protocols,True,False,271,271,0.0
+SQL Injection.csv,Ethernet Source,True,False,271,271,0.0
+SQL Injection.csv,Ethernet Destination,True,False,271,271,0.0
+SQL Injection.csv,Ethernet Type,True,False,271,271,0.0
+SQL-Injection2.csv,No.,True,False,5000,5000,0.0
+SQL-Injection2.csv,Time,True,False,5000,5000,0.0
+SQL-Injection2.csv,Source,True,False,5000,5000,0.0
+SQL-Injection2.csv,Destination,True,False,5000,5000,0.0
+SQL-Injection2.csv,Protocol,True,False,5000,5000,0.0
+SQL-Injection2.csv,Length,True,False,5000,5000,0.0
+SQL-Injection2.csv,Info,True,False,5000,5000,0.0
+SQL-Injection2.csv,frame number,True,False,5000,5000,0.0
+SQL-Injection2.csv,frame length,True,False,5000,5000,0.0
+SQL-Injection2.csv,Frame Time,True,False,5000,5000,0.0
+SQL-Injection2.csv,Frame Time (Epoch),True,False,5000,5000,0.0
+SQL-Injection2.csv,Frame Protocols,True,False,5000,5000,0.0
+SQL-Injection2.csv,Ethernet Source,True,False,5000,5000,0.0
+SQL-Injection2.csv,Ethernet Destination,True,False,5000,5000,0.0
+SQL-Injection2.csv,Ethernet Type,True,False,5000,5000,0.0
+SQLinjection-UPDATED.csv,No.,True,False,2696,2696,0.0
+SQLinjection-UPDATED.csv,Time,True,False,2696,2696,0.0
+SQLinjection-UPDATED.csv,Source,True,False,2696,2696,0.0
+SQLinjection-UPDATED.csv,Destination,True,False,2696,2696,0.0
+SQLinjection-UPDATED.csv,Protocol,True,False,2696,2696,0.0
+SQLinjection-UPDATED.csv,Length,True,False,2696,2696,0.0
+SQLinjection-UPDATED.csv,Info,True,False,2696,2696,0.0
+SQLinjection-UPDATED.csv,frame number,True,False,2696,2696,0.0
+SQLinjection-UPDATED.csv,frame length,True,False,2696,2696,0.0
+SQLinjection-UPDATED.csv,Frame Time,True,False,2696,2696,0.0
+SQLinjection-UPDATED.csv,Frame Time (Epoch),True,False,2696,2696,0.0
+SQLinjection-UPDATED.csv,Frame Protocols,True,False,2696,2696,0.0
+SQLinjection-UPDATED.csv,Ethernet Source,True,False,2696,2696,0.0
+SQLinjection-UPDATED.csv,Ethernet Destination,True,False,2696,2696,0.0
+SQLinjection-UPDATED.csv,Ethernet Type,True,False,2696,2696,0.0
+SQLinjection-UPDATED.csv,IP Source,True,False,2696,2696,0.0
+SQLinjection-UPDATED.csv,IP Destination,True,False,2696,2696,0.0
+SQLinjection-UPDATED.csv,IP Length,True,False,2696,2696,0.0
+SQLinjection-UPDATED.csv,IP TTL,True,False,2696,2696,0.0
+SQLinjection-UPDATED.csv,IP Flags,True,False,2696,2696,0.0
+SQLinjection-UPDATED.csv,IP Fragment Offset,True,False,2696,2696,0.0
+SQLinjection-UPDATED.csv,IP Protocol,True,False,2696,2696,0.0
+SQLinjection-UPDATED.csv,IP Version,True,False,2696,2696,0.0
+SQLinjection-UPDATED.csv,IP DSCP Field,True,False,2696,2696,0.0
+SQLinjection-UPDATED.csv,IP Checksum,True,False,2696,2696,0.0
+SYN-Flood.csv,No.,True,False,1999,1999,0.0
+SYN-Flood.csv,Time,True,False,1999,1999,0.0
+SYN-Flood.csv,Source,True,False,1999,1999,0.0
+SYN-Flood.csv,Destination,True,False,1999,1999,0.0
+SYN-Flood.csv,Protocol,True,False,1999,1999,0.0
+SYN-Flood.csv,Length,True,False,1999,1999,0.0
+SYN-Flood.csv,Info,True,False,1999,1999,0.0
+SYN-Flood.csv,frame number,True,False,1999,1999,0.0
+SYN-Flood.csv,frame length,True,False,1999,1999,0.0
+SYN-Flood.csv,Frame Time,True,False,1999,1999,0.0
+SYN-Flood.csv,Frame Time (Epoch),True,False,1999,1999,0.0
+SYN-Flood.csv,Frame Protocols,True,False,1999,1999,0.0
+SYN-Flood.csv,Ethernet Source,True,False,1999,1999,0.0
+SYN-Flood.csv,Ethernet Destination,True,False,1999,1999,0.0
+SYN-Flood.csv,Ethernet Type,True,False,1999,1999,0.0
+SYN-Flood.csv,IP Source,True,False,1999,1999,0.0
+SYN-Flood.csv,IP Destination,True,False,1999,1999,0.0
+SYN-Flood.csv,IP Length,True,False,1999,1999,0.0
+SYN-Flood.csv,IP TTL,True,False,1999,1999,0.0
+SYN-Flood.csv,IP Flags,True,False,1999,1999,0.0
+SYN-Flood.csv,IP Fragment Offset,True,False,1999,1999,0.0
+SYN-Flood.csv,IP Protocol,True,False,1999,1999,0.0
+SYN-Flood.csv,IP Version,True,False,1999,1999,0.0
+SYN-Flood.csv,IP DSCP Field,True,False,1999,1999,0.0
+SYN-Flood.csv,IP Checksum,True,False,1999,1999,0.0
+SYN-Flood.csv,TCP Source Port,True,False,1999,1999,0.0
+SYN-Flood.csv,TCP Destination Port,True,False,1999,1999,0.0
+SYN-Flood.csv,TCP Length,True,False,1999,1999,0.0
+SYN-Flood.csv,TCP Sequence Number,True,False,1999,1999,0.0
+SYN-Flood.csv,TCP Acknowledgment Number,True,False,1999,1999,0.0
+SYN-Flood.csv,TCP Flags,True,False,1999,1999,0.0
+SYN-Flood.csv,TCP SYN Flag,True,False,1999,1999,0.0
+SYN-Flood.csv,TCP ACK Flag,True,False,1999,1999,0.0
+SYN-Flood.csv,TCP FIN Flag,True,False,1999,1999,0.0
+SYN-Flood.csv,TCP RST Flag,True,False,1999,1999,0.0
+SYN-Flood.csv,TCP Window Size,True,False,1999,1999,0.0
+SYN-Flood.csv,TCP Checksum,True,False,1999,1999,0.0
+SYN-Flood.csv,TCP Stream,True,False,1999,1999,0.0
+SYN-Flood.csv,deltatime,True,False,1999,1999,0.0
+XSS-1.csv,No.,True,False,2318,2318,0.0
+XSS-1.csv,Time,True,False,2318,2318,0.0
+XSS-1.csv,Source,True,False,2318,2318,0.0
+XSS-1.csv,Destination,True,False,2318,2318,0.0
+XSS-1.csv,Protocol,True,False,2318,2318,0.0
+XSS-1.csv,Length,True,False,2318,2318,0.0
+XSS-1.csv,Info,True,False,2318,2318,0.0
+XSS-1.csv,frame number,True,False,2318,2318,0.0
+XSS-1.csv,frame length,True,False,2318,2318,0.0
+XSS-1.csv,Frame Time,True,False,2318,2318,0.0
+XSS-1.csv,Frame Time (Epoch),True,False,2318,2318,0.0
+XSS-1.csv,Frame Protocols,True,False,2318,2318,0.0
+XSS-1.csv,Ethernet Source,True,False,2318,2318,0.0
+XSS-1.csv,Ethernet Destination,True,False,2318,2318,0.0
+XSS-1.csv,Ethernet Type,True,False,2318,2318,0.0
+XSS-2.csv,No.,True,False,2131,2131,0.0
+XSS-2.csv,Time,True,False,2131,2131,0.0
+XSS-2.csv,Source,True,False,2131,2131,0.0
+XSS-2.csv,Destination,True,False,2131,2131,0.0
+XSS-2.csv,Protocol,True,False,2131,2131,0.0
+XSS-2.csv,Length,True,False,2131,2131,0.0
+XSS-2.csv,Info,True,False,2131,2131,0.0
+XSS-2.csv,frame number,True,False,2131,2131,0.0
+XSS-2.csv,frame length,True,False,2131,2131,0.0
+XSS-2.csv,Frame Time,True,False,2131,2131,0.0
+XSS-2.csv,Frame Time (Epoch),True,False,2131,2131,0.0
+XSS-2.csv,Frame Protocols,True,False,2131,2131,0.0
+XSS-2.csv,Ethernet Source,True,False,2131,2131,0.0
+XSS-2.csv,Ethernet Destination,True,False,2131,2131,0.0
+XSS-2.csv,Ethernet Type,True,False,2131,2131,0.0
+normal_data.csv,No.,True,False,5000,5000,0.0
+normal_data.csv,Time,True,False,5000,5000,0.0
+normal_data.csv,Source,True,False,5000,5000,0.0
+normal_data.csv,Destination,True,False,5000,5000,0.0
+normal_data.csv,Protocol,True,False,5000,5000,0.0
+normal_data.csv,Length,True,False,5000,5000,0.0
+normal_data.csv,Info,True,False,5000,5000,0.0
+normal_data.csv,frame number,True,False,5000,5000,0.0
+normal_data.csv,frame length,True,False,5000,5000,0.0
+normal_data.csv,Frame Time,True,False,5000,5000,0.0
+normal_data.csv,Frame Time (Epoch),True,False,5000,5000,0.0
+normal_data.csv,Frame Protocols,True,False,5000,5000,0.0
+normal_data.csv,Ethernet Source,True,False,5000,5000,0.0
+normal_data.csv,Ethernet Destination,True,False,5000,5000,0.0
+normal_data.csv,Ethernet Type,True,False,5000,5000,0.0
+10.csv,deltatime,False,True,1219,0,
+12.csv,deltatime,False,True,1398,0,
+3.csv,deltatime,False,True,3182,0,
+5.csv,deltatime,False,True,1357,0,
+6.csv,deltatime,False,True,1623,0,
+7.csv,deltatime,False,True,2789,0,
+9.csv,deltatime,False,True,2128,0,
+DOS_csvvvv.csv,frame number,False,True,3693,0,
+DOS_csvvvv.csv,deltatime,False,True,3693,0,
+Fuzzing.csv,deltatime,False,True,1176,0,
+ICMP-Flood.csv,deltatime,False,True,2401,0,
+MITM-ARP Spoofing.csv,deltatime,False,True,969,0,
+SQL Injection.csv,deltatime,False,True,271,0,
+SQL-Injection2.csv,deltatime,False,True,5000,0,
+SQLinjection-UPDATED.csv,deltatime,False,True,2696,0,
+XSS-1.csv,deltatime,False,True,2318,0,
+XSS-2.csv,deltatime,False,True,2131,0,
+normal_data.csv,deltatime,False,True,5000,0,

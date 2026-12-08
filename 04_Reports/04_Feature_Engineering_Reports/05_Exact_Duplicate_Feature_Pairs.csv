@@ -1,0 +1,61 @@
+﻿File Name,Feature 1,Feature 2,Rows Compared,Non-Missing Values Feature 1,Non-Missing Values Feature 2,Exact Match Including Missingness,Comparison Scope
+10.csv,Length,frame length,1219,1219,1219,True,EDA sample within source file; not full raw dataset
+12.csv,Length,frame length,1398,1398,1398,True,EDA sample within source file; not full raw dataset
+3.csv,Length,frame length,3182,3182,3182,True,EDA sample within source file; not full raw dataset
+5.csv,Source,IP Source,1357,1357,1357,True,EDA sample within source file; not full raw dataset
+5.csv,Destination,IP Destination,1357,1357,1357,True,EDA sample within source file; not full raw dataset
+5.csv,Length,frame length,1357,1357,1357,True,EDA sample within source file; not full raw dataset
+6.csv,Length,frame length,1623,1623,1623,True,EDA sample within source file; not full raw dataset
+7.csv,Source,IP Source,2789,2789,2789,True,EDA sample within source file; not full raw dataset
+7.csv,Destination,IP Destination,2789,2789,2789,True,EDA sample within source file; not full raw dataset
+7.csv,Length,frame length,2789,2789,2789,True,EDA sample within source file; not full raw dataset
+9.csv,Source,IP Source,2128,2128,2128,True,EDA sample within source file; not full raw dataset
+9.csv,Destination,IP Destination,2128,2128,2128,True,EDA sample within source file; not full raw dataset
+9.csv,Length,frame length,2128,2128,2128,True,EDA sample within source file; not full raw dataset
+9.csv,UDP Source Port,UDP Destination Port,2128,4,4,True,EDA sample within source file; not full raw dataset
+DDOS ICMP.csv,Source,IP Source,2000,2000,2000,True,EDA sample within source file; not full raw dataset
+DDOS ICMP.csv,Destination,IP Destination,2000,2000,2000,True,EDA sample within source file; not full raw dataset
+DDOS ICMP.csv,Protocol,IP Protocol,2000,2000,2000,True,EDA sample within source file; not full raw dataset
+DDOS ICMP.csv,Length,frame length,2000,2000,2000,True,EDA sample within source file; not full raw dataset
+DDOS ICMP.csv,IP Flags,IP DSCP Field,2000,2000,2000,True,EDA sample within source file; not full raw dataset
+DDOSRAW.csv,Source,IP Source,3265,3265,3265,True,EDA sample within source file; not full raw dataset
+DDOSRAW.csv,Destination,IP Destination,3265,3265,3265,True,EDA sample within source file; not full raw dataset
+DDOSRAW.csv,Protocol,IP Protocol,3265,3265,3265,True,EDA sample within source file; not full raw dataset
+DDOSRAW.csv,Length,frame length,3265,3265,3265,True,EDA sample within source file; not full raw dataset
+DDOSRAW.csv,IP Flags,IP DSCP Field,3265,3265,3265,True,EDA sample within source file; not full raw dataset
+DDOSRAW.csv,TCP Source Port,TCP Destination Port,3265,3265,3265,True,EDA sample within source file; not full raw dataset
+DDOSRAW.csv,TCP Source Port,TCP Window Size,3265,3265,3265,True,EDA sample within source file; not full raw dataset
+DDOSRAW.csv,TCP Destination Port,TCP Window Size,3265,3265,3265,True,EDA sample within source file; not full raw dataset
+DDOSRAW.csv,TCP Sequence Number,TCP Acknowledgment Number,3265,3265,3265,True,EDA sample within source file; not full raw dataset
+DDOSRAW.csv,TCP SYN Flag,TCP FIN Flag,3265,3265,3265,True,EDA sample within source file; not full raw dataset
+DDOSRAW.csv,TCP SYN Flag,TCP RST Flag,3265,3265,3265,True,EDA sample within source file; not full raw dataset
+DDOSRAW.csv,TCP FIN Flag,TCP RST Flag,3265,3265,3265,True,EDA sample within source file; not full raw dataset
+DOS_csvvvv.csv,Source,IP Source,3693,3693,3693,True,EDA sample within source file; not full raw dataset
+DOS_csvvvv.csv,Destination,IP Destination,3693,3693,3693,True,EDA sample within source file; not full raw dataset
+DOS_csvvvv.csv,Length,frame length,3693,3693,3693,True,EDA sample within source file; not full raw dataset
+FTP_EXP1.csv,Source,IP Source,721,721,721,True,EDA sample within source file; not full raw dataset
+FTP_EXP1.csv,Destination,IP Destination,721,721,721,True,EDA sample within source file; not full raw dataset
+FTP_EXP1.csv,Length,frame length,721,721,721,True,EDA sample within source file; not full raw dataset
+Fuzzing.csv,Source,IP Source,1176,1176,1176,True,EDA sample within source file; not full raw dataset
+Fuzzing.csv,Destination,IP Destination,1176,1176,1176,True,EDA sample within source file; not full raw dataset
+Fuzzing.csv,Length,frame length,1176,1176,1176,True,EDA sample within source file; not full raw dataset
+Fuzzing.csv,UDP Source Port,UDP Destination Port,1176,1,1,True,EDA sample within source file; not full raw dataset
+ICMP-Flood.csv,Source,IP Source,2401,2401,2401,True,EDA sample within source file; not full raw dataset
+ICMP-Flood.csv,Destination,IP Destination,2401,2401,2401,True,EDA sample within source file; not full raw dataset
+ICMP-Flood.csv,Protocol,IP Protocol,2401,2401,2401,True,EDA sample within source file; not full raw dataset
+ICMP-Flood.csv,Length,frame length,2401,2401,2401,True,EDA sample within source file; not full raw dataset
+ICMP-Flood.csv,IP Flags,IP DSCP Field,2401,2401,2401,True,EDA sample within source file; not full raw dataset
+MITM-ARP Spoofing.csv,Protocol,Ethernet Type,969,969,969,True,EDA sample within source file; not full raw dataset
+MITM-ARP Spoofing.csv,Length,frame length,969,969,969,True,EDA sample within source file; not full raw dataset
+SQL Injection.csv,Length,frame length,271,271,271,True,EDA sample within source file; not full raw dataset
+SQL-Injection2.csv,Length,frame length,5000,5000,5000,True,EDA sample within source file; not full raw dataset
+SQLinjection-UPDATED.csv,Source,IP Source,2696,2696,2696,True,EDA sample within source file; not full raw dataset
+SQLinjection-UPDATED.csv,Destination,IP Destination,2696,2696,2696,True,EDA sample within source file; not full raw dataset
+SQLinjection-UPDATED.csv,Length,frame length,2696,2696,2696,True,EDA sample within source file; not full raw dataset
+SYN-Flood.csv,Source,IP Source,1999,1999,1999,True,EDA sample within source file; not full raw dataset
+SYN-Flood.csv,Destination,IP Destination,1999,1999,1999,True,EDA sample within source file; not full raw dataset
+SYN-Flood.csv,Length,frame length,1999,1999,1999,True,EDA sample within source file; not full raw dataset
+SYN-Flood.csv,TCP ACK Flag,TCP RST Flag,1999,1999,1999,True,EDA sample within source file; not full raw dataset
+XSS-1.csv,Length,frame length,2318,2318,2318,True,EDA sample within source file; not full raw dataset
+XSS-2.csv,Length,frame length,2131,2131,2131,True,EDA sample within source file; not full raw dataset
+normal_data.csv,Length,frame length,5000,5000,5000,True,EDA sample within source file; not full raw dataset

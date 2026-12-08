@@ -1,0 +1,247 @@
+﻿File Name,Feature,Review Reasons,Unique Values,Non-Missing Values
+10.csv,No.,Identifier/sequence-like name — assess leakage and generalization; High cardinality — assess encoding and generalization,1219,1219
+10.csv,Time,"Time-related field — assess format, meaning, and temporal leakage; High cardinality — assess encoding and generalization",1219,1219
+10.csv,Info,High cardinality — assess encoding and generalization,1202,1219
+10.csv,frame number,Identifier/sequence-like name — assess leakage and generalization; High cardinality — assess encoding and generalization,1219,1219
+10.csv,Frame Time,"Time-related field — assess format, meaning, and temporal leakage; High cardinality — assess encoding and generalization",1219,1219
+10.csv,Frame Time (Epoch),"Time-related field — assess format, meaning, and temporal leakage; High cardinality — assess encoding and generalization",1219,1219
+10.csv,TCP Sequence Number,Identifier/sequence-like name — assess leakage and generalization,93,1157
+10.csv,TCP Acknowledgment Number,Identifier/sequence-like name — assess leakage and generalization,72,1157
+10.csv,TCP Checksum,High cardinality — assess encoding and generalization,1148,1157
+10.csv,TCP Stream,Identifier/sequence-like name — assess leakage and generalization,1024,1157
+10.csv,UDP Checksum,High cardinality — assess encoding and generalization,57,57
+10.csv,deltatime,"Time-related field — assess format, meaning, and temporal leakage",0,0
+12.csv,No.,Identifier/sequence-like name — assess leakage and generalization; High cardinality — assess encoding and generalization,1398,1398
+12.csv,Time,"Time-related field — assess format, meaning, and temporal leakage; High cardinality — assess encoding and generalization",1398,1398
+12.csv,frame number,Identifier/sequence-like name — assess leakage and generalization; High cardinality — assess encoding and generalization,1398,1398
+12.csv,Frame Time,"Time-related field — assess format, meaning, and temporal leakage; High cardinality — assess encoding and generalization",1398,1398
+12.csv,Frame Time (Epoch),"Time-related field — assess format, meaning, and temporal leakage; High cardinality — assess encoding and generalization",1397,1398
+12.csv,IP Checksum,High cardinality — assess encoding and generalization,1301,1385
+12.csv,TCP Sequence Number,Identifier/sequence-like name — assess leakage and generalization,27,1289
+12.csv,TCP Acknowledgment Number,Identifier/sequence-like name — assess leakage and generalization,31,1289
+12.csv,TCP Checksum,High cardinality — assess encoding and generalization,1277,1289
+12.csv,TCP Stream,Identifier/sequence-like name — assess leakage and generalization,1144,1289
+12.csv,UDP Checksum,High cardinality — assess encoding and generalization,96,96
+12.csv,deltatime,"Time-related field — assess format, meaning, and temporal leakage",0,0
+3.csv,No.,Identifier/sequence-like name — assess leakage and generalization; High cardinality — assess encoding and generalization,3182,3182
+3.csv,Time,"Time-related field — assess format, meaning, and temporal leakage; High cardinality — assess encoding and generalization",3182,3182
+3.csv,frame number,Identifier/sequence-like name — assess leakage and generalization; High cardinality — assess encoding and generalization,3182,3182
+3.csv,Frame Time,"Time-related field — assess format, meaning, and temporal leakage; High cardinality — assess encoding and generalization",3182,3182
+3.csv,Frame Time (Epoch),"Time-related field — assess format, meaning, and temporal leakage; High cardinality — assess encoding and generalization",3111,3182
+3.csv,IP Source,High cardinality — assess encoding and generalization,3182,3182
+3.csv,IP Checksum,High cardinality — assess encoding and generalization,3154,3182
+3.csv,TCP Sequence Number,Identifier/sequence-like name — assess leakage and generalization,0,0
+3.csv,TCP Acknowledgment Number,Identifier/sequence-like name — assess leakage and generalization,0,0
+3.csv,TCP Stream,Identifier/sequence-like name — assess leakage and generalization,0,0
+3.csv,UDP Source Port,High cardinality — assess encoding and generalization,3119,3182
+3.csv,UDP Checksum,High cardinality — assess encoding and generalization,3085,3182
+3.csv,ICMP Checksum,High cardinality — assess encoding and generalization,1475,1496
+3.csv,deltatime,"Time-related field — assess format, meaning, and temporal leakage",0,0
+5.csv,No.,Identifier/sequence-like name — assess leakage and generalization; High cardinality — assess encoding and generalization,1357,1357
+5.csv,Time,"Time-related field — assess format, meaning, and temporal leakage; High cardinality — assess encoding and generalization",1357,1357
+5.csv,Info,High cardinality — assess encoding and generalization,1355,1357
+5.csv,frame number,Identifier/sequence-like name — assess leakage and generalization; High cardinality — assess encoding and generalization,1357,1357
+5.csv,Frame Time,"Time-related field — assess format, meaning, and temporal leakage; High cardinality — assess encoding and generalization",1357,1357
+5.csv,Frame Time (Epoch),"Time-related field — assess format, meaning, and temporal leakage",45,1357
+5.csv,TCP Sequence Number,Identifier/sequence-like name — assess leakage and generalization,16,1352
+5.csv,TCP Acknowledgment Number,Identifier/sequence-like name — assess leakage and generalization,22,1352
+5.csv,TCP Checksum,High cardinality — assess encoding and generalization,1342,1352
+5.csv,TCP Stream,Identifier/sequence-like name — assess leakage and generalization; High cardinality — assess encoding and generalization,1343,1352
+5.csv,deltatime,"Time-related field — assess format, meaning, and temporal leakage",0,0
+6.csv,No.,Identifier/sequence-like name — assess leakage and generalization; High cardinality — assess encoding and generalization,1623,1623
+6.csv,Time,"Time-related field — assess format, meaning, and temporal leakage; High cardinality — assess encoding and generalization",1623,1623
+6.csv,Info,High cardinality — assess encoding and generalization,1595,1623
+6.csv,frame number,Identifier/sequence-like name — assess leakage and generalization; High cardinality — assess encoding and generalization,1623,1623
+6.csv,Frame Time,"Time-related field — assess format, meaning, and temporal leakage; High cardinality — assess encoding and generalization",1623,1623
+6.csv,Frame Time (Epoch),"Time-related field — assess format, meaning, and temporal leakage; High cardinality — assess encoding and generalization",1614,1623
+6.csv,TCP Sequence Number,Identifier/sequence-like name — assess leakage and generalization,805,1566
+6.csv,TCP Acknowledgment Number,Identifier/sequence-like name — assess leakage and generalization,521,1566
+6.csv,TCP Stream,Identifier/sequence-like name — assess leakage and generalization,337,1566
+6.csv,UDP Destination Port,High cardinality — assess encoding and generalization,51,56
+6.csv,UDP Checksum,High cardinality — assess encoding and generalization,56,56
+6.csv,deltatime,"Time-related field — assess format, meaning, and temporal leakage",0,0
+7.csv,No.,Identifier/sequence-like name — assess leakage and generalization; High cardinality — assess encoding and generalization,2789,2789
+7.csv,Time,"Time-related field — assess format, meaning, and temporal leakage; High cardinality — assess encoding and generalization",2789,2789
+7.csv,Info,High cardinality — assess encoding and generalization,2524,2789
+7.csv,frame number,Identifier/sequence-like name — assess leakage and generalization; High cardinality — assess encoding and generalization,2789,2789
+7.csv,Frame Time,"Time-related field — assess format, meaning, and temporal leakage; High cardinality — assess encoding and generalization",2789,2789
+7.csv,Frame Time (Epoch),"Time-related field — assess format, meaning, and temporal leakage; High cardinality — assess encoding and generalization",2783,2789
+7.csv,TCP Sequence Number,Identifier/sequence-like name — assess leakage and generalization,46,2788
+7.csv,TCP Acknowledgment Number,Identifier/sequence-like name — assess leakage and generalization,48,2788
+7.csv,TCP Checksum,High cardinality — assess encoding and generalization,2732,2788
+7.csv,TCP Stream,Identifier/sequence-like name — assess leakage and generalization; High cardinality — assess encoding and generalization,2661,2788
+7.csv,HTTP Request URI,High cardinality — assess encoding and generalization,292,292
+7.csv,HTTP Full URI,High cardinality — assess encoding and generalization,292,292
+7.csv,deltatime,"Time-related field — assess format, meaning, and temporal leakage",0,0
+9.csv,No.,Identifier/sequence-like name — assess leakage and generalization; High cardinality — assess encoding and generalization,2128,2128
+9.csv,Time,"Time-related field — assess format, meaning, and temporal leakage; High cardinality — assess encoding and generalization",2128,2128
+9.csv,frame number,Identifier/sequence-like name — assess leakage and generalization; High cardinality — assess encoding and generalization,2128,2128
+9.csv,Frame Time,"Time-related field — assess format, meaning, and temporal leakage; High cardinality — assess encoding and generalization",2128,2128
+9.csv,Frame Time (Epoch),"Time-related field — assess format, meaning, and temporal leakage",1764,2128
+9.csv,TCP Sequence Number,Identifier/sequence-like name — assess leakage and generalization,1087,2124
+9.csv,TCP Acknowledgment Number,Identifier/sequence-like name — assess leakage and generalization,1115,2124
+9.csv,TCP Checksum,High cardinality — assess encoding and generalization,2063,2124
+9.csv,TCP Stream,Identifier/sequence-like name — assess leakage and generalization,45,2124
+9.csv,deltatime,"Time-related field — assess format, meaning, and temporal leakage",0,0
+DDOS ICMP.csv,No.,Identifier/sequence-like name — assess leakage and generalization; High cardinality — assess encoding and generalization,2000,2000
+DDOS ICMP.csv,Time,"Time-related field — assess format, meaning, and temporal leakage; High cardinality — assess encoding and generalization",2000,2000
+DDOS ICMP.csv,Info,High cardinality — assess encoding and generalization,2000,2000
+DDOS ICMP.csv,frame number,Identifier/sequence-like name — assess leakage and generalization; High cardinality — assess encoding and generalization,2000,2000
+DDOS ICMP.csv,Frame Time,"Time-related field — assess format, meaning, and temporal leakage; High cardinality — assess encoding and generalization",2000,2000
+DDOS ICMP.csv,Frame Time (Epoch),"Time-related field — assess format, meaning, and temporal leakage; High cardinality — assess encoding and generalization",1998,2000
+DDOS ICMP.csv,IP Checksum,High cardinality — assess encoding and generalization,1976,2000
+DDOS ICMP.csv,TCP Sequence Number,Identifier/sequence-like name — assess leakage and generalization,0,0
+DDOS ICMP.csv,TCP Acknowledgment Number,Identifier/sequence-like name — assess leakage and generalization,0,0
+DDOS ICMP.csv,TCP Stream,Identifier/sequence-like name — assess leakage and generalization,0,0
+DDOS ICMP.csv,ICMP Checksum,High cardinality — assess encoding and generalization,1978,2000
+DDOS ICMP.csv,deltatime,"Time-related field — assess format, meaning, and temporal leakage",0,0
+DDOSRAW.csv,No.,Identifier/sequence-like name — assess leakage and generalization; High cardinality — assess encoding and generalization,3265,3265
+DDOSRAW.csv,Time,"Time-related field — assess format, meaning, and temporal leakage; High cardinality — assess encoding and generalization",3265,3265
+DDOSRAW.csv,frame number,Identifier/sequence-like name — assess leakage and generalization; High cardinality — assess encoding and generalization,3265,3265
+DDOSRAW.csv,Frame Time,"Time-related field — assess format, meaning, and temporal leakage; High cardinality — assess encoding and generalization",3265,3265
+DDOSRAW.csv,Frame Time (Epoch),"Time-related field — assess format, meaning, and temporal leakage; High cardinality — assess encoding and generalization",3258,3265
+DDOSRAW.csv,IP Checksum,High cardinality — assess encoding and generalization,3182,3265
+DDOSRAW.csv,TCP Sequence Number,Identifier/sequence-like name — assess leakage and generalization,1,3265
+DDOSRAW.csv,TCP Acknowledgment Number,Identifier/sequence-like name — assess leakage and generalization,1,3265
+DDOSRAW.csv,TCP Stream,Identifier/sequence-like name — assess leakage and generalization,1,3265
+DDOSRAW.csv,deltatime,"Time-related field — assess format, meaning, and temporal leakage",2200,3265
+DOS_csvvvv.csv,No.,Identifier/sequence-like name — assess leakage and generalization; High cardinality — assess encoding and generalization,3693,3693
+DOS_csvvvv.csv,Time,"Time-related field — assess format, meaning, and temporal leakage; High cardinality — assess encoding and generalization",3641,3693
+DOS_csvvvv.csv,Info,High cardinality — assess encoding and generalization,3458,3693
+DOS_csvvvv.csv,frame number,Identifier/sequence-like name — assess leakage and generalization,0,0
+DOS_csvvvv.csv,Frame Time,"Time-related field — assess format, meaning, and temporal leakage; High cardinality — assess encoding and generalization",3641,3693
+DOS_csvvvv.csv,Frame Time (Epoch),"Time-related field — assess format, meaning, and temporal leakage; High cardinality — assess encoding and generalization",3627,3693
+DOS_csvvvv.csv,IP Checksum,High cardinality — assess encoding and generalization,3395,3693
+DOS_csvvvv.csv,TCP Sequence Number,Identifier/sequence-like name — assess leakage and generalization,90,2786
+DOS_csvvvv.csv,TCP Acknowledgment Number,Identifier/sequence-like name — assess leakage and generalization,86,2786
+DOS_csvvvv.csv,TCP Checksum,High cardinality — assess encoding and generalization,2516,2786
+DOS_csvvvv.csv,TCP Stream,Identifier/sequence-like name — assess leakage and generalization; High cardinality — assess encoding and generalization,2582,2786
+DOS_csvvvv.csv,ICMP Checksum,High cardinality — assess encoding and generalization,904,906
+DOS_csvvvv.csv,HTTP Request URI,High cardinality — assess encoding and generalization,236,236
+DOS_csvvvv.csv,HTTP Full URI,High cardinality — assess encoding and generalization,236,236
+DOS_csvvvv.csv,deltatime,"Time-related field — assess format, meaning, and temporal leakage",0,0
+FTP_EXP1.csv,No.,Identifier/sequence-like name — assess leakage and generalization; High cardinality — assess encoding and generalization,721,721
+FTP_EXP1.csv,Time,"Time-related field — assess format, meaning, and temporal leakage; High cardinality — assess encoding and generalization",721,721
+FTP_EXP1.csv,frame number,Identifier/sequence-like name — assess leakage and generalization; High cardinality — assess encoding and generalization,721,721
+FTP_EXP1.csv,Frame Time,"Time-related field — assess format, meaning, and temporal leakage; High cardinality — assess encoding and generalization",721,721
+FTP_EXP1.csv,Frame Time (Epoch),"Time-related field — assess format, meaning, and temporal leakage; High cardinality — assess encoding and generalization",717,721
+FTP_EXP1.csv,IP Checksum,High cardinality — assess encoding and generalization,666,721
+FTP_EXP1.csv,TCP Sequence Number,Identifier/sequence-like name — assess leakage and generalization,29,721
+FTP_EXP1.csv,TCP Acknowledgment Number,Identifier/sequence-like name — assess leakage and generalization,34,721
+FTP_EXP1.csv,TCP Checksum,High cardinality — assess encoding and generalization,715,721
+FTP_EXP1.csv,TCP Stream,Identifier/sequence-like name — assess leakage and generalization; High cardinality — assess encoding and generalization,652,721
+FTP_EXP1.csv,deltatime,"Time-related field — assess format, meaning, and temporal leakage; High cardinality — assess encoding and generalization",674,721
+Fuzzing.csv,No.,Identifier/sequence-like name — assess leakage and generalization; High cardinality — assess encoding and generalization,1176,1176
+Fuzzing.csv,Time,"Time-related field — assess format, meaning, and temporal leakage; High cardinality — assess encoding and generalization",1176,1176
+Fuzzing.csv,frame number,Identifier/sequence-like name — assess leakage and generalization; High cardinality — assess encoding and generalization,1176,1176
+Fuzzing.csv,Frame Time,"Time-related field — assess format, meaning, and temporal leakage; High cardinality — assess encoding and generalization",1176,1176
+Fuzzing.csv,Frame Time (Epoch),"Time-related field — assess format, meaning, and temporal leakage",180,1176
+Fuzzing.csv,IP Checksum,High cardinality — assess encoding and generalization,1156,1176
+Fuzzing.csv,TCP Sequence Number,Identifier/sequence-like name — assess leakage and generalization,979,1175
+Fuzzing.csv,TCP Acknowledgment Number,Identifier/sequence-like name — assess leakage and generalization,1044,1175
+Fuzzing.csv,TCP Checksum,High cardinality — assess encoding and generalization,1169,1175
+Fuzzing.csv,TCP Stream,Identifier/sequence-like name — assess leakage and generalization,496,1175
+Fuzzing.csv,HTTP Request URI,High cardinality — assess encoding and generalization,440,456
+Fuzzing.csv,HTTP Full URI,High cardinality — assess encoding and generalization,449,456
+Fuzzing.csv,deltatime,"Time-related field — assess format, meaning, and temporal leakage",0,0
+ICMP-Flood.csv,No.,Identifier/sequence-like name — assess leakage and generalization; High cardinality — assess encoding and generalization,2401,2401
+ICMP-Flood.csv,Time,"Time-related field — assess format, meaning, and temporal leakage; High cardinality — assess encoding and generalization",2401,2401
+ICMP-Flood.csv,frame number,Identifier/sequence-like name — assess leakage and generalization; High cardinality — assess encoding and generalization,2401,2401
+ICMP-Flood.csv,Frame Time,"Time-related field — assess format, meaning, and temporal leakage; High cardinality — assess encoding and generalization",2401,2401
+ICMP-Flood.csv,Frame Time (Epoch),"Time-related field — assess format, meaning, and temporal leakage; High cardinality — assess encoding and generalization",2365,2401
+ICMP-Flood.csv,TCP Sequence Number,Identifier/sequence-like name — assess leakage and generalization,0,0
+ICMP-Flood.csv,TCP Acknowledgment Number,Identifier/sequence-like name — assess leakage and generalization,0,0
+ICMP-Flood.csv,TCP Stream,Identifier/sequence-like name — assess leakage and generalization,0,0
+ICMP-Flood.csv,deltatime,"Time-related field — assess format, meaning, and temporal leakage",0,0
+MITM-ARP Spoofing.csv,No.,Identifier/sequence-like name — assess leakage and generalization; High cardinality — assess encoding and generalization,969,969
+MITM-ARP Spoofing.csv,Time,"Time-related field — assess format, meaning, and temporal leakage; High cardinality — assess encoding and generalization",969,969
+MITM-ARP Spoofing.csv,Info,High cardinality — assess encoding and generalization,965,969
+MITM-ARP Spoofing.csv,frame number,Identifier/sequence-like name — assess leakage and generalization; High cardinality — assess encoding and generalization,969,969
+MITM-ARP Spoofing.csv,Frame Time,"Time-related field — assess format, meaning, and temporal leakage; High cardinality — assess encoding and generalization",969,969
+MITM-ARP Spoofing.csv,Frame Time (Epoch),"Time-related field — assess format, meaning, and temporal leakage",200,969
+MITM-ARP Spoofing.csv,TCP Sequence Number,Identifier/sequence-like name — assess leakage and generalization,0,0
+MITM-ARP Spoofing.csv,TCP Acknowledgment Number,Identifier/sequence-like name — assess leakage and generalization,0,0
+MITM-ARP Spoofing.csv,TCP Stream,Identifier/sequence-like name — assess leakage and generalization,0,0
+MITM-ARP Spoofing.csv,deltatime,"Time-related field — assess format, meaning, and temporal leakage",0,0
+SQL Injection.csv,No.,Identifier/sequence-like name — assess leakage and generalization; High cardinality — assess encoding and generalization,271,271
+SQL Injection.csv,Time,"Time-related field — assess format, meaning, and temporal leakage; High cardinality — assess encoding and generalization",271,271
+SQL Injection.csv,frame number,Identifier/sequence-like name — assess leakage and generalization; High cardinality — assess encoding and generalization,271,271
+SQL Injection.csv,Frame Time,"Time-related field — assess format, meaning, and temporal leakage; High cardinality — assess encoding and generalization",271,271
+SQL Injection.csv,Frame Time (Epoch),"Time-related field — assess format, meaning, and temporal leakage",230,271
+SQL Injection.csv,IP Checksum,High cardinality — assess encoding and generalization,241,264
+SQL Injection.csv,TCP Sequence Number,Identifier/sequence-like name — assess leakage and generalization,33,251
+SQL Injection.csv,TCP Acknowledgment Number,Identifier/sequence-like name — assess leakage and generalization,46,251
+SQL Injection.csv,TCP Checksum,High cardinality — assess encoding and generalization,229,251
+SQL Injection.csv,TCP Stream,Identifier/sequence-like name — assess leakage and generalization,22,251
+SQL Injection.csv,deltatime,"Time-related field — assess format, meaning, and temporal leakage",0,0
+SQL-Injection2.csv,No.,Identifier/sequence-like name — assess leakage and generalization; High cardinality — assess encoding and generalization,5000,5000
+SQL-Injection2.csv,Time,"Time-related field — assess format, meaning, and temporal leakage; High cardinality — assess encoding and generalization",5000,5000
+SQL-Injection2.csv,Info,High cardinality — assess encoding and generalization,4629,5000
+SQL-Injection2.csv,frame number,Identifier/sequence-like name — assess leakage and generalization; High cardinality — assess encoding and generalization,5000,5000
+SQL-Injection2.csv,Frame Time,"Time-related field — assess format, meaning, and temporal leakage; High cardinality — assess encoding and generalization",5000,5000
+SQL-Injection2.csv,Frame Time (Epoch),"Time-related field — assess format, meaning, and temporal leakage; High cardinality — assess encoding and generalization",4811,5000
+SQL-Injection2.csv,TCP Sequence Number,Identifier/sequence-like name — assess leakage and generalization,426,3661
+SQL-Injection2.csv,TCP Acknowledgment Number,Identifier/sequence-like name — assess leakage and generalization,525,3661
+SQL-Injection2.csv,TCP Stream,Identifier/sequence-like name — assess leakage and generalization,1093,3661
+SQL-Injection2.csv,UDP Checksum,High cardinality — assess encoding and generalization,1317,1330
+SQL-Injection2.csv,deltatime,"Time-related field — assess format, meaning, and temporal leakage",0,0
+SQLinjection-UPDATED.csv,No.,Identifier/sequence-like name — assess leakage and generalization; High cardinality — assess encoding and generalization,2696,2696
+SQLinjection-UPDATED.csv,Time,"Time-related field — assess format, meaning, and temporal leakage; High cardinality — assess encoding and generalization",2696,2696
+SQLinjection-UPDATED.csv,frame number,Identifier/sequence-like name — assess leakage and generalization; High cardinality — assess encoding and generalization,2696,2696
+SQLinjection-UPDATED.csv,Frame Time,"Time-related field — assess format, meaning, and temporal leakage; High cardinality — assess encoding and generalization",2696,2696
+SQLinjection-UPDATED.csv,Frame Time (Epoch),"Time-related field — assess format, meaning, and temporal leakage; High cardinality — assess encoding and generalization",2687,2696
+SQLinjection-UPDATED.csv,IP Checksum,High cardinality — assess encoding and generalization,2450,2696
+SQLinjection-UPDATED.csv,TCP Sequence Number,Identifier/sequence-like name — assess leakage and generalization,398,2695
+SQLinjection-UPDATED.csv,TCP Acknowledgment Number,Identifier/sequence-like name — assess leakage and generalization,466,2695
+SQLinjection-UPDATED.csv,TCP Checksum,High cardinality — assess encoding and generalization,2541,2695
+SQLinjection-UPDATED.csv,TCP Stream,Identifier/sequence-like name — assess leakage and generalization; High cardinality — assess encoding and generalization,2567,2695
+SQLinjection-UPDATED.csv,deltatime,"Time-related field — assess format, meaning, and temporal leakage",0,0
+SYN-Flood.csv,No.,Identifier/sequence-like name — assess leakage and generalization; High cardinality — assess encoding and generalization,1999,1999
+SYN-Flood.csv,Time,"Time-related field — assess format, meaning, and temporal leakage; High cardinality — assess encoding and generalization",1999,1999
+SYN-Flood.csv,Info,High cardinality — assess encoding and generalization,1993,1999
+SYN-Flood.csv,frame number,Identifier/sequence-like name — assess leakage and generalization; High cardinality — assess encoding and generalization,1999,1999
+SYN-Flood.csv,Frame Time,"Time-related field — assess format, meaning, and temporal leakage; High cardinality — assess encoding and generalization",1999,1999
+SYN-Flood.csv,Frame Time (Epoch),"Time-related field — assess format, meaning, and temporal leakage; High cardinality — assess encoding and generalization",1994,1999
+SYN-Flood.csv,TCP Sequence Number,Identifier/sequence-like name — assess leakage and generalization,2,1999
+SYN-Flood.csv,TCP Acknowledgment Number,Identifier/sequence-like name — assess leakage and generalization,1122,1999
+SYN-Flood.csv,TCP Checksum,High cardinality — assess encoding and generalization,1965,1999
+SYN-Flood.csv,TCP Stream,Identifier/sequence-like name — assess leakage and generalization; High cardinality — assess encoding and generalization,1995,1999
+SYN-Flood.csv,deltatime,"Time-related field — assess format, meaning, and temporal leakage",749,1999
+XSS-1.csv,No.,Identifier/sequence-like name — assess leakage and generalization; High cardinality — assess encoding and generalization,2318,2318
+XSS-1.csv,Time,"Time-related field — assess format, meaning, and temporal leakage; High cardinality — assess encoding and generalization",2318,2318
+XSS-1.csv,frame number,Identifier/sequence-like name — assess leakage and generalization; High cardinality — assess encoding and generalization,2318,2318
+XSS-1.csv,Frame Time,"Time-related field — assess format, meaning, and temporal leakage; High cardinality — assess encoding and generalization",2318,2318
+XSS-1.csv,Frame Time (Epoch),"Time-related field — assess format, meaning, and temporal leakage",2041,2318
+XSS-1.csv,IP Checksum,High cardinality — assess encoding and generalization,2085,2274
+XSS-1.csv,TCP Sequence Number,Identifier/sequence-like name — assess leakage and generalization,128,1575
+XSS-1.csv,TCP Acknowledgment Number,Identifier/sequence-like name — assess leakage and generalization,141,1575
+XSS-1.csv,TCP Stream,Identifier/sequence-like name — assess leakage and generalization,137,1575
+XSS-1.csv,UDP Checksum,High cardinality — assess encoding and generalization,697,700
+XSS-1.csv,HTTP Request URI,High cardinality — assess encoding and generalization,120,132
+XSS-1.csv,HTTP Full URI,High cardinality — assess encoding and generalization,120,132
+XSS-1.csv,deltatime,"Time-related field — assess format, meaning, and temporal leakage",0,0
+XSS-2.csv,No.,Identifier/sequence-like name — assess leakage and generalization; High cardinality — assess encoding and generalization,2131,2131
+XSS-2.csv,Time,"Time-related field — assess format, meaning, and temporal leakage; High cardinality — assess encoding and generalization",2131,2131
+XSS-2.csv,Info,High cardinality — assess encoding and generalization,1944,2131
+XSS-2.csv,frame number,Identifier/sequence-like name — assess leakage and generalization; High cardinality — assess encoding and generalization,2131,2131
+XSS-2.csv,Frame Time,"Time-related field — assess format, meaning, and temporal leakage; High cardinality — assess encoding and generalization",2131,2131
+XSS-2.csv,Frame Time (Epoch),"Time-related field — assess format, meaning, and temporal leakage; High cardinality — assess encoding and generalization",2122,2131
+XSS-2.csv,IP Checksum,High cardinality — assess encoding and generalization,1920,2130
+XSS-2.csv,TCP Sequence Number,Identifier/sequence-like name — assess leakage and generalization,185,2129
+XSS-2.csv,TCP Acknowledgment Number,Identifier/sequence-like name — assess leakage and generalization,227,2129
+XSS-2.csv,TCP Checksum,High cardinality — assess encoding and generalization,1988,2129
+XSS-2.csv,TCP Stream,Identifier/sequence-like name — assess leakage and generalization; High cardinality — assess encoding and generalization,2029,2129
+XSS-2.csv,HTTP Request URI,High cardinality — assess encoding and generalization,204,206
+XSS-2.csv,HTTP Full URI,High cardinality — assess encoding and generalization,204,206
+XSS-2.csv,deltatime,"Time-related field — assess format, meaning, and temporal leakage",0,0
+normal_data.csv,No.,Identifier/sequence-like name — assess leakage and generalization; High cardinality — assess encoding and generalization,4963,5000
+normal_data.csv,Time,"Time-related field — assess format, meaning, and temporal leakage; High cardinality — assess encoding and generalization",4976,5000
+normal_data.csv,frame number,Identifier/sequence-like name — assess leakage and generalization; High cardinality — assess encoding and generalization,4963,5000
+normal_data.csv,Frame Time,"Time-related field — assess format, meaning, and temporal leakage; High cardinality — assess encoding and generalization",4981,5000
+normal_data.csv,Frame Time (Epoch),"Time-related field — assess format, meaning, and temporal leakage",924,5000
+normal_data.csv,IP Checksum,High cardinality — assess encoding and generalization,4500,4996
+normal_data.csv,TCP Sequence Number,Identifier/sequence-like name — assess leakage and generalization,868,4971
+normal_data.csv,TCP Acknowledgment Number,Identifier/sequence-like name — assess leakage and generalization,928,4971
+normal_data.csv,TCP Stream,Identifier/sequence-like name — assess leakage and generalization,3836,4971
+normal_data.csv,UDP Source Port,High cardinality — assess encoding and generalization,25,25
+normal_data.csv,deltatime,"Time-related field — assess format, meaning, and temporal leakage",0,0

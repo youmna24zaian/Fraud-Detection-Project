@@ -1,0 +1,67 @@
+﻿Column,Role
+No.,Candidate feature — requires assessment
+Time,Candidate feature — requires assessment
+Source,Candidate feature — requires assessment
+Destination,Candidate feature — requires assessment
+Protocol,Candidate feature — requires assessment
+Length,Candidate feature — requires assessment
+Info,Candidate feature — requires assessment
+frame number,Candidate feature — requires assessment
+frame length,Candidate feature — requires assessment
+Frame Time,Candidate feature — requires assessment
+Frame Time (Epoch),Candidate feature — requires assessment
+Frame Protocols,Candidate feature — requires assessment
+Ethernet Source,Candidate feature — requires assessment
+Ethernet Destination,Candidate feature — requires assessment
+Ethernet Type,Candidate feature — requires assessment
+IP Source,Candidate feature — requires assessment
+IP Destination,Candidate feature — requires assessment
+IP Length,Candidate feature — requires assessment
+IP TTL,Candidate feature — requires assessment
+IP Flags,Candidate feature — requires assessment
+IP Fragment Offset,Candidate feature — requires assessment
+IP Protocol,Candidate feature — requires assessment
+IP Version,Candidate feature — requires assessment
+IP DSCP Field,Candidate feature — requires assessment
+IP Checksum,Candidate feature — requires assessment
+TCP Source Port,Candidate feature — requires assessment
+TCP Destination Port,Candidate feature — requires assessment
+TCP Length,Candidate feature — requires assessment
+TCP Sequence Number,Candidate feature — requires assessment
+TCP Acknowledgment Number,Candidate feature — requires assessment
+TCP Flags,Candidate feature — requires assessment
+TCP SYN Flag,Candidate feature — requires assessment
+TCP ACK Flag,Candidate feature — requires assessment
+TCP FIN Flag,Candidate feature — requires assessment
+TCP RST Flag,Candidate feature — requires assessment
+TCP Window Size,Candidate feature — requires assessment
+TCP Checksum,Candidate feature — requires assessment
+TCP Stream,Candidate feature — requires assessment
+UDP Source Port,Candidate feature — requires assessment
+UDP Destination Port,Candidate feature — requires assessment
+UDP Length,Candidate feature — requires assessment
+UDP Checksum,Candidate feature — requires assessment
+ICMP Type,Candidate feature — requires assessment
+ICMP Checksum,Candidate feature — requires assessment
+HTTP Request Method,Candidate feature — requires assessment
+HTTP Request URI,Candidate feature — requires assessment
+HTTP Request Version,Candidate feature — requires assessment
+HTTP Full URI,Candidate feature — requires assessment
+HTTP Response Code,Candidate feature — requires assessment
+HTTP User-Agent,Candidate feature — requires assessment
+HTTP Content-Length,Candidate feature — requires assessment
+HTTP Content Type,Candidate feature — requires assessment
+HTTP Cookie,Candidate feature — requires assessment
+HTTP Host,Candidate feature — requires assessment
+HTTP Referer,Candidate feature — requires assessment
+HTTP Location,Candidate feature — requires assessment
+HTTP Authorization,Candidate feature — requires assessment
+HTTP Connection,Candidate feature — requires assessment
+DNS Query Name,Candidate feature — requires assessment
+DNS Query Type,Candidate feature — requires assessment
+label,Explicit target candidate — never include as input feature
+source_file,Source metadata — not a model feature
+source_folder_category,Source metadata — not a model feature
+source_subdirectory,Source metadata — not a model feature
+source_relative_path,Source metadata — not a model feature
+deltatime,Candidate feature — requires assessment
