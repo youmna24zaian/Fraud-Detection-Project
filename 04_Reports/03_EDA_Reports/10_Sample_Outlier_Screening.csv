@@ -1,0 +1,309 @@
+File Name,Feature,Sample Non-Missing Values,Q1,Q3,IQR,Lower Bound,Upper Bound,Potential Outlier Count,Potential Outlier (%),Screening Status
+DOS_csvvvv.csv,IP Length,3693,52.0,60.0,8.0,40.0,72.0,1660.0,44.95,Screened using the 1.5×IQR rule
+6.csv,UDP Source Port,56,50531.25,51990.0,1458.75,48343.125,54178.125,17.0,30.357,Screened using the 1.5×IQR rule
+SQL-Injection2.csv,HTTP Content-Length,334,6857.25,6981.0,123.75,6671.625,7166.625,100.0,29.94,Screened using the 1.5×IQR rule
+XSS-2.csv,HTTP Content-Length,195,928.0,987.0,59.0,839.5,1075.5,52.0,26.667,Screened using the 1.5×IQR rule
+DDOS ICMP.csv,IP Length,2000,805.0,951.0,146.0,586.0,1170.0,484.0,24.2,Screened using the 1.5×IQR rule
+DDOS ICMP.csv,Length,2000,819.0,965.0,146.0,600.0,1184.0,484.0,24.2,Screened using the 1.5×IQR rule
+DDOS ICMP.csv,frame length,2000,819.0,965.0,146.0,600.0,1184.0,484.0,24.2,Screened using the 1.5×IQR rule
+Fuzzing.csv,HTTP Content-Length,433,288.0,295.0,7.0,277.5,305.5,104.0,24.018,Screened using the 1.5×IQR rule
+SQL Injection.csv,TCP Length,251,0.0,68.0,68.0,-102.0,170.0,60.0,23.904,Screened using the 1.5×IQR rule
+SQLinjection-UPDATED.csv,frame length,2696,66.0,74.0,8.0,54.0,86.0,624.0,23.145,Screened using the 1.5×IQR rule
+SQLinjection-UPDATED.csv,IP Length,2696,52.0,60.0,8.0,40.0,72.0,624.0,23.145,Screened using the 1.5×IQR rule
+SQLinjection-UPDATED.csv,Length,2696,66.0,74.0,8.0,54.0,86.0,624.0,23.145,Screened using the 1.5×IQR rule
+6.csv,Time,1623,1583.768073754,1649.590140107,65.82206635300008,1485.0349742244998,1748.3232396365001,375.0,23.105,Screened using the 1.5×IQR rule
+6.csv,Frame Time (Epoch),1623,1699029371.8633997,1699029437.685466,65.82206630706787,1699029273.1303003,1699029536.4185655,375.0,23.105,Screened using the 1.5×IQR rule
+6.csv,TCP Acknowledgment Number,1566,1001.0,5612544.5,5611543.5,-8416314.25,14029859.75,356.0,22.733,Screened using the 1.5×IQR rule
+normal_data.csv,TCP Length,4971,0.0,98.0,98.0,-147.0,245.0,1129.0,22.712,Screened using the 1.5×IQR rule
+normal_data.csv,IP Length,4996,52.0,147.0,95.0,-90.5,289.5,1134.0,22.698,Screened using the 1.5×IQR rule
+normal_data.csv,Length,5000,66.0,161.0,95.0,-76.5,303.5,1134.0,22.68,Screened using the 1.5×IQR rule
+normal_data.csv,frame length,5000,66.0,161.0,95.0,-76.5,303.5,1134.0,22.68,Screened using the 1.5×IQR rule
+normal_data.csv,HTTP Content-Length,431,954.0,2316.0,1362.0,-1089.0,4359.0,97.0,22.506,Screened using the 1.5×IQR rule
+6.csv,TCP Stream,1566,15338.0,15344.0,6.0,15329.0,15353.0,330.0,21.073,Screened using the 1.5×IQR rule
+XSS-2.csv,IP Length,2130,52.0,60.0,8.0,40.0,72.0,445.0,20.892,Screened using the 1.5×IQR rule
+XSS-2.csv,Length,2131,66.0,74.0,8.0,54.0,86.0,445.0,20.882,Screened using the 1.5×IQR rule
+XSS-2.csv,frame length,2131,66.0,74.0,8.0,54.0,86.0,445.0,20.882,Screened using the 1.5×IQR rule
+DOS_csvvvv.csv,frame length,3693,66.0,74.0,8.0,54.0,86.0,754.0,20.417,Screened using the 1.5×IQR rule
+DOS_csvvvv.csv,Length,3693,66.0,74.0,8.0,54.0,86.0,754.0,20.417,Screened using the 1.5×IQR rule
+7.csv,frame length,2789,66.0,74.0,8.0,54.0,86.0,560.0,20.079,Screened using the 1.5×IQR rule
+7.csv,Length,2789,66.0,74.0,8.0,54.0,86.0,560.0,20.079,Screened using the 1.5×IQR rule
+7.csv,IP Length,2789,52.0,60.0,8.0,40.0,72.0,560.0,20.079,Screened using the 1.5×IQR rule
+XSS-2.csv,TCP Acknowledgment Number,2129,1.0,489.0,488.0,-731.0,1221.0,421.0,19.775,Screened using the 1.5×IQR rule
+SQL Injection.csv,IP Length,264,52.0,196.0,144.0,-164.0,412.0,52.0,19.697,Screened using the 1.5×IQR rule
+XSS-1.csv,TCP Sequence Number,1575,1.0,477.0,476.0,-713.0,1191.0,305.0,19.365,Screened using the 1.5×IQR rule
+SQL-Injection2.csv,TCP Length,3661,0.0,330.0,330.0,-495.0,825.0,706.0,19.284,Screened using the 1.5×IQR rule
+SQL Injection.csv,frame length,271,66.0,210.0,144.0,-150.0,426.0,52.0,19.188,Screened using the 1.5×IQR rule
+SQL Injection.csv,Length,271,66.0,210.0,144.0,-150.0,426.0,52.0,19.188,Screened using the 1.5×IQR rule
+SQL Injection.csv,TCP Acknowledgment Number,251,1.0,1428.0,1427.0,-2139.5,3568.5,48.0,19.124,Screened using the 1.5×IQR rule
+SQL-Injection2.csv,IP Length,4990,52.0,178.0,126.0,-137.0,367.0,937.0,18.778,Screened using the 1.5×IQR rule
+SQL-Injection2.csv,frame length,5000,66.0,192.0,126.0,-123.0,381.0,937.0,18.74,Screened using the 1.5×IQR rule
+SQL-Injection2.csv,Length,5000,66.0,192.0,126.0,-123.0,381.0,937.0,18.74,Screened using the 1.5×IQR rule
+SQL-Injection2.csv,TCP Sequence Number,3661,1.0,1042.0,1041.0,-1560.5,2603.5,685.0,18.711,Screened using the 1.5×IQR rule
+XSS-2.csv,TCP Sequence Number,2129,1.0,414.0,413.0,-618.5,1033.5,383.0,17.99,Screened using the 1.5×IQR rule
+XSS-1.csv,IP Length,2274,52.0,175.0,123.0,-132.5,359.5,402.0,17.678,Screened using the 1.5×IQR rule
+normal_data.csv,TCP Sequence Number,4971,1.0,1307.0,1306.0,-1958.0,3266.0,866.0,17.421,Screened using the 1.5×IQR rule
+normal_data.csv,TCP Acknowledgment Number,4971,1.0,2077.0,2076.0,-3113.0,5191.0,865.0,17.401,Screened using the 1.5×IQR rule
+XSS-1.csv,frame length,2318,66.0,187.0,121.0,-115.5,368.5,402.0,17.343,Screened using the 1.5×IQR rule
+XSS-1.csv,Length,2318,66.0,187.0,121.0,-115.5,368.5,402.0,17.343,Screened using the 1.5×IQR rule
+DOS_csvvvv.csv,TCP Sequence Number,2786,1.0,256.0,255.0,-381.5,638.5,483.0,17.337,Screened using the 1.5×IQR rule
+SQLinjection-UPDATED.csv,TCP Acknowledgment Number,2695,1.0,607.5,606.5,-908.75,1517.25,459.0,17.032,Screened using the 1.5×IQR rule
+XSS-1.csv,TCP Length,1575,0.0,397.0,397.0,-595.5,992.5,263.0,16.698,Screened using the 1.5×IQR rule
+DOS_csvvvv.csv,TCP Length,2786,0.0,232.0,232.0,-348.0,580.0,465.0,16.691,Screened using the 1.5×IQR rule
+FTP_EXP1.csv,deltatime,721,0.000331409,0.037324697,0.036993288,-0.055158523,0.092814629,111.0,15.395,Screened using the 1.5×IQR rule
+XSS-1.csv,HTTP Content-Length,91,6952.0,6970.5,18.5,6924.25,6998.25,14.0,15.385,Screened using the 1.5×IQR rule
+SYN-Flood.csv,TCP Destination Port,1999,1.0,14425.5,14424.5,-21635.75,36062.25,274.0,13.707,Screened using the 1.5×IQR rule
+SQL Injection.csv,TCP Sequence Number,251,1.0,1293.0,1292.0,-1937.0,3231.0,32.0,12.749,Screened using the 1.5×IQR rule
+ICMP-Flood.csv,Frame Time (Epoch),2401,1703855080.278417,1703855092.1119523,11.833535194396973,1703855062.5281143,1703855109.862255,295.0,12.287,Screened using the 1.5×IQR rule
+ICMP-Flood.csv,Time,2401,36.514991098,48.348526357,11.833535258999994,18.76468820950001,66.09882924549999,295.0,12.287,Screened using the 1.5×IQR rule
+SQLinjection-UPDATED.csv,TCP Sequence Number,2695,1.0,500.5,499.5,-748.25,1249.75,328.0,12.171,Screened using the 1.5×IQR rule
+6.csv,TCP Length,1566,0.0,1460.0,1460.0,-2190.0,3650.0,175.0,11.175,Screened using the 1.5×IQR rule
+6.csv,IP Length,1598,40.0,1500.0,1460.0,-2150.0,3690.0,175.0,10.951,Screened using the 1.5×IQR rule
+6.csv,TCP Sequence Number,1566,2209.0,51499945.0,51497736.0,-77244395.0,128746549.0,170.0,10.856,Screened using the 1.5×IQR rule
+6.csv,Length,1623,54.0,1514.0,1460.0,-2136.0,3704.0,175.0,10.783,Screened using the 1.5×IQR rule
+6.csv,frame length,1623,54.0,1514.0,1460.0,-2136.0,3704.0,175.0,10.783,Screened using the 1.5×IQR rule
+10.csv,TCP Length,1157,0.0,13.0,13.0,-19.5,32.5,120.0,10.372,Screened using the 1.5×IQR rule
+12.csv,TCP Length,1289,0.0,68.0,68.0,-102.0,170.0,131.0,10.163,Screened using the 1.5×IQR rule
+Fuzzing.csv,TCP Acknowledgment Number,1175,3005.5,14112.5,11107.0,-13655.0,30773.0,119.0,10.128,Screened using the 1.5×IQR rule
+normal_data.csv,TCP Window Size,4971,5824.0,64256.0,58432.0,-81824.0,151904.0,497.0,9.998,Screened using the 1.5×IQR rule
+12.csv,IP Length,1385,52.0,120.0,68.0,-50.0,222.0,131.0,9.458,Screened using the 1.5×IQR rule
+12.csv,Length,1398,66.0,134.0,68.0,-36.0,236.0,131.0,9.371,Screened using the 1.5×IQR rule
+12.csv,frame length,1398,66.0,134.0,68.0,-36.0,236.0,131.0,9.371,Screened using the 1.5×IQR rule
+10.csv,TCP Sequence Number,1157,1.0,90.0,89.0,-132.5,223.5,92.0,7.952,Screened using the 1.5×IQR rule
+5.csv,TCP Destination Port,1352,34619.75,50233.0,15613.25,11199.875,73652.875,105.0,7.766,Screened using the 1.5×IQR rule
+SYN-Flood.csv,TCP Source Port,1999,1.0,20315.0,20314.0,-30470.0,50786.0,135.0,6.753,Screened using the 1.5×IQR rule
+MITM-ARP Spoofing.csv,Time,969,49.24095176,148.5062777,99.26532594,-99.65703714999998,297.40426661,61.0,6.295,Screened using the 1.5×IQR rule
+MITM-ARP Spoofing.csv,Frame Time (Epoch),969,1701626612.0,1701626711.0,99.0,1701626463.5,1701626859.5,61.0,6.295,Screened using the 1.5×IQR rule
+SYN-Flood.csv,deltatime,1999,0.0,0.0004110435,0.0004110435,-0.00061656525,0.00102760875,125.0,6.253,Screened using the 1.5×IQR rule
+9.csv,No.,2128,1473.75,4113.25,2639.5,-2485.5,8072.5,131.0,6.156,Screened using the 1.5×IQR rule
+9.csv,frame number,2128,1473.75,4113.25,2639.5,-2485.5,8072.5,131.0,6.156,Screened using the 1.5×IQR rule
+9.csv,TCP Sequence Number,2124,1266.5,11653.0,10386.5,-14313.25,27232.75,112.0,5.273,Screened using the 1.5×IQR rule
+9.csv,TCP Acknowledgment Number,2124,1267.0,11388.5,10121.5,-13915.25,26570.75,112.0,5.273,Screened using the 1.5×IQR rule
+9.csv,Time,2128,93.723533871,241.7367649445,148.0132310735,-128.29631273925,463.75661155475,109.0,5.122,Screened using the 1.5×IQR rule
+9.csv,Frame Time (Epoch),2128,1699387180.636108,1699387328.649339,148.01323103904724,1699386958.6162615,1699387550.6691856,109.0,5.122,Screened using the 1.5×IQR rule
+10.csv,frame length,1219,66.0,80.0,14.0,45.0,101.0,55.0,4.512,Screened using the 1.5×IQR rule
+10.csv,Length,1219,66.0,80.0,14.0,45.0,101.0,55.0,4.512,Screened using the 1.5×IQR rule
+10.csv,IP Length,1214,52.0,66.0,14.0,31.0,87.0,54.0,4.448,Screened using the 1.5×IQR rule
+9.csv,TCP Length,2124,0.0,615.0,615.0,-922.5,1537.5,81.0,3.814,Screened using the 1.5×IQR rule
+9.csv,frame length,2128,66.0,681.0,615.0,-856.5,1603.5,81.0,3.806,Screened using the 1.5×IQR rule
+9.csv,Length,2128,66.0,681.0,615.0,-856.5,1603.5,81.0,3.806,Screened using the 1.5×IQR rule
+9.csv,IP Length,2128,52.0,667.0,615.0,-870.5,1589.5,81.0,3.806,Screened using the 1.5×IQR rule
+6.csv,IP TTL,1598,63.0,64.0,1.0,61.5,65.5,51.0,3.191,Screened using the 1.5×IQR rule
+10.csv,Frame Time (Epoch),1219,1700477007.5261295,1700477494.471715,486.94558548927307,1700476277.1077514,1700478224.8900933,38.0,3.117,Screened using the 1.5×IQR rule
+10.csv,Time,1219,1619.3818128574999,2106.3273980925,486.9455852350002,888.9634350049996,2836.7457759450003,38.0,3.117,Screened using the 1.5×IQR rule
+5.csv,Frame Time (Epoch),1357,1699974340.0,1699974349.0,9.0,1699974326.5,1699974362.5,39.0,2.874,Screened using the 1.5×IQR rule
+5.csv,Time,1357,19.4361902,29.27560346,9.83941326,4.677070309999998,44.03472335,39.0,2.874,Screened using the 1.5×IQR rule
+9.csv,HTTP Content-Length,71,410.0,4101.5,3691.5,-5127.25,9638.75,2.0,2.817,Screened using the 1.5×IQR rule
+5.csv,IP Length,1357,40.0,44.0,4.0,34.0,50.0,38.0,2.8,Screened using the 1.5×IQR rule
+5.csv,TCP Window Size,1352,0.0,1024.0,1024.0,-1536.0,2560.0,34.0,2.515,Screened using the 1.5×IQR rule
+7.csv,Time,2789,675.88890467,735.503458909,59.61455423899997,586.4670733115,824.9252902674999,64.0,2.295,Screened using the 1.5×IQR rule
+7.csv,Frame Time (Epoch),2789,1699963745.5587983,1699963805.1733527,59.6145544052124,1699963656.1369667,1699963894.5951843,64.0,2.295,Screened using the 1.5×IQR rule
+12.csv,TCP Stream,1289,5051.0,7583.0,2532.0,1253.0,11381.0,27.0,2.095,Screened using the 1.5×IQR rule
+6.csv,UDP Length,56,8.0,48.0,40.0,-52.0,108.0,1.0,1.786,Screened using the 1.5×IQR rule
+XSS-1.csv,UDP Length,700,79.0,125.0,46.0,10.0,194.0,11.0,1.571,Screened using the 1.5×IQR rule
+5.csv,TCP Acknowledgment Number,1352,0.0,1.0,1.0,-1.5,2.5,19.0,1.405,Screened using the 1.5×IQR rule
+DDOSRAW.csv,deltatime,3265,1.21e-07,0.000313032,0.00031291099999999997,-0.0004692455,0.0007823985,40.0,1.225,Screened using the 1.5×IQR rule
+5.csv,TCP Sequence Number,1352,0.0,1.0,1.0,-1.5,2.5,15.0,1.109,Screened using the 1.5×IQR rule
+7.csv,HTTP Content-Length,266,290.0,294.0,4.0,284.0,300.0,2.0,0.752,Screened using the 1.5×IQR rule
+9.csv,TCP Window Size,2124,21824.0,64128.0,42304.0,-41632.0,127584.0,8.0,0.377,Screened using the 1.5×IQR rule
+SQL-Injection2.csv,Time,5000,344.15938336125,556.37463344925,212.21525008800006,25.836508229249887,874.6975085812501,8.0,0.16,Screened using the 1.5×IQR rule
+SQL-Injection2.csv,Frame Time (Epoch),5000,1703856948.0634782,1703857160.2787285,212.21525025367737,1703856629.740603,1703857478.601604,8.0,0.16,Screened using the 1.5×IQR rule
+12.csv,TCP Acknowledgment Number,1289,42.0,1726.0,1684.0,-2484.0,4252.0,2.0,0.155,Screened using the 1.5×IQR rule
+12.csv,TCP Sequence Number,1289,1.0,1695.0,1694.0,-2540.0,4236.0,2.0,0.155,Screened using the 1.5×IQR rule
+7.csv,TCP Sequence Number,2788,1.0,219.0,218.0,-326.0,546.0,4.0,0.143,Screened using the 1.5×IQR rule
+FTP_EXP1.csv,TCP Acknowledgment Number,721,12.0,55.0,43.0,-52.5,119.5,1.0,0.139,Screened using the 1.5×IQR rule
+Fuzzing.csv,TCP Sequence Number,1175,3265.5,21683.0,18417.5,-24360.75,49309.25,1.0,0.085,Screened using the 1.5×IQR rule
+SQL-Injection2.csv,UDP Length,1330,79.0,154.0,75.0,-33.5,266.5,1.0,0.075,Screened using the 1.5×IQR rule
+7.csv,TCP Acknowledgment Number,2788,1.0,456.0,455.0,-681.5,1138.5,1.0,0.036,Screened using the 1.5×IQR rule
+XSS-1.csv,UDP Source Port,700,53.0,47642.5,47589.5,-71331.25,119026.75,0.0,0.0,Screened using the 1.5×IQR rule
+XSS-1.csv,TCP Stream,1575,34.0,103.0,69.0,-69.5,206.5,0.0,0.0,Screened using the 1.5×IQR rule
+XSS-1.csv,TCP Window Size,1575,6912.0,64240.0,57328.0,-79080.0,150232.0,0.0,0.0,Screened using the 1.5×IQR rule
+XSS-1.csv,TCP Acknowledgment Number,1575,1.0,4345.0,4344.0,-6515.0,10861.0,0.0,0.0,Screened using the 1.5×IQR rule
+XSS-1.csv,TCP Destination Port,1575,80.0,46374.0,46294.0,-69361.0,115815.0,0.0,0.0,Screened using the 1.5×IQR rule
+XSS-1.csv,TCP Source Port,1575,80.0,48397.0,48317.0,-72395.5,120872.5,0.0,0.0,Screened using the 1.5×IQR rule
+normal_data.csv,Frame Time (Epoch),5000,1701957271.0,1708952311.0,6995040.0,1691464711.0,1719444871.0,0.0,0.0,Screened using the 1.5×IQR rule
+normal_data.csv,TCP Source Port,4971,80.0,44378.0,44298.0,-66367.0,110825.0,0.0,0.0,Screened using the 1.5×IQR rule
+XSS-2.csv,Time,2131,56.2225289715,223.410605375,167.1880764035,-194.55958563375,474.19271998025,0.0,0.0,Screened using the 1.5×IQR rule
+XSS-2.csv,frame number,2131,51712.0,158292.0,106580.0,-108158.0,318162.0,0.0,0.0,Screened using the 1.5×IQR rule
+XSS-2.csv,No.,2131,51712.0,158292.0,106580.0,-108158.0,318162.0,0.0,0.0,Screened using the 1.5×IQR rule
+DDOS ICMP.csv,frame number,2000,281704.25,859723.5,578019.25,-585324.625,1726752.375,0.0,0.0,Screened using the 1.5×IQR rule
+MITM-ARP Spoofing.csv,frame number,969,23978.0,72841.0,48863.0,-49316.5,146135.5,0.0,0.0,Screened using the 1.5×IQR rule
+MITM-ARP Spoofing.csv,No.,969,23978.0,72841.0,48863.0,-49316.5,146135.5,0.0,0.0,Screened using the 1.5×IQR rule
+DDOS ICMP.csv,Time,2000,71.6339095515,208.36725493625,136.73334538475,-133.46610852562503,413.467273013375,0.0,0.0,Screened using the 1.5×IQR rule
+DDOS ICMP.csv,No.,2000,281704.25,859723.5,578019.25,-585324.625,1726752.375,0.0,0.0,Screened using the 1.5×IQR rule
+10.csv,TCP Destination Port,1157,2121.0,43522.0,41401.0,-59980.5,105623.5,0.0,0.0,Screened using the 1.5×IQR rule
+10.csv,TCP Source Port,1157,2121.0,49050.0,46929.0,-68272.5,119443.5,0.0,0.0,Screened using the 1.5×IQR rule
+ICMP-Flood.csv,frame length,2401,676.0,1249.0,573.0,-183.5,2108.5,0.0,0.0,Screened using the 1.5×IQR rule
+ICMP-Flood.csv,frame number,2401,58368.0,178863.0,120495.0,-122374.5,359605.5,0.0,0.0,Screened using the 1.5×IQR rule
+ICMP-Flood.csv,Length,2401,676.0,1249.0,573.0,-183.5,2108.5,0.0,0.0,Screened using the 1.5×IQR rule
+ICMP-Flood.csv,No.,2401,58368.0,178863.0,120495.0,-122374.5,359605.5,0.0,0.0,Screened using the 1.5×IQR rule
+normal_data.csv,frame number,5000,52432.5,172322.5,119890.0,-127402.5,352157.5,0.0,0.0,Screened using the 1.5×IQR rule
+10.csv,TCP Acknowledgment Number,1157,1.0,149.0,148.0,-221.0,371.0,0.0,0.0,Screened using the 1.5×IQR rule
+Fuzzing.csv,TCP Window Size,1175,6912.0,64128.0,57216.0,-78912.0,149952.0,0.0,0.0,Screened using the 1.5×IQR rule
+Fuzzing.csv,TCP Stream,1175,226.5,587.5,361.0,-315.0,1129.0,0.0,0.0,Screened using the 1.5×IQR rule
+Fuzzing.csv,TCP Destination Port,1175,80.0,46819.0,46739.0,-70028.5,116927.5,0.0,0.0,Screened using the 1.5×IQR rule
+Fuzzing.csv,TCP Length,1175,109.0,455.0,346.0,-410.0,974.0,0.0,0.0,Screened using the 1.5×IQR rule
+Fuzzing.csv,IP Length,1176,161.0,507.0,346.0,-358.0,1026.0,0.0,0.0,Screened using the 1.5×IQR rule
+Fuzzing.csv,Frame Time (Epoch),1176,1700500161.0,1700500360.0,199.0,1700499862.5,1700500658.5,0.0,0.0,Screened using the 1.5×IQR rule
+6.csv,TCP Destination Port,1566,80.0,41896.0,41816.0,-62644.0,104620.0,0.0,0.0,Screened using the 1.5×IQR rule
+Fuzzing.csv,TCP Source Port,1175,80.0,44678.0,44598.0,-66817.0,111575.0,0.0,0.0,Screened using the 1.5×IQR rule
+6.csv,TCP Source Port,1566,80.0,41896.0,41816.0,-62644.0,104620.0,0.0,0.0,Screened using the 1.5×IQR rule
+6.csv,frame number,1623,40107.0,123343.5,83236.5,-84747.75,248198.25,0.0,0.0,Screened using the 1.5×IQR rule
+ICMP-Flood.csv,IP TTL,2401,64.0,127.0,63.0,-30.5,221.5,0.0,0.0,Screened using the 1.5×IQR rule
+6.csv,No.,1623,40107.0,123343.5,83236.5,-84747.75,248198.25,0.0,0.0,Screened using the 1.5×IQR rule
+ICMP-Flood.csv,IP Length,2401,662.0,1235.0,573.0,-197.5,2094.5,0.0,0.0,Screened using the 1.5×IQR rule
+7.csv,TCP Stream,2788,8581.5,22543.5,13962.0,-12361.5,43486.5,0.0,0.0,Screened using the 1.5×IQR rule
+normal_data.csv,TCP Destination Port,4971,80.0,44378.0,44298.0,-66367.0,110825.0,0.0,0.0,Screened using the 1.5×IQR rule
+XSS-1.csv,UDP Destination Port,700,53.0,47746.25,47693.25,-71486.875,119286.125,0.0,0.0,Screened using the 1.5×IQR rule
+7.csv,TCP Destination Port,2788,80.0,38113.25,38033.25,-56969.875,95163.125,0.0,0.0,Screened using the 1.5×IQR rule
+7.csv,TCP Window Size,2788,6912.0,64240.0,57328.0,-79080.0,150232.0,0.0,0.0,Screened using the 1.5×IQR rule
+FTP_EXP1.csv,TCP Sequence Number,721,1.0,55.0,54.0,-80.0,136.0,0.0,0.0,Screened using the 1.5×IQR rule
+7.csv,TCP Source Port,2788,80.0,41105.0,41025.0,-61457.5,102642.5,0.0,0.0,Screened using the 1.5×IQR rule
+FTP_EXP1.csv,TCP Destination Port,721,21.0,46586.0,46565.0,-69826.5,116433.5,0.0,0.0,Screened using the 1.5×IQR rule
+FTP_EXP1.csv,TCP Source Port,721,21.0,46978.0,46957.0,-70414.5,117413.5,0.0,0.0,Screened using the 1.5×IQR rule
+FTP_EXP1.csv,IP Length,721,52.0,66.0,14.0,31.0,87.0,0.0,0.0,Screened using the 1.5×IQR rule
+7.csv,frame number,2789,69900.0,209975.0,140075.0,-140212.5,420087.5,0.0,0.0,Screened using the 1.5×IQR rule
+Fuzzing.csv,frame length,1176,175.0,521.0,346.0,-344.0,1040.0,0.0,0.0,Screened using the 1.5×IQR rule
+Fuzzing.csv,frame number,1176,30156.75,88363.0,58206.25,-57152.625,175672.375,0.0,0.0,Screened using the 1.5×IQR rule
+Fuzzing.csv,Length,1176,175.0,521.0,346.0,-344.0,1040.0,0.0,0.0,Screened using the 1.5×IQR rule
+Fuzzing.csv,Time,1176,107.4172864,306.483859425,199.066573025,-191.1825731375,605.0837189624999,0.0,0.0,Screened using the 1.5×IQR rule
+Fuzzing.csv,No.,1176,30156.75,88363.0,58206.25,-57152.625,175672.375,0.0,0.0,Screened using the 1.5×IQR rule
+10.csv,UDP Length,57,52.0,111.0,59.0,-36.5,199.5,0.0,0.0,Screened using the 1.5×IQR rule
+10.csv,UDP Destination Port,57,53.0,40822.0,40769.0,-61100.5,101975.5,0.0,0.0,Screened using the 1.5×IQR rule
+FTP_EXP1.csv,TCP Length,721,0.0,14.0,14.0,-21.0,35.0,0.0,0.0,Screened using the 1.5×IQR rule
+10.csv,TCP Stream,1157,2649.0,6249.0,3600.0,-2751.0,11649.0,0.0,0.0,Screened using the 1.5×IQR rule
+10.csv,TCP Window Size,1157,5824.0,64256.0,58432.0,-81824.0,151904.0,0.0,0.0,Screened using the 1.5×IQR rule
+7.csv,No.,2789,69900.0,209975.0,140075.0,-140212.5,420087.5,0.0,0.0,Screened using the 1.5×IQR rule
+6.csv,UDP Destination Port,56,1021.5,35862.0,34840.5,-51239.25,88122.75,0.0,0.0,Screened using the 1.5×IQR rule
+SQL Injection.csv,HTTP Content-Length,31,284.0,8638.5,8354.5,-12247.75,21170.25,0.0,0.0,Screened using the 1.5×IQR rule
+SQL Injection.csv,TCP Stream,251,5.0,16.0,11.0,-11.5,32.5,0.0,0.0,Screened using the 1.5×IQR rule
+SQL Injection.csv,TCP Window Size,251,7936.0,64256.0,56320.0,-76544.0,148736.0,0.0,0.0,Screened using the 1.5×IQR rule
+SQL Injection.csv,TCP Destination Port,251,80.0,44184.0,44104.0,-66076.0,110340.0,0.0,0.0,Screened using the 1.5×IQR rule
+SQL Injection.csv,TCP Source Port,251,80.0,44202.0,44122.0,-66103.0,110385.0,0.0,0.0,Screened using the 1.5×IQR rule
+SQL Injection.csv,Frame Time (Epoch),271,1703258514.5228252,1703258582.2074573,67.68463206291199,1703258412.9958773,1703258683.7344055,0.0,0.0,Screened using the 1.5×IQR rule
+SQL Injection.csv,frame number,271,68.5,203.5,135.0,-134.0,406.0,0.0,0.0,Screened using the 1.5×IQR rule
+SQL Injection.csv,Time,271,45.509336854,113.19396915,67.684632296,-56.01761159,214.720917594,0.0,0.0,Screened using the 1.5×IQR rule
+SQL Injection.csv,No.,271,68.5,203.5,135.0,-134.0,406.0,0.0,0.0,Screened using the 1.5×IQR rule
+SQL-Injection2.csv,UDP Destination Port,1330,53.0,47427.0,47374.0,-71008.0,118488.0,0.0,0.0,Screened using the 1.5×IQR rule
+SQL-Injection2.csv,UDP Source Port,1330,53.0,46535.75,46482.75,-69671.125,116259.875,0.0,0.0,Screened using the 1.5×IQR rule
+FTP_EXP1.csv,Frame Time (Epoch),721,1709234960.5129323,1709235279.2653685,318.75243616104126,1709234482.384278,1709235757.3940227,0.0,0.0,Screened using the 1.5×IQR rule
+SQL-Injection2.csv,TCP Stream,3661,279.0,835.0,556.0,-555.0,1669.0,0.0,0.0,Screened using the 1.5×IQR rule
+SQL-Injection2.csv,TCP Window Size,3661,6912.0,64240.0,57328.0,-79080.0,150232.0,0.0,0.0,Screened using the 1.5×IQR rule
+SQL-Injection2.csv,TCP Destination Port,3661,80.0,45732.0,45652.0,-68398.0,114210.0,0.0,0.0,Screened using the 1.5×IQR rule
+SQL-Injection2.csv,TCP Acknowledgment Number,3661,1.0,4345.0,4344.0,-6515.0,10861.0,0.0,0.0,Screened using the 1.5×IQR rule
+5.csv,TCP Source Port,1352,29570.0,50233.0,20663.0,-1424.5,81227.5,0.0,0.0,Screened using the 1.5×IQR rule
+5.csv,IP TTL,1357,49.0,64.0,15.0,26.5,86.5,0.0,0.0,Screened using the 1.5×IQR rule
+5.csv,frame number,1357,34225.0,101747.0,67522.0,-67058.0,203030.0,0.0,0.0,Screened using the 1.5×IQR rule
+SQL-Injection2.csv,TCP Source Port,3661,80.0,46880.0,46800.0,-70120.0,117080.0,0.0,0.0,Screened using the 1.5×IQR rule
+10.csv,frame number,1219,30991.0,91128.0,60137.0,-59214.5,181333.5,0.0,0.0,Screened using the 1.5×IQR rule
+10.csv,No.,1219,30991.0,91128.0,60137.0,-59214.5,181333.5,0.0,0.0,Screened using the 1.5×IQR rule
+FTP_EXP1.csv,TCP Stream,721,1771.0,3663.0,1892.0,-1067.0,6501.0,0.0,0.0,Screened using the 1.5×IQR rule
+FTP_EXP1.csv,TCP Window Size,721,5824.0,64256.0,58432.0,-81824.0,151904.0,0.0,0.0,Screened using the 1.5×IQR rule
+SQL-Injection2.csv,frame number,5000,4542.5,13428.0,8885.5,-8785.75,26756.25,0.0,0.0,Screened using the 1.5×IQR rule
+SQL-Injection2.csv,No.,5000,4542.5,13428.0,8885.5,-8785.75,26756.25,0.0,0.0,Screened using the 1.5×IQR rule
+SQLinjection-UPDATED.csv,HTTP Response Code,229,200.0,404.0,204.0,-106.0,710.0,0.0,0.0,Screened using the 1.5×IQR rule
+SQLinjection-UPDATED.csv,TCP Stream,2695,6237.0,17277.5,11040.5,-10323.75,33838.25,0.0,0.0,Screened using the 1.5×IQR rule
+SQLinjection-UPDATED.csv,TCP Window Size,2695,6912.0,64240.0,57328.0,-79080.0,150232.0,0.0,0.0,Screened using the 1.5×IQR rule
+SQLinjection-UPDATED.csv,TCP Destination Port,2695,80.0,45673.0,45593.0,-68309.5,114062.5,0.0,0.0,Screened using the 1.5×IQR rule
+SQLinjection-UPDATED.csv,TCP Source Port,2695,80.0,48465.0,48385.0,-72497.5,121042.5,0.0,0.0,Screened using the 1.5×IQR rule
+SQLinjection-UPDATED.csv,Frame Time (Epoch),2696,1705176769.31675,1705176969.8114278,200.49467778205872,1705176468.5747333,1705177270.5534444,0.0,0.0,Screened using the 1.5×IQR rule
+DOS_csvvvv.csv,Time,3693,77.881226,122.801729,44.920503,10.500471500000003,190.1824835,0.0,0.0,Screened using the 1.5×IQR rule
+DOS_csvvvv.csv,No.,3693,92520.0,275834.0,183314.0,-182451.0,550805.0,0.0,0.0,Screened using the 1.5×IQR rule
+3.csv,UDP Source Port,3182,12670.0,46529.75,33859.75,-38119.625,97319.375,0.0,0.0,Screened using the 1.5×IQR rule
+3.csv,Frame Time (Epoch),3182,1699026983.1221304,1699026988.3000565,5.177926063537598,1699026975.3552413,1699026996.0669456,0.0,0.0,Screened using the 1.5×IQR rule
+FTP_EXP1.csv,frame length,721,66.0,80.0,14.0,45.0,101.0,0.0,0.0,Screened using the 1.5×IQR rule
+FTP_EXP1.csv,frame number,721,16749.0,53753.0,37004.0,-38757.0,109259.0,0.0,0.0,Screened using the 1.5×IQR rule
+FTP_EXP1.csv,Length,721,66.0,80.0,14.0,45.0,101.0,0.0,0.0,Screened using the 1.5×IQR rule
+FTP_EXP1.csv,Time,721,122.14302567,440.895461891,318.75243622100004,-355.9856286615001,919.0241162225001,0.0,0.0,Screened using the 1.5×IQR rule
+FTP_EXP1.csv,No.,721,16749.0,53753.0,37004.0,-38757.0,109259.0,0.0,0.0,Screened using the 1.5×IQR rule
+5.csv,TCP Stream,1352,17075.0,50706.5,33631.5,-33372.25,101153.75,0.0,0.0,Screened using the 1.5×IQR rule
+SQLinjection-UPDATED.csv,frame number,2696,66457.5,201875.0,135417.5,-136668.75,405001.25,0.0,0.0,Screened using the 1.5×IQR rule
+10.csv,UDP Source Port,57,53.0,50366.0,50313.0,-75416.5,125835.5,0.0,0.0,Screened using the 1.5×IQR rule
+SQLinjection-UPDATED.csv,Time,2696,58.7962697385,259.29094746525,200.49467772674998,-241.945746851625,560.032964055375,0.0,0.0,Screened using the 1.5×IQR rule
+SQLinjection-UPDATED.csv,No.,2696,66457.5,201875.0,135417.5,-136668.75,405001.25,0.0,0.0,Screened using the 1.5×IQR rule
+12.csv,UDP Source Port,96,53.0,51576.5,51523.5,-77232.25,128861.75,0.0,0.0,Screened using the 1.5×IQR rule
+12.csv,TCP Window Size,1289,8704.0,64128.0,55424.0,-74432.0,147264.0,0.0,0.0,Screened using the 1.5×IQR rule
+12.csv,TCP Destination Port,1289,22.0,39733.0,39711.0,-59544.5,99299.5,0.0,0.0,Screened using the 1.5×IQR rule
+12.csv,TCP Source Port,1289,22.0,40613.0,40591.0,-60864.5,101499.5,0.0,0.0,Screened using the 1.5×IQR rule
+12.csv,Frame Time (Epoch),1398,1700051117.4414449,1700056398.1317348,5280.690289974213,1700043196.40601,1700064319.1671698,0.0,0.0,Screened using the 1.5×IQR rule
+12.csv,frame number,1398,34931.75,105656.0,70724.25,-71154.625,211742.375,0.0,0.0,Screened using the 1.5×IQR rule
+12.csv,Time,1398,2567.34081620275,7848.03110644575,5280.690290243,-5353.69461916175,15769.06654181025,0.0,0.0,Screened using the 1.5×IQR rule
+12.csv,No.,1398,34931.75,105656.0,70724.25,-71154.625,211742.375,0.0,0.0,Screened using the 1.5×IQR rule
+SQLinjection-UPDATED.csv,HTTP Content-Length,229,370.0,4336.0,3966.0,-5579.0,10285.0,0.0,0.0,Screened using the 1.5×IQR rule
+SYN-Flood.csv,TCP Stream,1999,131274.5,417770.0,286495.5,-298468.75,847513.25,0.0,0.0,Screened using the 1.5×IQR rule
+SYN-Flood.csv,TCP Window Size,1999,0.0,512.0,512.0,-768.0,1280.0,0.0,0.0,Screened using the 1.5×IQR rule
+SYN-Flood.csv,TCP Acknowledgment Number,1999,448.0,1112279924.0,1112279476.0,-1668418766.0,2780699138.0,0.0,0.0,Screened using the 1.5×IQR rule
+SYN-Flood.csv,TCP Sequence Number,1999,0.0,1.0,1.0,-1.5,2.5,0.0,0.0,Screened using the 1.5×IQR rule
+SYN-Flood.csv,TCP Length,1999,0.0,447.0,447.0,-670.5,1117.5,0.0,0.0,Screened using the 1.5×IQR rule
+SYN-Flood.csv,IP Length,1999,40.0,487.0,447.0,-630.5,1157.5,0.0,0.0,Screened using the 1.5×IQR rule
+SYN-Flood.csv,Frame Time (Epoch),1999,1709399215.236866,1709399344.1405106,128.90364456176758,1709399021.8813992,1709399537.4959774,0.0,0.0,Screened using the 1.5×IQR rule
+SYN-Flood.csv,frame length,1999,60.0,501.0,441.0,-601.5,1162.5,0.0,0.0,Screened using the 1.5×IQR rule
+DDOSRAW.csv,frame number,3265,81482.0,244045.0,162563.0,-162362.5,487889.5,0.0,0.0,Screened using the 1.5×IQR rule
+DDOSRAW.csv,Length,3265,360.0,840.0,480.0,-360.0,1560.0,0.0,0.0,Screened using the 1.5×IQR rule
+DDOSRAW.csv,Time,3265,19.020830648,55.747322618,36.72649197,-36.068907306999996,110.837060573,0.0,0.0,Screened using the 1.5×IQR rule
+DDOSRAW.csv,No.,3265,81482.0,244045.0,162563.0,-162362.5,487889.5,0.0,0.0,Screened using the 1.5×IQR rule
+DDOS ICMP.csv,Frame Time (Epoch),2000,1709398627.9621105,1709398764.695456,136.73334550857544,1709398422.8620923,1709398969.7954743,0.0,0.0,Screened using the 1.5×IQR rule
+5.csv,No.,1357,34225.0,101747.0,67522.0,-67058.0,203030.0,0.0,0.0,Screened using the 1.5×IQR rule
+DOS_csvvvv.csv,TCP Stream,2786,5289.25,16975.75,11686.5,-12240.5,34505.5,0.0,0.0,Screened using the 1.5×IQR rule
+DOS_csvvvv.csv,TCP Window Size,2786,6912.0,64240.0,57328.0,-79080.0,150232.0,0.0,0.0,Screened using the 1.5×IQR rule
+DOS_csvvvv.csv,TCP Acknowledgment Number,2786,1.0,4345.0,4344.0,-6515.0,10861.0,0.0,0.0,Screened using the 1.5×IQR rule
+DOS_csvvvv.csv,TCP Destination Port,2786,80.0,43382.0,43302.0,-64873.0,108335.0,0.0,0.0,Screened using the 1.5×IQR rule
+DOS_csvvvv.csv,TCP Source Port,2786,80.0,47945.5,47865.5,-71718.25,119743.75,0.0,0.0,Screened using the 1.5×IQR rule
+DOS_csvvvv.csv,Frame Time (Epoch),3693,1708870477.09544,1708870522.01595,44.920510053634644,1708870409.714675,1708870589.3967152,0.0,0.0,Screened using the 1.5×IQR rule
+SYN-Flood.csv,frame number,1999,327459.5,916290.5,588831.0,-555787.0,1799537.0,0.0,0.0,Screened using the 1.5×IQR rule
+SYN-Flood.csv,Length,1999,60.0,501.0,441.0,-601.5,1162.5,0.0,0.0,Screened using the 1.5×IQR rule
+SYN-Flood.csv,Time,1999,70.3834015875,199.28704624099998,128.90364465349998,-122.97206539274995,392.64251322124994,0.0,0.0,Screened using the 1.5×IQR rule
+SYN-Flood.csv,No.,1999,327459.5,916290.5,588831.0,-555787.0,1799537.0,0.0,0.0,Screened using the 1.5×IQR rule
+12.csv,UDP Length,96,52.0,111.0,59.0,-36.5,199.5,0.0,0.0,Screened using the 1.5×IQR rule
+12.csv,UDP Destination Port,96,53.0,47397.5,47344.5,-70963.75,118414.25,0.0,0.0,Screened using the 1.5×IQR rule
+9.csv,TCP Stream,2124,12.0,25.0,13.0,-7.5,44.5,0.0,0.0,Screened using the 1.5×IQR rule
+9.csv,TCP Destination Port,2124,80.0,47220.5,47140.5,-70630.75,117931.25,0.0,0.0,Screened using the 1.5×IQR rule
+9.csv,TCP Source Port,2124,80.0,54940.0,54860.0,-82210.0,137230.0,0.0,0.0,Screened using the 1.5×IQR rule
+XSS-1.csv,Frame Time (Epoch),2318,1704990664.2672985,1704990944.0738697,279.8065712451935,1704990244.5574417,1704991363.7837267,0.0,0.0,Screened using the 1.5×IQR rule
+XSS-1.csv,frame number,2318,580.25,1738.75,1158.5,-1157.5,3476.5,0.0,0.0,Screened using the 1.5×IQR rule
+XSS-1.csv,Time,2318,98.415246111,378.22181734525,279.80657123425,-321.294610740375,797.931674196625,0.0,0.0,Screened using the 1.5×IQR rule
+XSS-1.csv,No.,2318,580.25,1738.75,1158.5,-1157.5,3476.5,0.0,0.0,Screened using the 1.5×IQR rule
+3.csv,frame length,3182,60.0,70.0,10.0,45.0,85.0,0.0,0.0,Screened using the 1.5×IQR rule
+3.csv,frame number,3182,79634.75,237917.5,158282.75,-157789.375,475341.625,0.0,0.0,Screened using the 1.5×IQR rule
+3.csv,Length,3182,60.0,70.0,10.0,45.0,85.0,0.0,0.0,Screened using the 1.5×IQR rule
+3.csv,Time,3182,3.649647444,8.8275736585,5.1779262145,-4.11724187775,16.59446298025,0.0,0.0,Screened using the 1.5×IQR rule
+3.csv,No.,3182,79634.75,237917.5,158282.75,-157789.375,475341.625,0.0,0.0,Screened using the 1.5×IQR rule
+DDOSRAW.csv,TCP Length,3265,306.0,786.0,480.0,-414.0,1506.0,0.0,0.0,Screened using the 1.5×IQR rule
+DDOSRAW.csv,IP Length,3265,346.0,826.0,480.0,-374.0,1546.0,0.0,0.0,Screened using the 1.5×IQR rule
+DDOSRAW.csv,Frame Time (Epoch),3265,1709400083.7285063,1709400120.4549985,36.726492166519165,1709400028.6387682,1709400175.5447369,0.0,0.0,Screened using the 1.5×IQR rule
+DDOSRAW.csv,frame length,3265,360.0,840.0,480.0,-360.0,1560.0,0.0,0.0,Screened using the 1.5×IQR rule
+XSS-2.csv,TCP Stream,2129,4870.0,14872.0,10002.0,-10133.0,29875.0,0.0,0.0,Screened using the 1.5×IQR rule
+XSS-2.csv,TCP Window Size,2129,6912.0,64240.0,57328.0,-79080.0,150232.0,0.0,0.0,Screened using the 1.5×IQR rule
+XSS-2.csv,TCP Destination Port,2129,80.0,48858.0,48778.0,-73087.0,122025.0,0.0,0.0,Screened using the 1.5×IQR rule
+XSS-2.csv,TCP Source Port,2129,80.0,49824.0,49744.0,-74536.0,124440.0,0.0,0.0,Screened using the 1.5×IQR rule
+XSS-2.csv,Frame Time (Epoch),2131,1705170616.6884813,1705170783.8765578,167.18807649612427,1705170365.9063666,1705171034.6586726,0.0,0.0,Screened using the 1.5×IQR rule
+normal_data.csv,HTTP Response Code,450,200.0,401.0,201.0,-101.5,702.5,0.0,0.0,Screened using the 1.5×IQR rule
+normal_data.csv,UDP Length,25,44.0,61.0,17.0,18.5,86.5,0.0,0.0,Screened using the 1.5×IQR rule
+normal_data.csv,UDP Source Port,25,36393.0,54173.0,17780.0,9723.0,80843.0,0.0,0.0,Screened using the 1.5×IQR rule
+normal_data.csv,TCP Stream,4971,1891.5,11817.0,9925.5,-12996.75,26705.25,0.0,0.0,Screened using the 1.5×IQR rule
+normal_data.csv,Time,5000,11.87174375,4720.149152,4708.27740825,-7050.544368625,11782.565264375,0.0,0.0,Screened using the 1.5×IQR rule
+normal_data.csv,No.,5000,52432.5,172322.5,119890.0,-127402.5,352157.5,0.0,0.0,Screened using the 1.5×IQR rule
+normal_data.csv,IP Version,4997,4.0,4.0,0.0,,,,,Not evaluated — IQR is zero or undefined
+DOS_csvvvv.csv,IP TTL,3693,64.0,64.0,0.0,,,,,Not evaluated — IQR is zero or undefined
+5.csv,Length,1357,60.0,60.0,0.0,,,,,Not evaluated — IQR is zero or undefined
+5.csv,frame length,1357,60.0,60.0,0.0,,,,,Not evaluated — IQR is zero or undefined
+5.csv,TCP Length,1352,0.0,0.0,0.0,,,,,Not evaluated — IQR is zero or undefined
+FTP_EXP1.csv,IP TTL,721,64.0,64.0,0.0,,,,,Not evaluated — IQR is zero or undefined
+10.csv,IP TTL,1214,64.0,64.0,0.0,,,,,Not evaluated — IQR is zero or undefined
+10.csv,IP Version,1215,4.0,4.0,0.0,,,,,Not evaluated — IQR is zero or undefined
+Fuzzing.csv,HTTP Response Code,433,404.0,404.0,0.0,,,,,Not evaluated — IQR is zero or undefined
+6.csv,IP Fragment Offset,1598,0.0,0.0,0.0,,,,,Not evaluated — IQR is zero or undefined
+6.csv,TCP Window Size,1566,65535.0,65535.0,0.0,,,,,Not evaluated — IQR is zero or undefined
+7.csv,TCP Length,2788,0.0,0.0,0.0,,,,,Not evaluated — IQR is zero or undefined
+SQL Injection.csv,IP TTL,264,64.0,64.0,0.0,,,,,Not evaluated — IQR is zero or undefined
+SQL Injection.csv,IP Version,267,4.0,4.0,0.0,,,,,Not evaluated — IQR is zero or undefined
+SQL-Injection2.csv,IP TTL,4990,64.0,64.0,0.0,,,,,Not evaluated — IQR is zero or undefined
+SQLinjection-UPDATED.csv,IP TTL,2696,64.0,64.0,0.0,,,,,Not evaluated — IQR is zero or undefined
+SQLinjection-UPDATED.csv,TCP Length,2695,0.0,0.0,0.0,,,,,Not evaluated — IQR is zero or undefined
+12.csv,IP TTL,1385,64.0,64.0,0.0,,,,,Not evaluated — IQR is zero or undefined
+9.csv,HTTP Response Code,547,304.0,304.0,0.0,,,,,Not evaluated — IQR is zero or undefined
+XSS-1.csv,IP TTL,2274,64.0,64.0,0.0,,,,,Not evaluated — IQR is zero or undefined
+XSS-1.csv,IP Version,2276,4.0,4.0,0.0,,,,,Not evaluated — IQR is zero or undefined
+XSS-1.csv,HTTP Response Code,92,200.0,200.0,0.0,,,,,Not evaluated — IQR is zero or undefined
+XSS-2.csv,IP TTL,2130,64.0,64.0,0.0,,,,,Not evaluated — IQR is zero or undefined
+XSS-2.csv,TCP Length,2129,0.0,0.0,0.0,,,,,Not evaluated — IQR is zero or undefined
+XSS-2.csv,HTTP Response Code,189,200.0,200.0,0.0,,,,,Not evaluated — IQR is zero or undefined

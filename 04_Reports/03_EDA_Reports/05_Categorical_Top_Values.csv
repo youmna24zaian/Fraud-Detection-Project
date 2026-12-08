@@ -1,0 +1,159 @@
+File Name,Feature,Value,Count,Percentage of Sample (%)
+normal_data.csv,IP Length,52,1830,36.6
+normal_data.csv,IP Length,52.0,901,18.02
+normal_data.csv,IP Length,60,426,8.52
+normal_data.csv,IP Length,60.0,232,4.64
+normal_data.csv,IP Length,1357.0,112,2.24
+normal_data.csv,IP Length,2948,106,2.12
+normal_data.csv,IP Length,147.0,104,2.08
+normal_data.csv,IP Length,91,89,1.78
+normal_data.csv,IP Length,153,86,1.72
+normal_data.csv,IP Length,1500,83,1.66
+normal_data.csv,IP TTL,64,3423,68.46
+normal_data.csv,IP TTL,64.0,1573,31.46
+normal_data.csv,IP TTL,<MISSING>,4,0.08
+normal_data.csv,IP Fragment Offset,0,3423,68.46
+normal_data.csv,IP Fragment Offset,0.0,1573,31.46
+normal_data.csv,IP Fragment Offset,<MISSING>,4,0.08
+normal_data.csv,IP Version,4,3824,76.48
+normal_data.csv,IP Version,4.0,1172,23.44
+normal_data.csv,IP Version,<MISSING>,3,0.06
+normal_data.csv,IP Version,6.0,1,0.02
+normal_data.csv,UDP Checksum,<MISSING>,4975,99.5
+normal_data.csv,UDP Checksum,0x8400,4,0.08
+normal_data.csv,UDP Checksum,0x8405,2,0.04
+normal_data.csv,UDP Checksum,0x83f6,2,0.04
+normal_data.csv,UDP Checksum,0xf163,1,0.02
+normal_data.csv,UDP Checksum,0xfdc7,1,0.02
+normal_data.csv,UDP Checksum,0x9b8e,1,0.02
+normal_data.csv,UDP Checksum,0x3528,1,0.02
+normal_data.csv,UDP Checksum,0x9819,1,0.02
+normal_data.csv,UDP Checksum,0x4f53,1,0.02
+normal_data.csv,ICMP Checksum,<MISSING>,5000,100.0
+normal_data.csv,HTTP User-Agent,<MISSING>,4673,93.46
+normal_data.csv,HTTP User-Agent,ApacheBench/2.3,294,5.88
+normal_data.csv,HTTP User-Agent,python-requests/2.31.0,24,0.48
+normal_data.csv,HTTP User-Agent,Mozilla/5.0 (X11; Linux x86_64; rv:102.0) Gecko/20100101 Firefox/102.0,9,0.18
+normal_data.csv,HTTP Cookie,<MISSING>,4991,99.82
+normal_data.csv,HTTP Cookie,JSESSIONID=8939DCAB4B0D5F43538228F65621836F,7,0.14
+normal_data.csv,HTTP Cookie,"showhints=1; username=joe; uid=25; JSESSIONID=8939DCAB4B0D5F43538228F65621836F; Server=b3dhc3Bid2E=; acopendivids=swingset,jotto,phpbb2,redmine; acgroupswithpersist=nada; PHPSESSID=lqht2ormph52c4mhk4ug3fu6h2",1,0.02
+normal_data.csv,HTTP Cookie,"JSESSIONID=8939DCAB4B0D5F43538228F65621836F; Server=b3dhc3Bid2E=; acopendivids=swingset,jotto,phpbb2,redmine; acgroupswithpersist=nada; PHPSESSID=lqht2ormph52c4mhk4ug3fu6h2",1,0.02
+normal_data.csv,HTTP Referer,<MISSING>,4991,99.82
+normal_data.csv,HTTP Referer,http://192.168.1.104/WebGoat/attack?Screen=65&menu=200,2,0.04
+normal_data.csv,HTTP Referer,http://192.168.1.104/WebGoat/attack?Screen=32&menu=5,1,0.02
+normal_data.csv,HTTP Referer,http://192.168.1.104/mutillidae/index.php?page=captured-data.php,1,0.02
+normal_data.csv,HTTP Referer,http://192.168.1.104/WebGoat/attack?Screen=55&menu=400,1,0.02
+normal_data.csv,HTTP Referer,http://192.168.1.104/ESAPI-Java-SwingSet-Interactive/style/style.css,1,0.02
+normal_data.csv,HTTP Referer,http://192.168.1.104/WebGoat/attack?Screen=66&menu=500,1,0.02
+normal_data.csv,HTTP Referer,http://192.168.1.104/WebGoat/attack?Screen=53&menu=200,1,0.02
+normal_data.csv,HTTP Referer,http://192.168.1.104/WebGoat/attack?Screen=33&menu=500,1,0.02
+normal_data.csv,HTTP Location,<MISSING>,4999,99.98
+normal_data.csv,HTTP Location,http://192.168.1.104/AppSensorDemo/login.jsp,1,0.02
+normal_data.csv,HTTP Authorization,<MISSING>,4993,99.86
+normal_data.csv,HTTP Authorization,Basic cm9vdDpvd2FzcGJ3YQ==,7,0.14
+normal_data.csv,DNS Query Name,<MISSING>,4975,99.5
+normal_data.csv,DNS Query Name,content-signature-2.cdn.mozilla.net,5,0.1
+normal_data.csv,DNS Query Name,ntp.ubuntu.com.local.lab,4,0.08
+normal_data.csv,DNS Query Name,content-signature-2.cdn.mozilla.net.local.lab,2,0.04
+normal_data.csv,DNS Query Name,connectivity-check.ubuntu.com,2,0.04
+normal_data.csv,DNS Query Name,wpad.local.lab,2,0.04
+normal_data.csv,DNS Query Name,push.services.mozilla.com,2,0.04
+normal_data.csv,DNS Query Name,ntp.ubuntu.com,2,0.04
+normal_data.csv,DNS Query Name,owasp-esapi-java.googlecode.com.local.lab,1,0.02
+normal_data.csv,DNS Query Name,owaspbwa,1,0.02
+normal_data.csv,DNS Query Type,<MISSING>,4975,99.5
+normal_data.csv,DNS Query Type,A (Host Address),17,0.34
+normal_data.csv,DNS Query Type,AAAA (IPv6 Address),8,0.16
+DDOSRAW.csv,UDP Checksum,<MISSING>,3265,100.0
+DDOSRAW.csv,DNS Query Name,<MISSING>,3265,100.0
+DDOSRAW.csv,DNS Query Type,<MISSING>,3265,100.0
+DOS_csvvvv.csv,ICMP Checksum,<MISSING>,2787,75.467
+DOS_csvvvv.csv,ICMP Checksum,0xec61,2,0.054
+DOS_csvvvv.csv,ICMP Checksum,0x84e0,2,0.054
+DOS_csvvvv.csv,ICMP Checksum,0xa175,1,0.027
+DOS_csvvvv.csv,ICMP Checksum,0xb972,1,0.027
+DOS_csvvvv.csv,ICMP Checksum,0x763c,1,0.027
+DOS_csvvvv.csv,ICMP Checksum,0xab85,1,0.027
+DOS_csvvvv.csv,ICMP Checksum,0x051a,1,0.027
+DOS_csvvvv.csv,ICMP Checksum,0x0f1d,1,0.027
+DOS_csvvvv.csv,ICMP Checksum,0xb71c,1,0.027
+5.csv,IP Length,40,685,50.479
+5.csv,IP Length,44,634,46.721
+5.csv,IP Length,52,12,0.884
+5.csv,IP Length,60,7,0.516
+5.csv,IP Length,72,6,0.442
+5.csv,IP Length,1138,3,0.221
+5.csv,IP Length,139,1,0.074
+5.csv,IP Length,116,1,0.074
+5.csv,IP Length,201,1,0.074
+5.csv,IP Length,57,1,0.074
+5.csv,IP TTL,64,724,53.353
+5.csv,IP TTL,37,40,2.948
+5.csv,IP TTL,39,38,2.8
+5.csv,IP TTL,41,34,2.506
+5.csv,IP TTL,57,32,2.358
+5.csv,IP TTL,51,32,2.358
+5.csv,IP TTL,47,32,2.358
+5.csv,IP TTL,43,32,2.358
+5.csv,IP TTL,38,31,2.284
+5.csv,IP TTL,52,31,2.284
+5.csv,IP Fragment Offset,0,1357,100.0
+5.csv,IP Version,4,1357,100.0
+5.csv,UDP Checksum,<MISSING>,1352,99.632
+5.csv,UDP Checksum,0xe44c,1,0.074
+5.csv,UDP Checksum,0x36dd,1,0.074
+5.csv,UDP Checksum,0x8c8b,1,0.074
+5.csv,UDP Checksum,0x1804,1,0.074
+5.csv,UDP Checksum,0xa247,1,0.074
+5.csv,ICMP Checksum,<MISSING>,1357,100.0
+5.csv,HTTP Request Method,<MISSING>,1357,100.0
+5.csv,HTTP Request URI,<MISSING>,1357,100.0
+5.csv,HTTP Request Version,<MISSING>,1357,100.0
+5.csv,HTTP Full URI,<MISSING>,1357,100.0
+5.csv,HTTP User-Agent,<MISSING>,1357,100.0
+5.csv,HTTP Content Type,<MISSING>,1354,99.779
+5.csv,HTTP Content Type,text/html,3,0.221
+5.csv,HTTP Host,<MISSING>,1357,100.0
+5.csv,HTTP Connection,<MISSING>,1354,99.779
+5.csv,HTTP Connection,close,3,0.221
+5.csv,DNS Query Name,<MISSING>,1351,99.558
+5.csv,DNS Query Name,108.1.168.192.in-addr.arpa,5,0.368
+5.csv,DNS Query Name,version.bind,1,0.074
+5.csv,DNS Query Type,<MISSING>,1351,99.558
+5.csv,DNS Query Type,PTR (domain name PoinTeR),5,0.368
+5.csv,DNS Query Type,TXT (Text strings),1,0.074
+10.csv,HTTP Request Method,<MISSING>,1219,100.0
+10.csv,HTTP Request URI,<MISSING>,1219,100.0
+10.csv,HTTP Request Version,<MISSING>,1219,100.0
+10.csv,HTTP Full URI,<MISSING>,1219,100.0
+10.csv,HTTP User-Agent,<MISSING>,1219,100.0
+10.csv,HTTP Content Type,<MISSING>,1218,99.918
+10.csv,HTTP Content Type,text/html,1,0.082
+10.csv,HTTP Host,<MISSING>,1219,100.0
+10.csv,HTTP Connection,<MISSING>,1218,99.918
+10.csv,HTTP Connection,close,1,0.082
+Fuzzing.csv,UDP Checksum,<MISSING>,1175,99.915
+Fuzzing.csv,UDP Checksum,0xfa20,1,0.085
+Fuzzing.csv,HTTP Cookie,<MISSING>,1129,96.003
+Fuzzing.csv,HTTP Cookie,PHPSESSID=a4885a1d1802209109693054d94ae214; security=low,47,3.997
+7.csv,UDP Checksum,<MISSING>,2788,99.964
+7.csv,UDP Checksum,0x76a4,1,0.036
+7.csv,HTTP Cookie,<MISSING>,2789,100.0
+7.csv,HTTP Referer,<MISSING>,2789,100.0
+7.csv,HTTP Location,<MISSING>,2789,100.0
+7.csv,HTTP Connection,<MISSING>,2789,100.0
+7.csv,DNS Query Name,<MISSING>,2788,99.964
+7.csv,DNS Query Name,108.1.168.192.in-addr.arpa,1,0.036
+7.csv,DNS Query Type,<MISSING>,2788,99.964
+7.csv,DNS Query Type,PTR (domain name PoinTeR),1,0.036
+SQLinjection-UPDATED.csv,HTTP Location,<MISSING>,2661,98.702
+SQLinjection-UPDATED.csv,HTTP Location,../../login.php,35,1.298
+SQLinjection-UPDATED.csv,DNS Query Name,<MISSING>,2695,99.963
+SQLinjection-UPDATED.csv,DNS Query Name,wpad,1,0.037
+SQLinjection-UPDATED.csv,DNS Query Type,<MISSING>,2695,99.963
+SQLinjection-UPDATED.csv,DNS Query Type,A (Host Address),1,0.037
+12.csv,HTTP User-Agent,<MISSING>,1398,100.0
+12.csv,HTTP Content Type,<MISSING>,1398,100.0
+XSS-2.csv,HTTP Referer,<MISSING>,2130,99.953
+XSS-2.csv,HTTP Referer,http://192.168.1.104/wordpress/,1,0.047
+XSS-2.csv,HTTP Authorization,<MISSING>,2131,100.0

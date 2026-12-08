@@ -1,0 +1,10 @@
+Metric,Value
+CSV files discovered,21
+CSV files sampled successfully,21
+Total rows read during EDA sampling,4543916
+Total EDA sample rows,47336
+Files with explicit label column,4
+Files without explicit label column,17
+Raw data modified,False
+Raw files merged,False
+Folder-derived labels created,False

@@ -1,0 +1,22 @@
+File Name,Has Explicit Label Column,Label Column,Sample Rows,Unique Observed Labels
+normal_data.csv,True,label,5000,1
+MITM-ARP Spoofing.csv,True,label,969,1
+DDOS ICMP.csv,False,,2000,0
+DDOSRAW.csv,False,,3265,0
+3.csv,False,,3182,0
+DOS_csvvvv.csv,False,,3693,0
+5.csv,True,label,1357,1
+FTP_EXP1.csv,False,,721,0
+10.csv,False,,1219,0
+Fuzzing.csv,True,label,1176,1
+ICMP-Flood.csv,False,,2401,0
+6.csv,False,,1623,0
+7.csv,False,,2789,0
+SQL Injection.csv,False,,271,0
+SQL-Injection2.csv,False,,5000,0
+SQLinjection-UPDATED.csv,False,,2696,0
+12.csv,False,,1398,0
+SYN-Flood.csv,False,,1999,0
+9.csv,False,,2128,0
+XSS-1.csv,False,,2318,0
+XSS-2.csv,False,,2131,0

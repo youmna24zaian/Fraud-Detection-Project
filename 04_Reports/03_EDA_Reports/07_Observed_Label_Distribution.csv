@@ -1,0 +1,5 @@
+File Name,Observed Label,Sample Count,Sample Percentage (%)
+normal_data.csv,normal,5000,100.0
+MITM-ARP Spoofing.csv,MITM-ARP-Spoofing,969,100.0
+5.csv,Exploiting-FTP,1357,100.0
+Fuzzing.csv,fuzzing,1176,100.0

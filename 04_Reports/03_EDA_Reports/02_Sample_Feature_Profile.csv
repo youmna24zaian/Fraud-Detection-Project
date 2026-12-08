@@ -1,0 +1,1268 @@
+File Name,Feature,Sample Rows,Non-Missing Values,Missing Values,Missing (%),Unique Values,Numeric Parse Success (%)
+normal_data.csv,No.,5000,5000,0,0.0,4963,100.0
+normal_data.csv,Time,5000,5000,0,0.0,4976,100.0
+normal_data.csv,Source,5000,5000,0,0.0,7,0.0
+normal_data.csv,Destination,5000,5000,0,0.0,6,0.0
+normal_data.csv,Protocol,5000,5000,0,0.0,5,0.0
+normal_data.csv,Length,5000,5000,0,0.0,195,100.0
+normal_data.csv,Info,5000,5000,0,0.0,3922,0.0
+normal_data.csv,frame number,5000,5000,0,0.0,4963,100.0
+normal_data.csv,frame length,5000,5000,0,0.0,195,100.0
+normal_data.csv,Frame Time,5000,5000,0,0.0,4981,0.0
+normal_data.csv,Frame Time (Epoch),5000,5000,0,0.0,924,100.0
+normal_data.csv,Frame Protocols,5000,5000,0,0.0,11,0.0
+normal_data.csv,Ethernet Source,5000,5000,0,0.0,4,0.0
+normal_data.csv,Ethernet Destination,5000,5000,0,0.0,5,0.0
+normal_data.csv,Ethernet Type,5000,5000,0,0.0,3,0.0
+normal_data.csv,IP Source,5000,4996,4,0.08,4,0.0
+normal_data.csv,IP Destination,5000,4996,4,0.08,4,0.0
+normal_data.csv,IP Length,5000,4996,4,0.08,212,100.0
+normal_data.csv,IP TTL,5000,4996,4,0.08,2,100.0
+normal_data.csv,IP Flags,5000,4996,4,0.08,2,0.0
+normal_data.csv,IP Fragment Offset,5000,4996,4,0.08,2,100.0
+normal_data.csv,IP Protocol,5000,4996,4,0.08,2,0.0
+normal_data.csv,IP Version,5000,4997,3,0.06,3,100.0
+normal_data.csv,IP DSCP Field,5000,4996,4,0.08,1,0.0
+normal_data.csv,IP Checksum,5000,4996,4,0.08,4500,0.0
+normal_data.csv,TCP Source Port,5000,4971,29,0.58,2058,100.0
+normal_data.csv,TCP Destination Port,5000,4971,29,0.58,2047,100.0
+normal_data.csv,TCP Length,5000,4971,29,0.58,182,100.0
+normal_data.csv,TCP Sequence Number,5000,4971,29,0.58,868,100.0
+normal_data.csv,TCP Acknowledgment Number,5000,4971,29,0.58,928,100.0
+normal_data.csv,TCP Flags,5000,4971,29,0.58,5,0.0
+normal_data.csv,TCP SYN Flag,5000,4971,29,0.58,2,0.0
+normal_data.csv,TCP ACK Flag,5000,4971,29,0.58,2,0.0
+normal_data.csv,TCP FIN Flag,5000,4971,29,0.58,2,0.0
+normal_data.csv,TCP RST Flag,5000,4971,29,0.58,1,0.0
+normal_data.csv,TCP Window Size,5000,4971,29,0.58,546,100.0
+normal_data.csv,TCP Checksum,5000,4971,29,0.58,4305,0.0
+normal_data.csv,TCP Stream,5000,4971,29,0.58,3836,100.0
+normal_data.csv,UDP Source Port,5000,25,4975,99.5,25,100.0
+normal_data.csv,UDP Destination Port,5000,25,4975,99.5,1,100.0
+normal_data.csv,UDP Length,5000,25,4975,99.5,11,100.0
+normal_data.csv,UDP Checksum,5000,25,4975,99.5,20,0.0
+normal_data.csv,ICMP Type,5000,0,5000,100.0,0,0.0
+normal_data.csv,ICMP Checksum,5000,0,5000,100.0,0,0.0
+normal_data.csv,HTTP Request Method,5000,433,4567,91.34,1,0.0
+normal_data.csv,HTTP Request URI,5000,433,4567,91.34,37,0.0
+normal_data.csv,HTTP Request Version,5000,433,4567,91.34,2,0.0
+normal_data.csv,HTTP Full URI,5000,433,4567,91.34,37,0.0
+normal_data.csv,HTTP Response Code,5000,450,4550,91.0,5,100.0
+normal_data.csv,HTTP User-Agent,5000,327,4673,93.46,3,0.0
+normal_data.csv,HTTP Content-Length,5000,431,4569,91.38,19,100.0
+normal_data.csv,HTTP Content Type,5000,446,4554,91.08,6,0.0
+normal_data.csv,HTTP Cookie,5000,9,4991,99.82,3,0.0
+normal_data.csv,HTTP Host,5000,433,4567,91.34,2,0.0
+normal_data.csv,HTTP Referer,5000,9,4991,99.82,8,0.0
+normal_data.csv,HTTP Location,5000,1,4999,99.98,1,0.0
+normal_data.csv,HTTP Authorization,5000,7,4993,99.86,1,0.0
+normal_data.csv,HTTP Connection,5000,387,4613,92.26,3,0.0
+normal_data.csv,DNS Query Name,5000,25,4975,99.5,13,0.0
+normal_data.csv,DNS Query Type,5000,25,4975,99.5,2,0.0
+normal_data.csv,label,5000,5000,0,0.0,1,0.0
+MITM-ARP Spoofing.csv,No.,969,969,0,0.0,969,100.0
+MITM-ARP Spoofing.csv,Time,969,969,0,0.0,969,100.0
+MITM-ARP Spoofing.csv,Source,969,969,0,0.0,1,0.0
+MITM-ARP Spoofing.csv,Destination,969,969,0,0.0,3,0.0
+MITM-ARP Spoofing.csv,Protocol,969,969,0,0.0,1,0.0
+MITM-ARP Spoofing.csv,Length,969,969,0,0.0,1,100.0
+MITM-ARP Spoofing.csv,Info,969,969,0,0.0,965,0.0
+MITM-ARP Spoofing.csv,frame number,969,969,0,0.0,969,100.0
+MITM-ARP Spoofing.csv,frame length,969,969,0,0.0,1,100.0
+MITM-ARP Spoofing.csv,Frame Time,969,969,0,0.0,969,0.0
+MITM-ARP Spoofing.csv,Frame Time (Epoch),969,969,0,0.0,200,100.0
+MITM-ARP Spoofing.csv,Frame Protocols,969,969,0,0.0,1,0.0
+MITM-ARP Spoofing.csv,Ethernet Source,969,969,0,0.0,1,0.0
+MITM-ARP Spoofing.csv,Ethernet Destination,969,969,0,0.0,3,0.0
+MITM-ARP Spoofing.csv,Ethernet Type,969,969,0,0.0,1,0.0
+MITM-ARP Spoofing.csv,IP Source,969,0,969,100.0,0,0.0
+MITM-ARP Spoofing.csv,IP Destination,969,0,969,100.0,0,0.0
+MITM-ARP Spoofing.csv,IP Length,969,0,969,100.0,0,0.0
+MITM-ARP Spoofing.csv,IP TTL,969,0,969,100.0,0,0.0
+MITM-ARP Spoofing.csv,IP Flags,969,0,969,100.0,0,0.0
+MITM-ARP Spoofing.csv,IP Fragment Offset,969,0,969,100.0,0,0.0
+MITM-ARP Spoofing.csv,IP Protocol,969,0,969,100.0,0,0.0
+MITM-ARP Spoofing.csv,IP Version,969,0,969,100.0,0,0.0
+MITM-ARP Spoofing.csv,IP DSCP Field,969,0,969,100.0,0,0.0
+MITM-ARP Spoofing.csv,IP Checksum,969,0,969,100.0,0,0.0
+MITM-ARP Spoofing.csv,TCP Source Port,969,0,969,100.0,0,0.0
+MITM-ARP Spoofing.csv,TCP Destination Port,969,0,969,100.0,0,0.0
+MITM-ARP Spoofing.csv,TCP Length,969,0,969,100.0,0,0.0
+MITM-ARP Spoofing.csv,TCP Sequence Number,969,0,969,100.0,0,0.0
+MITM-ARP Spoofing.csv,TCP Acknowledgment Number,969,0,969,100.0,0,0.0
+MITM-ARP Spoofing.csv,TCP Flags,969,0,969,100.0,0,0.0
+MITM-ARP Spoofing.csv,TCP SYN Flag,969,0,969,100.0,0,0.0
+MITM-ARP Spoofing.csv,TCP ACK Flag,969,0,969,100.0,0,0.0
+MITM-ARP Spoofing.csv,TCP FIN Flag,969,0,969,100.0,0,0.0
+MITM-ARP Spoofing.csv,TCP RST Flag,969,0,969,100.0,0,0.0
+MITM-ARP Spoofing.csv,TCP Window Size,969,0,969,100.0,0,0.0
+MITM-ARP Spoofing.csv,TCP Checksum,969,0,969,100.0,0,0.0
+MITM-ARP Spoofing.csv,TCP Stream,969,0,969,100.0,0,0.0
+MITM-ARP Spoofing.csv,UDP Source Port,969,0,969,100.0,0,0.0
+MITM-ARP Spoofing.csv,UDP Destination Port,969,0,969,100.0,0,0.0
+MITM-ARP Spoofing.csv,UDP Length,969,0,969,100.0,0,0.0
+MITM-ARP Spoofing.csv,UDP Checksum,969,0,969,100.0,0,0.0
+MITM-ARP Spoofing.csv,ICMP Type,969,0,969,100.0,0,0.0
+MITM-ARP Spoofing.csv,ICMP Checksum,969,0,969,100.0,0,0.0
+MITM-ARP Spoofing.csv,HTTP Request Method,969,0,969,100.0,0,0.0
+MITM-ARP Spoofing.csv,HTTP Request URI,969,0,969,100.0,0,0.0
+MITM-ARP Spoofing.csv,HTTP Request Version,969,0,969,100.0,0,0.0
+MITM-ARP Spoofing.csv,HTTP Full URI,969,0,969,100.0,0,0.0
+MITM-ARP Spoofing.csv,HTTP Response Code,969,0,969,100.0,0,0.0
+MITM-ARP Spoofing.csv,HTTP User-Agent,969,0,969,100.0,0,0.0
+MITM-ARP Spoofing.csv,HTTP Content-Length,969,0,969,100.0,0,0.0
+MITM-ARP Spoofing.csv,HTTP Content Type,969,0,969,100.0,0,0.0
+MITM-ARP Spoofing.csv,HTTP Cookie,969,0,969,100.0,0,0.0
+MITM-ARP Spoofing.csv,HTTP Host,969,0,969,100.0,0,0.0
+MITM-ARP Spoofing.csv,HTTP Referer,969,0,969,100.0,0,0.0
+MITM-ARP Spoofing.csv,HTTP Location,969,0,969,100.0,0,0.0
+MITM-ARP Spoofing.csv,HTTP Authorization,969,0,969,100.0,0,0.0
+MITM-ARP Spoofing.csv,HTTP Connection,969,0,969,100.0,0,0.0
+MITM-ARP Spoofing.csv,DNS Query Name,969,0,969,100.0,0,0.0
+MITM-ARP Spoofing.csv,DNS Query Type,969,0,969,100.0,0,0.0
+MITM-ARP Spoofing.csv,label,969,969,0,0.0,1,0.0
+DDOS ICMP.csv,No.,2000,2000,0,0.0,2000,100.0
+DDOS ICMP.csv,Time,2000,2000,0,0.0,2000,100.0
+DDOS ICMP.csv,Source,2000,2000,0,0.0,2,0.0
+DDOS ICMP.csv,Destination,2000,2000,0,0.0,2,0.0
+DDOS ICMP.csv,Protocol,2000,2000,0,0.0,1,0.0
+DDOS ICMP.csv,Length,2000,2000,0,0.0,9,100.0
+DDOS ICMP.csv,Info,2000,2000,0,0.0,2000,0.0
+DDOS ICMP.csv,frame number,2000,2000,0,0.0,2000,100.0
+DDOS ICMP.csv,frame length,2000,2000,0,0.0,9,100.0
+DDOS ICMP.csv,Frame Time,2000,2000,0,0.0,2000,0.0
+DDOS ICMP.csv,Frame Time (Epoch),2000,2000,0,0.0,1998,100.0
+DDOS ICMP.csv,Frame Protocols,2000,2000,0,0.0,1,0.0
+DDOS ICMP.csv,Ethernet Source,2000,2000,0,0.0,2,0.0
+DDOS ICMP.csv,Ethernet Destination,2000,2000,0,0.0,2,0.0
+DDOS ICMP.csv,Ethernet Type,2000,2000,0,0.0,1,0.0
+DDOS ICMP.csv,IP Source,2000,2000,0,0.0,2,0.0
+DDOS ICMP.csv,IP Destination,2000,2000,0,0.0,2,0.0
+DDOS ICMP.csv,IP Length,2000,2000,0,0.0,10,100.0
+DDOS ICMP.csv,IP TTL,2000,2000,0,0.0,1,100.0
+DDOS ICMP.csv,IP Flags,2000,2000,0,0.0,1,0.0
+DDOS ICMP.csv,IP Fragment Offset,2000,2000,0,0.0,1,100.0
+DDOS ICMP.csv,IP Protocol,2000,2000,0,0.0,1,0.0
+DDOS ICMP.csv,IP Version,2000,2000,0,0.0,1,100.0
+DDOS ICMP.csv,IP DSCP Field,2000,2000,0,0.0,1,0.0
+DDOS ICMP.csv,IP Checksum,2000,2000,0,0.0,1976,0.0
+DDOS ICMP.csv,TCP Source Port,2000,0,2000,100.0,0,0.0
+DDOS ICMP.csv,TCP Destination Port,2000,0,2000,100.0,0,0.0
+DDOS ICMP.csv,TCP Length,2000,0,2000,100.0,0,0.0
+DDOS ICMP.csv,TCP Sequence Number,2000,0,2000,100.0,0,0.0
+DDOS ICMP.csv,TCP Acknowledgment Number,2000,0,2000,100.0,0,0.0
+DDOS ICMP.csv,TCP Flags,2000,0,2000,100.0,0,0.0
+DDOS ICMP.csv,TCP SYN Flag,2000,0,2000,100.0,0,0.0
+DDOS ICMP.csv,TCP ACK Flag,2000,0,2000,100.0,0,0.0
+DDOS ICMP.csv,TCP FIN Flag,2000,0,2000,100.0,0,0.0
+DDOS ICMP.csv,TCP RST Flag,2000,0,2000,100.0,0,0.0
+DDOS ICMP.csv,TCP Window Size,2000,0,2000,100.0,0,0.0
+DDOS ICMP.csv,TCP Checksum,2000,0,2000,100.0,0,0.0
+DDOS ICMP.csv,TCP Stream,2000,0,2000,100.0,0,0.0
+DDOS ICMP.csv,UDP Source Port,2000,0,2000,100.0,0,0.0
+DDOS ICMP.csv,UDP Destination Port,2000,0,2000,100.0,0,0.0
+DDOS ICMP.csv,UDP Length,2000,0,2000,100.0,0,0.0
+DDOS ICMP.csv,UDP Checksum,2000,0,2000,100.0,0,0.0
+DDOS ICMP.csv,ICMP Type,2000,2000,0,0.0,1,100.0
+DDOS ICMP.csv,ICMP Checksum,2000,2000,0,0.0,1978,0.0
+DDOS ICMP.csv,HTTP Request Method,2000,0,2000,100.0,0,0.0
+DDOS ICMP.csv,HTTP Request URI,2000,0,2000,100.0,0,0.0
+DDOS ICMP.csv,HTTP Request Version,2000,0,2000,100.0,0,0.0
+DDOS ICMP.csv,HTTP Full URI,2000,0,2000,100.0,0,0.0
+DDOS ICMP.csv,HTTP Response Code,2000,0,2000,100.0,0,0.0
+DDOS ICMP.csv,HTTP User-Agent,2000,0,2000,100.0,0,0.0
+DDOS ICMP.csv,HTTP Content-Length,2000,0,2000,100.0,0,0.0
+DDOS ICMP.csv,HTTP Content Type,2000,0,2000,100.0,0,0.0
+DDOS ICMP.csv,HTTP Cookie,2000,0,2000,100.0,0,0.0
+DDOS ICMP.csv,HTTP Host,2000,0,2000,100.0,0,0.0
+DDOS ICMP.csv,HTTP Referer,2000,0,2000,100.0,0,0.0
+DDOS ICMP.csv,HTTP Location,2000,0,2000,100.0,0,0.0
+DDOS ICMP.csv,HTTP Authorization,2000,0,2000,100.0,0,0.0
+DDOS ICMP.csv,HTTP Connection,2000,0,2000,100.0,0,0.0
+DDOS ICMP.csv,DNS Query Name,2000,0,2000,100.0,0,0.0
+DDOS ICMP.csv,DNS Query Type,2000,0,2000,100.0,0,0.0
+DDOS ICMP.csv,deltatime,2000,0,2000,100.0,0,0.0
+DDOSRAW.csv,No.,3265,3265,0,0.0,3265,100.0
+DDOSRAW.csv,Time,3265,3265,0,0.0,3265,100.0
+DDOSRAW.csv,Source,3265,3265,0,0.0,1,0.0
+DDOSRAW.csv,Destination,3265,3265,0,0.0,1,0.0
+DDOSRAW.csv,Protocol,3265,3265,0,0.0,1,0.0
+DDOSRAW.csv,Length,3265,3265,0,0.0,46,100.0
+DDOSRAW.csv,Info,3265,3265,0,0.0,46,0.0
+DDOSRAW.csv,frame number,3265,3265,0,0.0,3265,100.0
+DDOSRAW.csv,frame length,3265,3265,0,0.0,46,100.0
+DDOSRAW.csv,Frame Time,3265,3265,0,0.0,3265,0.0
+DDOSRAW.csv,Frame Time (Epoch),3265,3265,0,0.0,3259,100.0
+DDOSRAW.csv,Frame Protocols,3265,3265,0,0.0,1,0.0
+DDOSRAW.csv,Ethernet Source,3265,3265,0,0.0,1,0.0
+DDOSRAW.csv,Ethernet Destination,3265,3265,0,0.0,1,0.0
+DDOSRAW.csv,Ethernet Type,3265,3265,0,0.0,1,0.0
+DDOSRAW.csv,IP Source,3265,3265,0,0.0,1,0.0
+DDOSRAW.csv,IP Destination,3265,3265,0,0.0,1,0.0
+DDOSRAW.csv,IP Length,3265,3265,0,0.0,46,100.0
+DDOSRAW.csv,IP TTL,3265,3265,0,0.0,1,100.0
+DDOSRAW.csv,IP Flags,3265,3265,0,0.0,1,0.0
+DDOSRAW.csv,IP Fragment Offset,3265,3265,0,0.0,1,100.0
+DDOSRAW.csv,IP Protocol,3265,3265,0,0.0,1,0.0
+DDOSRAW.csv,IP Version,3265,3265,0,0.0,1,100.0
+DDOSRAW.csv,IP DSCP Field,3265,3265,0,0.0,1,0.0
+DDOSRAW.csv,IP Checksum,3265,3265,0,0.0,3182,0.0
+DDOSRAW.csv,TCP Source Port,3265,3265,0,0.0,1,100.0
+DDOSRAW.csv,TCP Destination Port,3265,3265,0,0.0,1,100.0
+DDOSRAW.csv,TCP Length,3265,3265,0,0.0,46,100.0
+DDOSRAW.csv,TCP Sequence Number,3265,3265,0,0.0,1,100.0
+DDOSRAW.csv,TCP Acknowledgment Number,3265,3265,0,0.0,1,100.0
+DDOSRAW.csv,TCP Flags,3265,3265,0,0.0,1,0.0
+DDOSRAW.csv,TCP SYN Flag,3265,3265,0,0.0,1,0.0
+DDOSRAW.csv,TCP ACK Flag,3265,3265,0,0.0,1,0.0
+DDOSRAW.csv,TCP FIN Flag,3265,3265,0,0.0,1,0.0
+DDOSRAW.csv,TCP RST Flag,3265,3265,0,0.0,1,0.0
+DDOSRAW.csv,TCP Window Size,3265,3265,0,0.0,1,100.0
+DDOSRAW.csv,TCP Checksum,3265,3265,0,0.0,1,0.0
+DDOSRAW.csv,TCP Stream,3265,3265,0,0.0,1,100.0
+DDOSRAW.csv,UDP Source Port,3265,0,3265,100.0,0,0.0
+DDOSRAW.csv,UDP Destination Port,3265,0,3265,100.0,0,0.0
+DDOSRAW.csv,UDP Length,3265,0,3265,100.0,0,0.0
+DDOSRAW.csv,UDP Checksum,3265,0,3265,100.0,0,0.0
+DDOSRAW.csv,ICMP Type,3265,0,3265,100.0,0,0.0
+DDOSRAW.csv,ICMP Checksum,3265,0,3265,100.0,0,0.0
+DDOSRAW.csv,HTTP Request Method,3265,0,3265,100.0,0,0.0
+DDOSRAW.csv,HTTP Request URI,3265,0,3265,100.0,0,0.0
+DDOSRAW.csv,HTTP Request Version,3265,0,3265,100.0,0,0.0
+DDOSRAW.csv,HTTP Full URI,3265,0,3265,100.0,0,0.0
+DDOSRAW.csv,HTTP Response Code,3265,0,3265,100.0,0,0.0
+DDOSRAW.csv,HTTP User-Agent,3265,0,3265,100.0,0,0.0
+DDOSRAW.csv,HTTP Content-Length,3265,0,3265,100.0,0,0.0
+DDOSRAW.csv,HTTP Content Type,3265,0,3265,100.0,0,0.0
+DDOSRAW.csv,HTTP Cookie,3265,0,3265,100.0,0,0.0
+DDOSRAW.csv,HTTP Host,3265,0,3265,100.0,0,0.0
+DDOSRAW.csv,HTTP Referer,3265,0,3265,100.0,0,0.0
+DDOSRAW.csv,HTTP Location,3265,0,3265,100.0,0,0.0
+DDOSRAW.csv,HTTP Authorization,3265,0,3265,100.0,0,0.0
+DDOSRAW.csv,HTTP Connection,3265,0,3265,100.0,0,0.0
+DDOSRAW.csv,DNS Query Name,3265,0,3265,100.0,0,0.0
+DDOSRAW.csv,DNS Query Type,3265,0,3265,100.0,0,0.0
+DDOSRAW.csv,deltatime,3265,3265,0,0.0,2200,100.0
+3.csv,No.,3182,3182,0,0.0,3182,100.0
+3.csv,Time,3182,3182,0,0.0,3182,100.0
+3.csv,Source,3182,3182,0,0.0,1687,0.0
+3.csv,Destination,3182,3182,0,0.0,1497,0.0
+3.csv,Protocol,3182,3182,0,0.0,2,0.0
+3.csv,Length,3182,3182,0,0.0,2,100.0
+3.csv,Info,3182,3182,0,0.0,1671,0.0
+3.csv,frame number,3182,3182,0,0.0,3182,100.0
+3.csv,frame length,3182,3182,0,0.0,2,100.0
+3.csv,Frame Time,3182,3182,0,0.0,3182,0.0
+3.csv,Frame Time (Epoch),3182,3182,0,0.0,3117,100.0
+3.csv,Frame Protocols,3182,3182,0,0.0,2,0.0
+3.csv,Ethernet Source,3182,3182,0,0.0,2,0.0
+3.csv,Ethernet Destination,3182,3182,0,0.0,2,0.0
+3.csv,Ethernet Type,3182,3182,0,0.0,1,0.0
+3.csv,IP Source,3182,3182,0,0.0,3182,0.0
+3.csv,IP Destination,3182,3182,0,0.0,1497,0.0
+3.csv,IP Length,3182,3182,0,0.0,2,52.986
+3.csv,IP TTL,3182,3182,0,0.0,2,52.986
+3.csv,IP Flags,3182,3182,0,0.0,2,0.0
+3.csv,IP Fragment Offset,3182,3182,0,0.0,2,52.986
+3.csv,IP Protocol,3182,3182,0,0.0,2,0.0
+3.csv,IP Version,3182,3182,0,0.0,2,52.986
+3.csv,IP DSCP Field,3182,3182,0,0.0,2,0.0
+3.csv,IP Checksum,3182,3182,0,0.0,3154,0.0
+3.csv,TCP Source Port,3182,0,3182,100.0,0,0.0
+3.csv,TCP Destination Port,3182,0,3182,100.0,0,0.0
+3.csv,TCP Length,3182,0,3182,100.0,0,0.0
+3.csv,TCP Sequence Number,3182,0,3182,100.0,0,0.0
+3.csv,TCP Acknowledgment Number,3182,0,3182,100.0,0,0.0
+3.csv,TCP Flags,3182,0,3182,100.0,0,0.0
+3.csv,TCP SYN Flag,3182,0,3182,100.0,0,0.0
+3.csv,TCP ACK Flag,3182,0,3182,100.0,0,0.0
+3.csv,TCP FIN Flag,3182,0,3182,100.0,0,0.0
+3.csv,TCP RST Flag,3182,0,3182,100.0,0,0.0
+3.csv,TCP Window Size,3182,0,3182,100.0,0,0.0
+3.csv,TCP Checksum,3182,0,3182,100.0,0,0.0
+3.csv,TCP Stream,3182,0,3182,100.0,0,0.0
+3.csv,UDP Source Port,3182,3182,0,0.0,3119,100.0
+3.csv,UDP Destination Port,3182,3182,0,0.0,1,100.0
+3.csv,UDP Length,3182,3182,0,0.0,1,100.0
+3.csv,UDP Checksum,3182,3182,0,0.0,3085,0.0
+3.csv,ICMP Type,3182,1496,1686,52.986,1,100.0
+3.csv,ICMP Checksum,3182,1496,1686,52.986,1475,0.0
+3.csv,HTTP Request Method,3182,0,3182,100.0,0,0.0
+3.csv,HTTP Request URI,3182,0,3182,100.0,0,0.0
+3.csv,HTTP Request Version,3182,0,3182,100.0,0,0.0
+3.csv,HTTP Full URI,3182,0,3182,100.0,0,0.0
+3.csv,HTTP Response Code,3182,0,3182,100.0,0,0.0
+3.csv,HTTP User-Agent,3182,0,3182,100.0,0,0.0
+3.csv,HTTP Content-Length,3182,0,3182,100.0,0,0.0
+3.csv,HTTP Content Type,3182,0,3182,100.0,0,0.0
+3.csv,HTTP Cookie,3182,0,3182,100.0,0,0.0
+3.csv,HTTP Host,3182,0,3182,100.0,0,0.0
+3.csv,HTTP Referer,3182,0,3182,100.0,0,0.0
+3.csv,HTTP Location,3182,0,3182,100.0,0,0.0
+3.csv,HTTP Authorization,3182,0,3182,100.0,0,0.0
+3.csv,HTTP Connection,3182,0,3182,100.0,0,0.0
+3.csv,DNS Query Name,3182,0,3182,100.0,0,0.0
+3.csv,DNS Query Type,3182,0,3182,100.0,0,0.0
+DOS_csvvvv.csv,No.,3693,3693,0,0.0,3693,100.0
+DOS_csvvvv.csv,Time,3693,3693,0,0.0,3641,100.0
+DOS_csvvvv.csv,Source,3693,3693,0,0.0,4,0.0
+DOS_csvvvv.csv,Destination,3693,3693,0,0.0,4,0.0
+DOS_csvvvv.csv,Protocol,3693,3693,0,0.0,5,0.0
+DOS_csvvvv.csv,Length,3693,3693,0,0.0,54,100.0
+DOS_csvvvv.csv,Info,3693,3693,0,0.0,3458,0.0
+DOS_csvvvv.csv,frame length,3693,3693,0,0.0,54,100.0
+DOS_csvvvv.csv,Frame Time,3693,3693,0,0.0,3641,0.0
+DOS_csvvvv.csv,Frame Time (Epoch),3693,3693,0,0.0,3627,100.0
+DOS_csvvvv.csv,Frame Protocols,3693,3693,0,0.0,7,0.0
+DOS_csvvvv.csv,Ethernet Source,3693,3693,0,0.0,4,0.0
+DOS_csvvvv.csv,Ethernet Destination,3693,3693,0,0.0,3,0.0
+DOS_csvvvv.csv,Ethernet Type,3693,3693,0,0.0,1,0.0
+DOS_csvvvv.csv,IP Source,3693,3693,0,0.0,4,0.0
+DOS_csvvvv.csv,IP Destination,3693,3693,0,0.0,4,0.0
+DOS_csvvvv.csv,IP Length,3693,3693,0,0.0,55,100.0
+DOS_csvvvv.csv,IP TTL,3693,3693,0,0.0,2,100.0
+DOS_csvvvv.csv,IP Flags,3693,3693,0,0.0,2,0.0
+DOS_csvvvv.csv,IP Fragment Offset,3693,3693,0,0.0,1,100.0
+DOS_csvvvv.csv,IP Protocol,3693,3693,0,0.0,3,0.0
+DOS_csvvvv.csv,IP Version,3693,3693,0,0.0,1,100.0
+DOS_csvvvv.csv,IP DSCP Field,3693,3693,0,0.0,1,0.0
+DOS_csvvvv.csv,IP Checksum,3693,3693,0,0.0,3395,0.0
+DOS_csvvvv.csv,TCP Source Port,3693,2786,907,24.56,1558,100.0
+DOS_csvvvv.csv,TCP Destination Port,3693,2786,907,24.56,1083,100.0
+DOS_csvvvv.csv,TCP Length,3693,2786,907,24.56,51,100.0
+DOS_csvvvv.csv,TCP Sequence Number,3693,2786,907,24.56,90,100.0
+DOS_csvvvv.csv,TCP Acknowledgment Number,3693,2786,907,24.56,86,100.0
+DOS_csvvvv.csv,TCP Flags,3693,2786,907,24.56,5,0.0
+DOS_csvvvv.csv,TCP SYN Flag,3693,2786,907,24.56,2,0.0
+DOS_csvvvv.csv,TCP ACK Flag,3693,2786,907,24.56,2,0.0
+DOS_csvvvv.csv,TCP FIN Flag,3693,2786,907,24.56,2,0.0
+DOS_csvvvv.csv,TCP RST Flag,3693,2786,907,24.56,1,0.0
+DOS_csvvvv.csv,TCP Window Size,3693,2786,907,24.56,12,100.0
+DOS_csvvvv.csv,TCP Checksum,3693,2786,907,24.56,2516,0.0
+DOS_csvvvv.csv,TCP Stream,3693,2786,907,24.56,2582,100.0
+DOS_csvvvv.csv,UDP Source Port,3693,1,3692,99.973,1,100.0
+DOS_csvvvv.csv,UDP Destination Port,3693,1,3692,99.973,1,100.0
+DOS_csvvvv.csv,UDP Length,3693,1,3692,99.973,1,100.0
+DOS_csvvvv.csv,UDP Checksum,3693,1,3692,99.973,1,0.0
+DOS_csvvvv.csv,ICMP Type,3693,906,2787,75.467,1,100.0
+DOS_csvvvv.csv,ICMP Checksum,3693,906,2787,75.467,904,0.0
+DOS_csvvvv.csv,HTTP Request Method,3693,236,3457,93.61,1,0.0
+DOS_csvvvv.csv,HTTP Request URI,3693,236,3457,93.61,236,0.0
+DOS_csvvvv.csv,HTTP Request Version,3693,236,3457,93.61,1,0.0
+DOS_csvvvv.csv,HTTP Full URI,3693,236,3457,93.61,236,0.0
+DOS_csvvvv.csv,HTTP Response Code,3693,181,3512,95.099,1,100.0
+DOS_csvvvv.csv,HTTP User-Agent,3693,236,3457,93.61,6,0.0
+DOS_csvvvv.csv,HTTP Content-Length,3693,181,3512,95.099,1,100.0
+DOS_csvvvv.csv,HTTP Content Type,3693,181,3512,95.099,1,0.0
+DOS_csvvvv.csv,HTTP Cookie,3693,0,3693,100.0,0,0.0
+DOS_csvvvv.csv,HTTP Host,3693,236,3457,93.61,1,0.0
+DOS_csvvvv.csv,HTTP Referer,3693,236,3457,93.61,6,0.0
+DOS_csvvvv.csv,HTTP Location,3693,0,3693,100.0,0,0.0
+DOS_csvvvv.csv,HTTP Authorization,3693,0,3693,100.0,0,0.0
+DOS_csvvvv.csv,HTTP Connection,3693,417,3276,88.708,2,0.0
+DOS_csvvvv.csv,DNS Query Name,3693,1,3692,99.973,1,0.0
+DOS_csvvvv.csv,DNS Query Type,3693,1,3692,99.973,1,0.0
+5.csv,No.,1357,1357,0,0.0,1357,100.0
+5.csv,Time,1357,1357,0,0.0,1357,100.0
+5.csv,Source,1357,1357,0,0.0,2,0.0
+5.csv,Destination,1357,1357,0,0.0,3,0.0
+5.csv,Protocol,1357,1357,0,0.0,6,0.0
+5.csv,Length,1357,1357,0,0.0,15,100.0
+5.csv,Info,1357,1357,0,0.0,1355,0.0
+5.csv,frame number,1357,1357,0,0.0,1357,100.0
+5.csv,frame length,1357,1357,0,0.0,15,100.0
+5.csv,Frame Time,1357,1357,0,0.0,1357,0.0
+5.csv,Frame Time (Epoch),1357,1357,0,0.0,45,100.0
+5.csv,Frame Protocols,1357,1357,0,0.0,9,0.0
+5.csv,Ethernet Source,1357,1357,0,0.0,2,0.0
+5.csv,Ethernet Destination,1357,1357,0,0.0,3,0.0
+5.csv,Ethernet Type,1357,1357,0,0.0,1,0.0
+5.csv,IP Source,1357,1357,0,0.0,2,0.0
+5.csv,IP Destination,1357,1357,0,0.0,3,0.0
+5.csv,IP Length,1357,1357,0,0.0,18,100.0
+5.csv,IP TTL,1357,1357,0,0.0,48,100.0
+5.csv,IP Flags,1357,1357,0,0.0,2,0.0
+5.csv,IP Fragment Offset,1357,1357,0,0.0,2,100.0
+5.csv,IP Protocol,1357,1357,0,0.0,2,0.0
+5.csv,IP Version,1357,1357,0,0.0,2,100.0
+5.csv,IP DSCP Field,1357,1357,0,0.0,3,0.0
+5.csv,IP Checksum,1357,1357,0,0.0,668,0.0
+5.csv,TCP Source Port,1357,1352,5,0.368,711,100.0
+5.csv,TCP Destination Port,1357,1352,5,0.368,667,100.0
+5.csv,TCP Length,1357,1352,5,0.368,13,100.0
+5.csv,TCP Sequence Number,1357,1352,5,0.368,16,100.0
+5.csv,TCP Acknowledgment Number,1357,1352,5,0.368,22,100.0
+5.csv,TCP Flags,1357,1352,5,0.368,7,0.0
+5.csv,TCP SYN Flag,1357,1352,5,0.368,2,0.0
+5.csv,TCP ACK Flag,1357,1352,5,0.368,2,0.0
+5.csv,TCP FIN Flag,1357,1352,5,0.368,2,0.0
+5.csv,TCP RST Flag,1357,1352,5,0.368,2,0.0
+5.csv,TCP Window Size,1357,1352,5,0.368,9,100.0
+5.csv,TCP Checksum,1357,1352,5,0.368,1342,0.0
+5.csv,TCP Stream,1357,1352,5,0.368,1343,100.0
+5.csv,UDP Source Port,1357,5,1352,99.632,5,100.0
+5.csv,UDP Destination Port,1357,5,1352,99.632,1,100.0
+5.csv,UDP Length,1357,5,1352,99.632,1,100.0
+5.csv,UDP Checksum,1357,5,1352,99.632,5,0.0
+5.csv,ICMP Type,1357,0,1357,100.0,0,0.0
+5.csv,ICMP Checksum,1357,0,1357,100.0,0,0.0
+5.csv,HTTP Request Method,1357,0,1357,100.0,0,0.0
+5.csv,HTTP Request URI,1357,0,1357,100.0,0,0.0
+5.csv,HTTP Request Version,1357,0,1357,100.0,0,0.0
+5.csv,HTTP Full URI,1357,0,1357,100.0,0,0.0
+5.csv,HTTP Response Code,1357,3,1354,99.779,1,100.0
+5.csv,HTTP User-Agent,1357,0,1357,100.0,0,0.0
+5.csv,HTTP Content-Length,1357,3,1354,99.779,1,100.0
+5.csv,HTTP Content Type,1357,3,1354,99.779,1,0.0
+5.csv,HTTP Cookie,1357,0,1357,100.0,0,0.0
+5.csv,HTTP Host,1357,0,1357,100.0,0,0.0
+5.csv,HTTP Referer,1357,0,1357,100.0,0,0.0
+5.csv,HTTP Location,1357,0,1357,100.0,0,0.0
+5.csv,HTTP Authorization,1357,0,1357,100.0,0,0.0
+5.csv,HTTP Connection,1357,3,1354,99.779,1,0.0
+5.csv,DNS Query Name,1357,6,1351,99.558,2,0.0
+5.csv,DNS Query Type,1357,6,1351,99.558,2,0.0
+5.csv,label,1357,1357,0,0.0,1,0.0
+FTP_EXP1.csv,No.,721,721,0,0.0,721,100.0
+FTP_EXP1.csv,Time,721,721,0,0.0,721,100.0
+FTP_EXP1.csv,Source,721,721,0,0.0,2,0.0
+FTP_EXP1.csv,Destination,721,721,0,0.0,2,0.0
+FTP_EXP1.csv,Protocol,721,721,0,0.0,2,0.0
+FTP_EXP1.csv,Length,721,721,0,0.0,16,100.0
+FTP_EXP1.csv,Info,721,721,0,0.0,498,0.0
+FTP_EXP1.csv,frame number,721,721,0,0.0,721,100.0
+FTP_EXP1.csv,frame length,721,721,0,0.0,16,100.0
+FTP_EXP1.csv,Frame Time,721,721,0,0.0,721,0.0
+FTP_EXP1.csv,Frame Time (Epoch),721,721,0,0.0,717,100.0
+FTP_EXP1.csv,Frame Protocols,721,721,0,0.0,3,0.0
+FTP_EXP1.csv,Ethernet Source,721,721,0,0.0,2,0.0
+FTP_EXP1.csv,Ethernet Destination,721,721,0,0.0,2,0.0
+FTP_EXP1.csv,Ethernet Type,721,721,0,0.0,1,0.0
+FTP_EXP1.csv,IP Source,721,721,0,0.0,2,0.0
+FTP_EXP1.csv,IP Destination,721,721,0,0.0,2,0.0
+FTP_EXP1.csv,IP Length,721,721,0,0.0,17,100.0
+FTP_EXP1.csv,IP TTL,721,721,0,0.0,9,100.0
+FTP_EXP1.csv,IP Flags,721,721,0,0.0,2,0.0
+FTP_EXP1.csv,IP Fragment Offset,721,721,0,0.0,1,100.0
+FTP_EXP1.csv,IP Protocol,721,721,0,0.0,1,0.0
+FTP_EXP1.csv,IP Version,721,721,0,0.0,1,100.0
+FTP_EXP1.csv,IP DSCP Field,721,721,0,0.0,1,0.0
+FTP_EXP1.csv,IP Checksum,721,721,0,0.0,666,0.0
+FTP_EXP1.csv,TCP Source Port,721,721,0,0.0,346,100.0
+FTP_EXP1.csv,TCP Destination Port,721,721,0,0.0,339,100.0
+FTP_EXP1.csv,TCP Length,721,721,0,0.0,14,100.0
+FTP_EXP1.csv,TCP Sequence Number,721,721,0,0.0,29,100.0
+FTP_EXP1.csv,TCP Acknowledgment Number,721,721,0,0.0,34,100.0
+FTP_EXP1.csv,TCP Flags,721,721,0,0.0,6,0.0
+FTP_EXP1.csv,TCP SYN Flag,721,721,0,0.0,2,0.0
+FTP_EXP1.csv,TCP ACK Flag,721,721,0,0.0,2,0.0
+FTP_EXP1.csv,TCP FIN Flag,721,721,0,0.0,2,0.0
+FTP_EXP1.csv,TCP RST Flag,721,721,0,0.0,2,0.0
+FTP_EXP1.csv,TCP Window Size,721,721,0,0.0,6,100.0
+FTP_EXP1.csv,TCP Checksum,721,721,0,0.0,715,0.0
+FTP_EXP1.csv,TCP Stream,721,721,0,0.0,652,100.0
+FTP_EXP1.csv,UDP Source Port,721,0,721,100.0,0,0.0
+FTP_EXP1.csv,UDP Destination Port,721,0,721,100.0,0,0.0
+FTP_EXP1.csv,UDP Length,721,0,721,100.0,0,0.0
+FTP_EXP1.csv,UDP Checksum,721,0,721,100.0,0,0.0
+FTP_EXP1.csv,ICMP Type,721,0,721,100.0,0,0.0
+FTP_EXP1.csv,ICMP Checksum,721,0,721,100.0,0,0.0
+FTP_EXP1.csv,HTTP Request Method,721,0,721,100.0,0,0.0
+FTP_EXP1.csv,HTTP Request URI,721,0,721,100.0,0,0.0
+FTP_EXP1.csv,HTTP Request Version,721,0,721,100.0,0,0.0
+FTP_EXP1.csv,HTTP Full URI,721,0,721,100.0,0,0.0
+FTP_EXP1.csv,HTTP Response Code,721,0,721,100.0,0,0.0
+FTP_EXP1.csv,HTTP User-Agent,721,0,721,100.0,0,0.0
+FTP_EXP1.csv,HTTP Content-Length,721,0,721,100.0,0,0.0
+FTP_EXP1.csv,HTTP Content Type,721,0,721,100.0,0,0.0
+FTP_EXP1.csv,HTTP Cookie,721,0,721,100.0,0,0.0
+FTP_EXP1.csv,HTTP Host,721,0,721,100.0,0,0.0
+FTP_EXP1.csv,HTTP Referer,721,0,721,100.0,0,0.0
+FTP_EXP1.csv,HTTP Location,721,0,721,100.0,0,0.0
+FTP_EXP1.csv,HTTP Authorization,721,0,721,100.0,0,0.0
+FTP_EXP1.csv,HTTP Connection,721,0,721,100.0,0,0.0
+FTP_EXP1.csv,DNS Query Name,721,0,721,100.0,0,0.0
+FTP_EXP1.csv,DNS Query Type,721,0,721,100.0,0,0.0
+FTP_EXP1.csv,deltatime,721,721,0,0.0,674,100.0
+10.csv,No.,1219,1219,0,0.0,1219,100.0
+10.csv,Time,1219,1219,0,0.0,1219,100.0
+10.csv,Source,1219,1219,0,0.0,8,0.0
+10.csv,Destination,1219,1219,0,0.0,7,0.0
+10.csv,Protocol,1219,1219,0,0.0,7,0.0
+10.csv,Length,1219,1219,0,0.0,21,100.0
+10.csv,Info,1219,1219,0,0.0,1202,0.0
+10.csv,frame number,1219,1219,0,0.0,1219,100.0
+10.csv,frame length,1219,1219,0,0.0,21,100.0
+10.csv,Frame Time,1219,1219,0,0.0,1219,0.0
+10.csv,Frame Time (Epoch),1219,1219,0,0.0,1219,100.0
+10.csv,Frame Protocols,1219,1219,0,0.0,8,0.0
+10.csv,Ethernet Source,1219,1219,0,0.0,3,0.0
+10.csv,Ethernet Destination,1219,1219,0,0.0,5,0.0
+10.csv,Ethernet Type,1219,1219,0,0.0,3,0.0
+10.csv,IP Source,1219,1214,5,0.41,5,0.0
+10.csv,IP Destination,1219,1214,5,0.41,4,0.0
+10.csv,IP Length,1219,1214,5,0.41,21,100.0
+10.csv,IP TTL,1219,1214,5,0.41,13,100.0
+10.csv,IP Flags,1219,1214,5,0.41,2,0.0
+10.csv,IP Fragment Offset,1219,1214,5,0.41,1,100.0
+10.csv,IP Protocol,1219,1214,5,0.41,2,0.0
+10.csv,IP Version,1219,1215,4,0.328,2,100.0
+10.csv,IP DSCP Field,1219,1214,5,0.41,1,0.0
+10.csv,IP Checksum,1219,1214,5,0.41,1041,0.0
+10.csv,TCP Source Port,1219,1157,62,5.086,635,100.0
+10.csv,TCP Destination Port,1219,1157,62,5.086,453,100.0
+10.csv,TCP Length,1219,1157,62,5.086,17,100.0
+10.csv,TCP Sequence Number,1219,1157,62,5.086,93,100.0
+10.csv,TCP Acknowledgment Number,1219,1157,62,5.086,72,100.0
+10.csv,TCP Flags,1219,1157,62,5.086,8,0.0
+10.csv,TCP SYN Flag,1219,1157,62,5.086,2,0.0
+10.csv,TCP ACK Flag,1219,1157,62,5.086,2,0.0
+10.csv,TCP FIN Flag,1219,1157,62,5.086,2,0.0
+10.csv,TCP RST Flag,1219,1157,62,5.086,2,0.0
+10.csv,TCP Window Size,1219,1157,62,5.086,8,100.0
+10.csv,TCP Checksum,1219,1157,62,5.086,1148,0.0
+10.csv,TCP Stream,1219,1157,62,5.086,1024,100.0
+10.csv,UDP Source Port,1219,57,1162,95.324,37,100.0
+10.csv,UDP Destination Port,1219,57,1162,95.324,22,100.0
+10.csv,UDP Length,1219,57,1162,95.324,2,100.0
+10.csv,UDP Checksum,1219,57,1162,95.324,57,0.0
+10.csv,ICMP Type,1219,0,1219,100.0,0,0.0
+10.csv,ICMP Checksum,1219,0,1219,100.0,0,0.0
+10.csv,HTTP Request Method,1219,0,1219,100.0,0,0.0
+10.csv,HTTP Request URI,1219,0,1219,100.0,0,0.0
+10.csv,HTTP Request Version,1219,0,1219,100.0,0,0.0
+10.csv,HTTP Full URI,1219,0,1219,100.0,0,0.0
+10.csv,HTTP Response Code,1219,1,1218,99.918,1,100.0
+10.csv,HTTP User-Agent,1219,0,1219,100.0,0,0.0
+10.csv,HTTP Content-Length,1219,1,1218,99.918,1,100.0
+10.csv,HTTP Content Type,1219,1,1218,99.918,1,0.0
+10.csv,HTTP Cookie,1219,0,1219,100.0,0,0.0
+10.csv,HTTP Host,1219,0,1219,100.0,0,0.0
+10.csv,HTTP Referer,1219,0,1219,100.0,0,0.0
+10.csv,HTTP Location,1219,0,1219,100.0,0,0.0
+10.csv,HTTP Authorization,1219,0,1219,100.0,0,0.0
+10.csv,HTTP Connection,1219,1,1218,99.918,1,0.0
+10.csv,DNS Query Name,1219,57,1162,95.324,1,0.0
+10.csv,DNS Query Type,1219,57,1162,95.324,1,0.0
+Fuzzing.csv,No.,1176,1176,0,0.0,1176,100.0
+Fuzzing.csv,Time,1176,1176,0,0.0,1176,100.0
+Fuzzing.csv,Source,1176,1176,0,0.0,2,0.0
+Fuzzing.csv,Destination,1176,1176,0,0.0,3,0.0
+Fuzzing.csv,Protocol,1176,1176,0,0.0,3,0.0
+Fuzzing.csv,Length,1176,1176,0,0.0,89,100.0
+Fuzzing.csv,Info,1176,1176,0,0.0,729,0.0
+Fuzzing.csv,frame number,1176,1176,0,0.0,1176,100.0
+Fuzzing.csv,frame length,1176,1176,0,0.0,89,100.0
+Fuzzing.csv,Frame Time,1176,1176,0,0.0,1176,0.0
+Fuzzing.csv,Frame Time (Epoch),1176,1176,0,0.0,180,100.0
+Fuzzing.csv,Frame Protocols,1176,1176,0,0.0,4,0.0
+Fuzzing.csv,Ethernet Source,1176,1176,0,0.0,2,0.0
+Fuzzing.csv,Ethernet Destination,1176,1176,0,0.0,3,0.0
+Fuzzing.csv,Ethernet Type,1176,1176,0,0.0,1,0.0
+Fuzzing.csv,IP Source,1176,1176,0,0.0,2,0.0
+Fuzzing.csv,IP Destination,1176,1176,0,0.0,3,0.0
+Fuzzing.csv,IP Length,1176,1176,0,0.0,89,100.0
+Fuzzing.csv,IP TTL,1176,1176,0,0.0,1,100.0
+Fuzzing.csv,IP Flags,1176,1176,0,0.0,1,0.0
+Fuzzing.csv,IP Fragment Offset,1176,1176,0,0.0,1,100.0
+Fuzzing.csv,IP Protocol,1176,1176,0,0.0,2,0.0
+Fuzzing.csv,IP Version,1176,1176,0,0.0,1,100.0
+Fuzzing.csv,IP DSCP Field,1176,1176,0,0.0,1,0.0
+Fuzzing.csv,IP Checksum,1176,1176,0,0.0,1156,0.0
+Fuzzing.csv,TCP Source Port,1176,1175,1,0.085,331,100.0
+Fuzzing.csv,TCP Destination Port,1176,1175,1,0.085,380,100.0
+Fuzzing.csv,TCP Length,1176,1175,1,0.085,86,100.0
+Fuzzing.csv,TCP Sequence Number,1176,1175,1,0.085,979,100.0
+Fuzzing.csv,TCP Acknowledgment Number,1176,1175,1,0.085,1044,100.0
+Fuzzing.csv,TCP Flags,1176,1175,1,0.085,5,0.0
+Fuzzing.csv,TCP SYN Flag,1176,1175,1,0.085,2,0.0
+Fuzzing.csv,TCP ACK Flag,1176,1175,1,0.085,2,0.0
+Fuzzing.csv,TCP FIN Flag,1176,1175,1,0.085,2,0.0
+Fuzzing.csv,TCP RST Flag,1176,1175,1,0.085,1,0.0
+Fuzzing.csv,TCP Window Size,1176,1175,1,0.085,63,100.0
+Fuzzing.csv,TCP Checksum,1176,1175,1,0.085,1169,0.0
+Fuzzing.csv,TCP Stream,1176,1175,1,0.085,496,100.0
+Fuzzing.csv,UDP Source Port,1176,1,1175,99.915,1,100.0
+Fuzzing.csv,UDP Destination Port,1176,1,1175,99.915,1,100.0
+Fuzzing.csv,UDP Length,1176,1,1175,99.915,1,100.0
+Fuzzing.csv,UDP Checksum,1176,1,1175,99.915,1,0.0
+Fuzzing.csv,ICMP Type,1176,0,1176,100.0,0,0.0
+Fuzzing.csv,ICMP Checksum,1176,0,1176,100.0,0,0.0
+Fuzzing.csv,HTTP Request Method,1176,456,720,61.224,1,0.0
+Fuzzing.csv,HTTP Request URI,1176,456,720,61.224,440,0.0
+Fuzzing.csv,HTTP Request Version,1176,456,720,61.224,1,0.0
+Fuzzing.csv,HTTP Full URI,1176,456,720,61.224,449,0.0
+Fuzzing.csv,HTTP Response Code,1176,433,743,63.18,2,100.0
+Fuzzing.csv,HTTP User-Agent,1176,456,720,61.224,2,0.0
+Fuzzing.csv,HTTP Content-Length,1176,433,743,63.18,23,100.0
+Fuzzing.csv,HTTP Content Type,1176,433,743,63.18,2,0.0
+Fuzzing.csv,HTTP Cookie,1176,47,1129,96.003,1,0.0
+Fuzzing.csv,HTTP Host,1176,456,720,61.224,3,0.0
+Fuzzing.csv,HTTP Referer,1176,0,1176,100.0,0,0.0
+Fuzzing.csv,HTTP Location,1176,102,1074,91.327,1,0.0
+Fuzzing.csv,HTTP Authorization,1176,0,1176,100.0,0,0.0
+Fuzzing.csv,HTTP Connection,1176,4,1172,99.66,1,0.0
+Fuzzing.csv,DNS Query Name,1176,0,1176,100.0,0,0.0
+Fuzzing.csv,DNS Query Type,1176,0,1176,100.0,0,0.0
+Fuzzing.csv,label,1176,1176,0,0.0,1,0.0
+ICMP-Flood.csv,No.,2401,2401,0,0.0,2401,100.0
+ICMP-Flood.csv,Time,2401,2401,0,0.0,2401,100.0
+ICMP-Flood.csv,Source,2401,2401,0,0.0,2,0.0
+ICMP-Flood.csv,Destination,2401,2401,0,0.0,2,0.0
+ICMP-Flood.csv,Protocol,2401,2401,0,0.0,1,0.0
+ICMP-Flood.csv,Length,2401,2401,0,0.0,778,100.0
+ICMP-Flood.csv,Info,2401,2401,0,0.0,1634,0.0
+ICMP-Flood.csv,frame number,2401,2401,0,0.0,2401,100.0
+ICMP-Flood.csv,frame length,2401,2401,0,0.0,778,100.0
+ICMP-Flood.csv,Frame Time,2401,2401,0,0.0,2401,0.0
+ICMP-Flood.csv,Frame Time (Epoch),2401,2401,0,0.0,2367,100.0
+ICMP-Flood.csv,Frame Protocols,2401,2401,0,0.0,1,0.0
+ICMP-Flood.csv,Ethernet Source,2401,2401,0,0.0,2,0.0
+ICMP-Flood.csv,Ethernet Destination,2401,2401,0,0.0,2,0.0
+ICMP-Flood.csv,Ethernet Type,2401,2401,0,0.0,1,0.0
+ICMP-Flood.csv,IP Source,2401,2401,0,0.0,2,0.0
+ICMP-Flood.csv,IP Destination,2401,2401,0,0.0,2,0.0
+ICMP-Flood.csv,IP Length,2401,2401,0,0.0,511,100.0
+ICMP-Flood.csv,IP TTL,2401,2401,0,0.0,2,100.0
+ICMP-Flood.csv,IP Flags,2401,2401,0,0.0,1,0.0
+ICMP-Flood.csv,IP Fragment Offset,2401,2401,0,0.0,1,100.0
+ICMP-Flood.csv,IP Protocol,2401,2401,0,0.0,1,0.0
+ICMP-Flood.csv,IP Version,2401,2401,0,0.0,1,100.0
+ICMP-Flood.csv,IP DSCP Field,2401,2401,0,0.0,1,0.0
+ICMP-Flood.csv,IP Checksum,2401,2401,0,0.0,1301,0.0
+ICMP-Flood.csv,TCP Source Port,2401,0,2401,100.0,0,0.0
+ICMP-Flood.csv,TCP Destination Port,2401,0,2401,100.0,0,0.0
+ICMP-Flood.csv,TCP Length,2401,0,2401,100.0,0,0.0
+ICMP-Flood.csv,TCP Sequence Number,2401,0,2401,100.0,0,0.0
+ICMP-Flood.csv,TCP Acknowledgment Number,2401,0,2401,100.0,0,0.0
+ICMP-Flood.csv,TCP Flags,2401,0,2401,100.0,0,0.0
+ICMP-Flood.csv,TCP SYN Flag,2401,0,2401,100.0,0,0.0
+ICMP-Flood.csv,TCP ACK Flag,2401,0,2401,100.0,0,0.0
+ICMP-Flood.csv,TCP FIN Flag,2401,0,2401,100.0,0,0.0
+ICMP-Flood.csv,TCP RST Flag,2401,0,2401,100.0,0,0.0
+ICMP-Flood.csv,TCP Window Size,2401,0,2401,100.0,0,0.0
+ICMP-Flood.csv,TCP Checksum,2401,0,2401,100.0,0,0.0
+ICMP-Flood.csv,TCP Stream,2401,0,2401,100.0,0,0.0
+ICMP-Flood.csv,UDP Source Port,2401,0,2401,100.0,0,0.0
+ICMP-Flood.csv,UDP Destination Port,2401,0,2401,100.0,0,0.0
+ICMP-Flood.csv,UDP Length,2401,0,2401,100.0,0,0.0
+ICMP-Flood.csv,UDP Checksum,2401,0,2401,100.0,0,0.0
+ICMP-Flood.csv,ICMP Type,2401,2401,0,0.0,1,100.0
+ICMP-Flood.csv,ICMP Checksum,2401,2401,0,0.0,2,0.0
+ICMP-Flood.csv,HTTP Request Method,2401,0,2401,100.0,0,0.0
+ICMP-Flood.csv,HTTP Request URI,2401,0,2401,100.0,0,0.0
+ICMP-Flood.csv,HTTP Request Version,2401,0,2401,100.0,0,0.0
+ICMP-Flood.csv,HTTP Full URI,2401,0,2401,100.0,0,0.0
+ICMP-Flood.csv,HTTP Response Code,2401,0,2401,100.0,0,0.0
+ICMP-Flood.csv,HTTP User-Agent,2401,0,2401,100.0,0,0.0
+ICMP-Flood.csv,HTTP Content-Length,2401,0,2401,100.0,0,0.0
+ICMP-Flood.csv,HTTP Content Type,2401,0,2401,100.0,0,0.0
+ICMP-Flood.csv,HTTP Cookie,2401,0,2401,100.0,0,0.0
+ICMP-Flood.csv,HTTP Host,2401,0,2401,100.0,0,0.0
+ICMP-Flood.csv,HTTP Referer,2401,0,2401,100.0,0,0.0
+ICMP-Flood.csv,HTTP Location,2401,0,2401,100.0,0,0.0
+ICMP-Flood.csv,HTTP Authorization,2401,0,2401,100.0,0,0.0
+ICMP-Flood.csv,HTTP Connection,2401,0,2401,100.0,0,0.0
+ICMP-Flood.csv,DNS Query Name,2401,0,2401,100.0,0,0.0
+ICMP-Flood.csv,DNS Query Type,2401,0,2401,100.0,0,0.0
+6.csv,No.,1623,1623,0,0.0,1623,100.0
+6.csv,Time,1623,1623,0,0.0,1623,100.0
+6.csv,Source,1623,1623,0,0.0,7,0.0
+6.csv,Destination,1623,1623,0,0.0,8,0.0
+6.csv,Protocol,1623,1623,0,0.0,15,0.0
+6.csv,Length,1623,1623,0,0.0,56,100.0
+6.csv,Info,1623,1623,0,0.0,1595,0.0
+6.csv,frame number,1623,1623,0,0.0,1623,100.0
+6.csv,frame length,1623,1623,0,0.0,56,100.0
+6.csv,Frame Time,1623,1623,0,0.0,1623,0.0
+6.csv,Frame Time (Epoch),1623,1623,0,0.0,1614,100.0
+6.csv,Frame Protocols,1623,1623,0,0.0,19,0.0
+6.csv,Ethernet Source,1623,1623,0,0.0,4,0.0
+6.csv,Ethernet Destination,1623,1623,0,0.0,4,0.0
+6.csv,Ethernet Type,1623,1623,0,0.0,1,0.0
+6.csv,IP Source,1623,1623,0,0.0,8,0.0
+6.csv,IP Destination,1623,1623,0,0.0,9,0.0
+6.csv,IP Length,1623,1623,0,0.0,57,98.46
+6.csv,IP TTL,1623,1623,0,0.0,39,98.46
+6.csv,IP Flags,1623,1623,0,0.0,5,0.0
+6.csv,IP Fragment Offset,1623,1623,0,0.0,3,98.46
+6.csv,IP Protocol,1623,1623,0,0.0,3,0.0
+6.csv,IP Version,1623,1623,0,0.0,2,98.46
+6.csv,IP DSCP Field,1623,1623,0,0.0,2,0.0
+6.csv,IP Checksum,1623,1623,0,0.0,1451,0.0
+6.csv,TCP Source Port,1623,1566,57,3.512,270,100.0
+6.csv,TCP Destination Port,1623,1566,57,3.512,275,100.0
+6.csv,TCP Length,1623,1566,57,3.512,36,100.0
+6.csv,TCP Sequence Number,1623,1566,57,3.512,805,100.0
+6.csv,TCP Acknowledgment Number,1623,1566,57,3.512,521,100.0
+6.csv,TCP Flags,1623,1566,57,3.512,8,0.0
+6.csv,TCP SYN Flag,1623,1566,57,3.512,2,0.0
+6.csv,TCP ACK Flag,1623,1566,57,3.512,2,0.0
+6.csv,TCP FIN Flag,1623,1566,57,3.512,2,0.0
+6.csv,TCP RST Flag,1623,1566,57,3.512,2,0.0
+6.csv,TCP Window Size,1623,1566,57,3.512,13,100.0
+6.csv,TCP Checksum,1623,1566,57,3.512,748,0.0
+6.csv,TCP Stream,1623,1566,57,3.512,337,100.0
+6.csv,UDP Source Port,1623,56,1567,96.55,17,100.0
+6.csv,UDP Destination Port,1623,56,1567,96.55,51,100.0
+6.csv,UDP Length,1623,56,1567,96.55,17,100.0
+6.csv,UDP Checksum,1623,56,1567,96.55,56,0.0
+6.csv,ICMP Type,1623,25,1598,98.46,1,100.0
+6.csv,ICMP Checksum,1623,25,1598,98.46,7,0.0
+6.csv,HTTP Request Method,1623,4,1619,99.754,4,0.0
+6.csv,HTTP Request URI,1623,4,1619,99.754,3,0.0
+6.csv,HTTP Request Version,1623,4,1619,99.754,1,0.0
+6.csv,HTTP Full URI,1623,4,1619,99.754,3,0.0
+6.csv,HTTP Response Code,1623,3,1620,99.815,3,100.0
+6.csv,HTTP User-Agent,1623,4,1619,99.754,1,0.0
+6.csv,HTTP Content-Length,1623,3,1620,99.815,3,100.0
+6.csv,HTTP Content Type,1623,1,1622,99.938,1,0.0
+6.csv,HTTP Cookie,1623,0,1623,100.0,0,0.0
+6.csv,HTTP Host,1623,4,1619,99.754,1,0.0
+6.csv,HTTP Referer,1623,0,1623,100.0,0,0.0
+6.csv,HTTP Location,1623,0,1623,100.0,0,0.0
+6.csv,HTTP Authorization,1623,0,1623,100.0,0,0.0
+6.csv,HTTP Connection,1623,6,1617,99.63,1,0.0
+6.csv,DNS Query Name,1623,4,1619,99.754,3,0.0
+6.csv,DNS Query Type,1623,4,1619,99.754,3,0.0
+7.csv,No.,2789,2789,0,0.0,2789,100.0
+7.csv,Time,2789,2789,0,0.0,2789,100.0
+7.csv,Source,2789,2789,0,0.0,2,0.0
+7.csv,Destination,2789,2789,0,0.0,3,0.0
+7.csv,Protocol,2789,2789,0,0.0,4,0.0
+7.csv,Length,2789,2789,0,0.0,41,100.0
+7.csv,Info,2789,2789,0,0.0,2524,0.0
+7.csv,frame number,2789,2789,0,0.0,2789,100.0
+7.csv,frame length,2789,2789,0,0.0,41,100.0
+7.csv,Frame Time,2789,2789,0,0.0,2789,0.0
+7.csv,Frame Time (Epoch),2789,2789,0,0.0,2783,100.0
+7.csv,Frame Protocols,2789,2789,0,0.0,6,0.0
+7.csv,Ethernet Source,2789,2789,0,0.0,2,0.0
+7.csv,Ethernet Destination,2789,2789,0,0.0,3,0.0
+7.csv,Ethernet Type,2789,2789,0,0.0,1,0.0
+7.csv,IP Source,2789,2789,0,0.0,2,0.0
+7.csv,IP Destination,2789,2789,0,0.0,3,0.0
+7.csv,IP Length,2789,2789,0,0.0,41,100.0
+7.csv,IP TTL,2789,2789,0,0.0,1,100.0
+7.csv,IP Flags,2789,2789,0,0.0,1,0.0
+7.csv,IP Fragment Offset,2789,2789,0,0.0,1,100.0
+7.csv,IP Protocol,2789,2789,0,0.0,2,0.0
+7.csv,IP Version,2789,2789,0,0.0,1,100.0
+7.csv,IP DSCP Field,2789,2789,0,0.0,2,0.0
+7.csv,IP Checksum,2789,2789,0,0.0,2469,0.0
+7.csv,TCP Source Port,2789,2788,1,0.036,1579,100.0
+7.csv,TCP Destination Port,2789,2788,1,0.036,1106,100.0
+7.csv,TCP Length,2789,2788,1,0.036,38,100.0
+7.csv,TCP Sequence Number,2789,2788,1,0.036,46,100.0
+7.csv,TCP Acknowledgment Number,2789,2788,1,0.036,48,100.0
+7.csv,TCP Flags,2789,2788,1,0.036,6,0.0
+7.csv,TCP SYN Flag,2789,2788,1,0.036,2,0.0
+7.csv,TCP ACK Flag,2789,2788,1,0.036,2,0.0
+7.csv,TCP FIN Flag,2789,2788,1,0.036,2,0.0
+7.csv,TCP RST Flag,2789,2788,1,0.036,2,0.0
+7.csv,TCP Window Size,2789,2788,1,0.036,9,100.0
+7.csv,TCP Checksum,2789,2788,1,0.036,2732,0.0
+7.csv,TCP Stream,2789,2788,1,0.036,2661,100.0
+7.csv,UDP Source Port,2789,1,2788,99.964,1,100.0
+7.csv,UDP Destination Port,2789,1,2788,99.964,1,100.0
+7.csv,UDP Length,2789,1,2788,99.964,1,100.0
+7.csv,UDP Checksum,2789,1,2788,99.964,1,0.0
+7.csv,ICMP Type,2789,0,2789,100.0,0,0.0
+7.csv,ICMP Checksum,2789,0,2789,100.0,0,0.0
+7.csv,HTTP Request Method,2789,292,2497,89.53,1,0.0
+7.csv,HTTP Request URI,2789,292,2497,89.53,292,0.0
+7.csv,HTTP Request Version,2789,292,2497,89.53,1,0.0
+7.csv,HTTP Full URI,2789,292,2497,89.53,292,0.0
+7.csv,HTTP Response Code,2789,266,2523,90.463,1,100.0
+7.csv,HTTP User-Agent,2789,292,2497,89.53,1,0.0
+7.csv,HTTP Content-Length,2789,266,2523,90.463,17,100.0
+7.csv,HTTP Content Type,2789,558,2231,79.993,3,0.0
+7.csv,HTTP Cookie,2789,0,2789,100.0,0,0.0
+7.csv,HTTP Host,2789,292,2497,89.53,1,0.0
+7.csv,HTTP Referer,2789,0,2789,100.0,0,0.0
+7.csv,HTTP Location,2789,0,2789,100.0,0,0.0
+7.csv,HTTP Authorization,2789,0,2789,100.0,0,0.0
+7.csv,HTTP Connection,2789,0,2789,100.0,0,0.0
+7.csv,DNS Query Name,2789,1,2788,99.964,1,0.0
+7.csv,DNS Query Type,2789,1,2788,99.964,1,0.0
+SQL Injection.csv,No.,271,271,0,0.0,271,100.0
+SQL Injection.csv,Time,271,271,0,0.0,271,100.0
+SQL Injection.csv,Source,271,271,0,0.0,11,0.0
+SQL Injection.csv,Destination,271,271,0,0.0,13,0.0
+SQL Injection.csv,Protocol,271,271,0,0.0,7,0.0
+SQL Injection.csv,Length,271,271,0,0.0,43,100.0
+SQL Injection.csv,Info,271,271,0,0.0,235,0.0
+SQL Injection.csv,frame number,271,271,0,0.0,271,100.0
+SQL Injection.csv,frame length,271,271,0,0.0,43,100.0
+SQL Injection.csv,Frame Time,271,271,0,0.0,271,0.0
+SQL Injection.csv,Frame Time (Epoch),271,271,0,0.0,235,100.0
+SQL Injection.csv,Frame Protocols,271,271,0,0.0,11,0.0
+SQL Injection.csv,Ethernet Source,271,271,0,0.0,4,0.0
+SQL Injection.csv,Ethernet Destination,271,271,0,0.0,8,0.0
+SQL Injection.csv,Ethernet Type,271,271,0,0.0,3,0.0
+SQL Injection.csv,IP Source,271,264,7,2.583,5,0.0
+SQL Injection.csv,IP Destination,271,264,7,2.583,7,0.0
+SQL Injection.csv,IP Length,271,264,7,2.583,39,100.0
+SQL Injection.csv,IP TTL,271,264,7,2.583,4,100.0
+SQL Injection.csv,IP Flags,271,264,7,2.583,2,0.0
+SQL Injection.csv,IP Fragment Offset,271,264,7,2.583,1,100.0
+SQL Injection.csv,IP Protocol,271,264,7,2.583,2,0.0
+SQL Injection.csv,IP Version,271,267,4,1.476,2,100.0
+SQL Injection.csv,IP DSCP Field,271,264,7,2.583,1,0.0
+SQL Injection.csv,IP Checksum,271,264,7,2.583,241,0.0
+SQL Injection.csv,TCP Source Port,271,251,20,7.38,23,100.0
+SQL Injection.csv,TCP Destination Port,271,251,20,7.38,23,100.0
+SQL Injection.csv,TCP Length,271,251,20,7.38,30,100.0
+SQL Injection.csv,TCP Sequence Number,271,251,20,7.38,33,100.0
+SQL Injection.csv,TCP Acknowledgment Number,271,251,20,7.38,46,100.0
+SQL Injection.csv,TCP Flags,271,251,20,7.38,6,0.0
+SQL Injection.csv,TCP SYN Flag,271,251,20,7.38,2,0.0
+SQL Injection.csv,TCP ACK Flag,271,251,20,7.38,2,0.0
+SQL Injection.csv,TCP FIN Flag,271,251,20,7.38,2,0.0
+SQL Injection.csv,TCP RST Flag,271,251,20,7.38,1,0.0
+SQL Injection.csv,TCP Window Size,271,251,20,7.38,12,100.0
+SQL Injection.csv,TCP Checksum,271,251,20,7.38,229,0.0
+SQL Injection.csv,TCP Stream,271,251,20,7.38,22,100.0
+SQL Injection.csv,UDP Source Port,271,16,255,94.096,7,100.0
+SQL Injection.csv,UDP Destination Port,271,16,255,94.096,6,100.0
+SQL Injection.csv,UDP Length,271,16,255,94.096,8,100.0
+SQL Injection.csv,UDP Checksum,271,16,255,94.096,10,0.0
+SQL Injection.csv,ICMP Type,271,0,271,100.0,0,0.0
+SQL Injection.csv,ICMP Checksum,271,0,271,100.0,0,0.0
+SQL Injection.csv,HTTP Request Method,271,24,247,91.144,3,0.0
+SQL Injection.csv,HTTP Request URI,271,24,247,91.144,3,0.0
+SQL Injection.csv,HTTP Request Version,271,24,247,91.144,1,0.0
+SQL Injection.csv,HTTP Full URI,271,24,247,91.144,3,0.0
+SQL Injection.csv,HTTP Response Code,271,16,255,94.096,2,100.0
+SQL Injection.csv,HTTP User-Agent,271,23,248,91.513,2,0.0
+SQL Injection.csv,HTTP Content-Length,271,31,240,88.561,24,100.0
+SQL Injection.csv,HTTP Content Type,271,31,240,88.561,2,0.0
+SQL Injection.csv,HTTP Cookie,271,16,255,94.096,1,0.0
+SQL Injection.csv,HTTP Host,271,24,247,91.144,3,0.0
+SQL Injection.csv,HTTP Referer,271,16,255,94.096,1,0.0
+SQL Injection.csv,HTTP Location,271,0,271,100.0,0,0.0
+SQL Injection.csv,HTTP Authorization,271,0,271,100.0,0,0.0
+SQL Injection.csv,HTTP Connection,271,33,238,87.823,1,0.0
+SQL Injection.csv,DNS Query Name,271,7,264,97.417,3,0.0
+SQL Injection.csv,DNS Query Type,271,7,264,97.417,4,0.0
+SQL-Injection2.csv,No.,5000,5000,0,0.0,5000,100.0
+SQL-Injection2.csv,Time,5000,5000,0,0.0,5000,100.0
+SQL-Injection2.csv,Source,5000,5000,0,0.0,12,0.0
+SQL-Injection2.csv,Destination,5000,5000,0,0.0,10,0.0
+SQL-Injection2.csv,Protocol,5000,5000,0,0.0,7,0.0
+SQL-Injection2.csv,Length,5000,5000,0,0.0,449,100.0
+SQL-Injection2.csv,Info,5000,5000,0,0.0,4629,0.0
+SQL-Injection2.csv,frame number,5000,5000,0,0.0,5000,100.0
+SQL-Injection2.csv,frame length,5000,5000,0,0.0,449,100.0
+SQL-Injection2.csv,Frame Time,5000,5000,0,0.0,5000,0.0
+SQL-Injection2.csv,Frame Time (Epoch),5000,5000,0,0.0,4827,100.0
+SQL-Injection2.csv,Frame Protocols,5000,5000,0,0.0,10,0.0
+SQL-Injection2.csv,Ethernet Source,5000,5000,0,0.0,5,0.0
+SQL-Injection2.csv,Ethernet Destination,5000,5000,0,0.0,6,0.0
+SQL-Injection2.csv,Ethernet Type,5000,5000,0,0.0,2,0.0
+SQL-Injection2.csv,IP Source,5000,4991,9,0.18,9,0.0
+SQL-Injection2.csv,IP Destination,5000,4991,9,0.18,7,0.0
+SQL-Injection2.csv,IP Length,5000,4991,9,0.18,448,99.98
+SQL-Injection2.csv,IP TTL,5000,4991,9,0.18,3,99.98
+SQL-Injection2.csv,IP Flags,5000,4991,9,0.18,3,0.0
+SQL-Injection2.csv,IP Fragment Offset,5000,4991,9,0.18,2,99.98
+SQL-Injection2.csv,IP Protocol,5000,4991,9,0.18,3,0.0
+SQL-Injection2.csv,IP Version,5000,4991,9,0.18,2,99.98
+SQL-Injection2.csv,IP DSCP Field,5000,4991,9,0.18,2,0.0
+SQL-Injection2.csv,IP Checksum,5000,4991,9,0.18,4490,0.0
+SQL-Injection2.csv,TCP Source Port,5000,3661,1339,26.78,945,100.0
+SQL-Injection2.csv,TCP Destination Port,5000,3661,1339,26.78,900,100.0
+SQL-Injection2.csv,TCP Length,5000,3661,1339,26.78,344,100.0
+SQL-Injection2.csv,TCP Sequence Number,5000,3661,1339,26.78,426,100.0
+SQL-Injection2.csv,TCP Acknowledgment Number,5000,3661,1339,26.78,525,100.0
+SQL-Injection2.csv,TCP Flags,5000,3661,1339,26.78,7,0.0
+SQL-Injection2.csv,TCP SYN Flag,5000,3661,1339,26.78,2,0.0
+SQL-Injection2.csv,TCP ACK Flag,5000,3661,1339,26.78,2,0.0
+SQL-Injection2.csv,TCP FIN Flag,5000,3661,1339,26.78,2,0.0
+SQL-Injection2.csv,TCP RST Flag,5000,3661,1339,26.78,2,0.0
+SQL-Injection2.csv,TCP Window Size,5000,3661,1339,26.78,29,100.0
+SQL-Injection2.csv,TCP Checksum,5000,3661,1339,26.78,3095,0.0
+SQL-Injection2.csv,TCP Stream,5000,3661,1339,26.78,1093,100.0
+SQL-Injection2.csv,UDP Source Port,5000,1330,3670,73.4,652,100.0
+SQL-Injection2.csv,UDP Destination Port,5000,1330,3670,73.4,661,100.0
+SQL-Injection2.csv,UDP Length,5000,1330,3670,73.4,124,100.0
+SQL-Injection2.csv,UDP Checksum,5000,1330,3670,73.4,1317,0.0
+SQL-Injection2.csv,ICMP Type,5000,1,4999,99.98,1,100.0
+SQL-Injection2.csv,ICMP Checksum,5000,1,4999,99.98,1,0.0
+SQL-Injection2.csv,HTTP Request Method,5000,298,4702,94.04,2,0.0
+SQL-Injection2.csv,HTTP Request URI,5000,298,4702,94.04,262,0.0
+SQL-Injection2.csv,HTTP Request Version,5000,298,4702,94.04,1,0.0
+SQL-Injection2.csv,HTTP Full URI,5000,298,4702,94.04,262,0.0
+SQL-Injection2.csv,HTTP Response Code,5000,283,4717,94.34,1,100.0
+SQL-Injection2.csv,HTTP User-Agent,5000,298,4702,94.04,2,0.0
+SQL-Injection2.csv,HTTP Content-Length,5000,334,4666,93.32,152,100.0
+SQL-Injection2.csv,HTTP Content Type,5000,334,4666,93.32,2,0.0
+SQL-Injection2.csv,HTTP Cookie,5000,182,4818,96.36,2,0.0
+SQL-Injection2.csv,HTTP Host,5000,298,4702,94.04,1,0.0
+SQL-Injection2.csv,HTTP Referer,5000,298,4702,94.04,2,0.0
+SQL-Injection2.csv,HTTP Location,5000,0,5000,100.0,0,0.0
+SQL-Injection2.csv,HTTP Authorization,5000,0,5000,100.0,0,0.0
+SQL-Injection2.csv,HTTP Connection,5000,581,4419,88.38,1,0.0
+SQL-Injection2.csv,DNS Query Name,5000,1328,3672,73.44,847,0.0
+SQL-Injection2.csv,DNS Query Type,5000,1328,3672,73.44,2,0.0
+SQLinjection-UPDATED.csv,No.,2696,2696,0,0.0,2696,100.0
+SQLinjection-UPDATED.csv,Time,2696,2696,0,0.0,2696,100.0
+SQLinjection-UPDATED.csv,Source,2696,2696,0,0.0,7,0.0
+SQLinjection-UPDATED.csv,Destination,2696,2696,0,0.0,5,0.0
+SQLinjection-UPDATED.csv,Protocol,2696,2696,0,0.0,4,0.0
+SQLinjection-UPDATED.csv,Length,2696,2696,0,0.0,222,100.0
+SQLinjection-UPDATED.csv,Info,2696,2696,0,0.0,2314,0.0
+SQLinjection-UPDATED.csv,frame number,2696,2696,0,0.0,2696,100.0
+SQLinjection-UPDATED.csv,frame length,2696,2696,0,0.0,222,100.0
+SQLinjection-UPDATED.csv,Frame Time,2696,2696,0,0.0,2696,0.0
+SQLinjection-UPDATED.csv,Frame Time (Epoch),2696,2696,0,0.0,2687,100.0
+SQLinjection-UPDATED.csv,Frame Protocols,2696,2696,0,0.0,7,0.0
+SQLinjection-UPDATED.csv,Ethernet Source,2696,2696,0,0.0,3,0.0
+SQLinjection-UPDATED.csv,Ethernet Destination,2696,2696,0,0.0,4,0.0
+SQLinjection-UPDATED.csv,Ethernet Type,2696,2696,0,0.0,1,0.0
+SQLinjection-UPDATED.csv,IP Source,2696,2696,0,0.0,7,0.0
+SQLinjection-UPDATED.csv,IP Destination,2696,2696,0,0.0,5,0.0
+SQLinjection-UPDATED.csv,IP Length,2696,2696,0,0.0,222,100.0
+SQLinjection-UPDATED.csv,IP TTL,2696,2696,0,0.0,2,100.0
+SQLinjection-UPDATED.csv,IP Flags,2696,2696,0,0.0,2,0.0
+SQLinjection-UPDATED.csv,IP Fragment Offset,2696,2696,0,0.0,1,100.0
+SQLinjection-UPDATED.csv,IP Protocol,2696,2696,0,0.0,2,0.0
+SQLinjection-UPDATED.csv,IP Version,2696,2696,0,0.0,1,100.0
+SQLinjection-UPDATED.csv,IP DSCP Field,2696,2696,0,0.0,1,0.0
+SQLinjection-UPDATED.csv,IP Checksum,2696,2696,0,0.0,2450,0.0
+SQLinjection-UPDATED.csv,TCP Source Port,2696,2695,1,0.037,1371,100.0
+SQLinjection-UPDATED.csv,TCP Destination Port,2696,2695,1,0.037,1172,100.0
+SQLinjection-UPDATED.csv,TCP Length,2696,2695,1,0.037,219,100.0
+SQLinjection-UPDATED.csv,TCP Sequence Number,2696,2695,1,0.037,398,100.0
+SQLinjection-UPDATED.csv,TCP Acknowledgment Number,2696,2695,1,0.037,466,100.0
+SQLinjection-UPDATED.csv,TCP Flags,2696,2695,1,0.037,6,0.0
+SQLinjection-UPDATED.csv,TCP SYN Flag,2696,2695,1,0.037,2,0.0
+SQLinjection-UPDATED.csv,TCP ACK Flag,2696,2695,1,0.037,2,0.0
+SQLinjection-UPDATED.csv,TCP FIN Flag,2696,2695,1,0.037,2,0.0
+SQLinjection-UPDATED.csv,TCP RST Flag,2696,2695,1,0.037,1,0.0
+SQLinjection-UPDATED.csv,TCP Window Size,2696,2695,1,0.037,24,100.0
+SQLinjection-UPDATED.csv,TCP Checksum,2696,2695,1,0.037,2541,0.0
+SQLinjection-UPDATED.csv,TCP Stream,2696,2695,1,0.037,2567,100.0
+SQLinjection-UPDATED.csv,UDP Source Port,2696,1,2695,99.963,1,100.0
+SQLinjection-UPDATED.csv,UDP Destination Port,2696,1,2695,99.963,1,100.0
+SQLinjection-UPDATED.csv,UDP Length,2696,1,2695,99.963,1,100.0
+SQLinjection-UPDATED.csv,UDP Checksum,2696,1,2695,99.963,1,0.0
+SQLinjection-UPDATED.csv,ICMP Type,2696,0,2696,100.0,0,0.0
+SQLinjection-UPDATED.csv,ICMP Checksum,2696,0,2696,100.0,0,0.0
+SQLinjection-UPDATED.csv,HTTP Request Method,2696,231,2465,91.432,1,0.0
+SQLinjection-UPDATED.csv,HTTP Request URI,2696,231,2465,91.432,87,0.0
+SQLinjection-UPDATED.csv,HTTP Request Version,2696,231,2465,91.432,1,0.0
+SQLinjection-UPDATED.csv,HTTP Full URI,2696,231,2465,91.432,87,0.0
+SQLinjection-UPDATED.csv,HTTP Response Code,2696,229,2467,91.506,4,100.0
+SQLinjection-UPDATED.csv,HTTP User-Agent,2696,231,2465,91.432,39,0.0
+SQLinjection-UPDATED.csv,HTTP Content-Length,2696,229,2467,91.506,99,100.0
+SQLinjection-UPDATED.csv,HTTP Content Type,2696,229,2467,91.506,3,0.0
+SQLinjection-UPDATED.csv,HTTP Cookie,2696,231,2465,91.432,109,0.0
+SQLinjection-UPDATED.csv,HTTP Host,2696,231,2465,91.432,1,0.0
+SQLinjection-UPDATED.csv,HTTP Referer,2696,231,2465,91.432,1,0.0
+SQLinjection-UPDATED.csv,HTTP Location,2696,35,2661,98.702,1,0.0
+SQLinjection-UPDATED.csv,HTTP Authorization,2696,0,2696,100.0,0,0.0
+SQLinjection-UPDATED.csv,HTTP Connection,2696,460,2236,82.938,1,0.0
+SQLinjection-UPDATED.csv,DNS Query Name,2696,1,2695,99.963,1,0.0
+SQLinjection-UPDATED.csv,DNS Query Type,2696,1,2695,99.963,1,0.0
+12.csv,No.,1398,1398,0,0.0,1398,100.0
+12.csv,Time,1398,1398,0,0.0,1398,100.0
+12.csv,Source,1398,1398,0,0.0,10,0.0
+12.csv,Destination,1398,1398,0,0.0,10,0.0
+12.csv,Protocol,1398,1398,0,0.0,7,0.0
+12.csv,Length,1398,1398,0,0.0,21,100.0
+12.csv,Info,1398,1398,0,0.0,780,0.0
+12.csv,frame number,1398,1398,0,0.0,1398,100.0
+12.csv,frame length,1398,1398,0,0.0,21,100.0
+12.csv,Frame Time,1398,1398,0,0.0,1398,0.0
+12.csv,Frame Time (Epoch),1398,1398,0,0.0,1397,100.0
+12.csv,Frame Protocols,1398,1398,0,0.0,7,0.0
+12.csv,Ethernet Source,1398,1398,0,0.0,4,0.0
+12.csv,Ethernet Destination,1398,1398,0,0.0,5,0.0
+12.csv,Ethernet Type,1398,1398,0,0.0,2,0.0
+12.csv,IP Source,1398,1385,13,0.93,7,0.0
+12.csv,IP Destination,1398,1385,13,0.93,7,0.0
+12.csv,IP Length,1398,1385,13,0.93,21,100.0
+12.csv,IP TTL,1398,1385,13,0.93,19,100.0
+12.csv,IP Flags,1398,1385,13,0.93,2,0.0
+12.csv,IP Fragment Offset,1398,1385,13,0.93,1,100.0
+12.csv,IP Protocol,1398,1385,13,0.93,2,0.0
+12.csv,IP Version,1398,1385,13,0.93,1,100.0
+12.csv,IP DSCP Field,1398,1385,13,0.93,1,0.0
+12.csv,IP Checksum,1398,1385,13,0.93,1301,0.0
+12.csv,TCP Source Port,1398,1289,109,7.797,568,100.0
+12.csv,TCP Destination Port,1398,1289,109,7.797,614,100.0
+12.csv,TCP Length,1398,1289,109,7.797,15,100.0
+12.csv,TCP Sequence Number,1398,1289,109,7.797,27,100.0
+12.csv,TCP Acknowledgment Number,1398,1289,109,7.797,31,100.0
+12.csv,TCP Flags,1398,1289,109,7.797,6,0.0
+12.csv,TCP SYN Flag,1398,1289,109,7.797,2,0.0
+12.csv,TCP ACK Flag,1398,1289,109,7.797,2,0.0
+12.csv,TCP FIN Flag,1398,1289,109,7.797,2,0.0
+12.csv,TCP RST Flag,1398,1289,109,7.797,2,0.0
+12.csv,TCP Window Size,1398,1289,109,7.797,13,100.0
+12.csv,TCP Checksum,1398,1289,109,7.797,1277,0.0
+12.csv,TCP Stream,1398,1289,109,7.797,1144,100.0
+12.csv,UDP Source Port,1398,96,1302,93.133,55,100.0
+12.csv,UDP Destination Port,1398,96,1302,93.133,44,100.0
+12.csv,UDP Length,1398,96,1302,93.133,3,100.0
+12.csv,UDP Checksum,1398,96,1302,93.133,96,0.0
+12.csv,ICMP Type,1398,0,1398,100.0,0,0.0
+12.csv,ICMP Checksum,1398,0,1398,100.0,0,0.0
+12.csv,HTTP Request Method,1398,1,1397,99.928,1,0.0
+12.csv,HTTP Request URI,1398,1,1397,99.928,1,0.0
+12.csv,HTTP Request Version,1398,1,1397,99.928,1,0.0
+12.csv,HTTP Full URI,1398,1,1397,99.928,1,0.0
+12.csv,HTTP Response Code,1398,0,1398,100.0,0,0.0
+12.csv,HTTP User-Agent,1398,0,1398,100.0,0,0.0
+12.csv,HTTP Content-Length,1398,0,1398,100.0,0,0.0
+12.csv,HTTP Content Type,1398,0,1398,100.0,0,0.0
+12.csv,HTTP Cookie,1398,0,1398,100.0,0,0.0
+12.csv,HTTP Host,1398,1,1397,99.928,1,0.0
+12.csv,HTTP Referer,1398,0,1398,100.0,0,0.0
+12.csv,HTTP Location,1398,0,1398,100.0,0,0.0
+12.csv,HTTP Authorization,1398,0,1398,100.0,0,0.0
+12.csv,HTTP Connection,1398,1,1397,99.928,1,0.0
+12.csv,DNS Query Name,1398,95,1303,93.205,1,0.0
+12.csv,DNS Query Type,1398,95,1303,93.205,1,0.0
+SYN-Flood.csv,No.,1999,1999,0,0.0,1999,100.0
+SYN-Flood.csv,Time,1999,1999,0,0.0,1999,100.0
+SYN-Flood.csv,Source,1999,1999,0,0.0,2,0.0
+SYN-Flood.csv,Destination,1999,1999,0,0.0,2,0.0
+SYN-Flood.csv,Protocol,1999,1999,0,0.0,4,0.0
+SYN-Flood.csv,Length,1999,1999,0,0.0,92,100.0
+SYN-Flood.csv,Info,1999,1999,0,0.0,1993,0.0
+SYN-Flood.csv,frame number,1999,1999,0,0.0,1999,100.0
+SYN-Flood.csv,frame length,1999,1999,0,0.0,92,100.0
+SYN-Flood.csv,Frame Time,1999,1999,0,0.0,1999,0.0
+SYN-Flood.csv,Frame Time (Epoch),1999,1999,0,0.0,1994,100.0
+SYN-Flood.csv,Frame Protocols,1999,1999,0,0.0,6,0.0
+SYN-Flood.csv,Ethernet Source,1999,1999,0,0.0,2,0.0
+SYN-Flood.csv,Ethernet Destination,1999,1999,0,0.0,2,0.0
+SYN-Flood.csv,Ethernet Type,1999,1999,0,0.0,1,0.0
+SYN-Flood.csv,IP Source,1999,1999,0,0.0,2,0.0
+SYN-Flood.csv,IP Destination,1999,1999,0,0.0,2,0.0
+SYN-Flood.csv,IP Length,1999,1999,0,0.0,92,100.0
+SYN-Flood.csv,IP TTL,1999,1999,0,0.0,1,100.0
+SYN-Flood.csv,IP Flags,1999,1999,0,0.0,2,0.0
+SYN-Flood.csv,IP Fragment Offset,1999,1999,0,0.0,1,100.0
+SYN-Flood.csv,IP Protocol,1999,1999,0,0.0,1,0.0
+SYN-Flood.csv,IP Version,1999,1999,0,0.0,1,100.0
+SYN-Flood.csv,IP DSCP Field,1999,1999,0,0.0,1,0.0
+SYN-Flood.csv,IP Checksum,1999,1999,0,0.0,1020,0.0
+SYN-Flood.csv,TCP Source Port,1999,1999,0,0.0,1006,100.0
+SYN-Flood.csv,TCP Destination Port,1999,1999,0,0.0,960,100.0
+SYN-Flood.csv,TCP Length,1999,1999,0,0.0,92,100.0
+SYN-Flood.csv,TCP Sequence Number,1999,1999,0,0.0,2,100.0
+SYN-Flood.csv,TCP Acknowledgment Number,1999,1999,0,0.0,1122,100.0
+SYN-Flood.csv,TCP Flags,1999,1999,0,0.0,2,0.0
+SYN-Flood.csv,TCP SYN Flag,1999,1999,0,0.0,2,0.0
+SYN-Flood.csv,TCP ACK Flag,1999,1999,0,0.0,2,0.0
+SYN-Flood.csv,TCP FIN Flag,1999,1999,0,0.0,1,0.0
+SYN-Flood.csv,TCP RST Flag,1999,1999,0,0.0,2,0.0
+SYN-Flood.csv,TCP Window Size,1999,1999,0,0.0,2,100.0
+SYN-Flood.csv,TCP Checksum,1999,1999,0,0.0,1965,0.0
+SYN-Flood.csv,TCP Stream,1999,1999,0,0.0,1995,100.0
+SYN-Flood.csv,UDP Source Port,1999,0,1999,100.0,0,0.0
+SYN-Flood.csv,UDP Destination Port,1999,0,1999,100.0,0,0.0
+SYN-Flood.csv,UDP Length,1999,0,1999,100.0,0,0.0
+SYN-Flood.csv,UDP Checksum,1999,0,1999,100.0,0,0.0
+SYN-Flood.csv,ICMP Type,1999,0,1999,100.0,0,0.0
+SYN-Flood.csv,ICMP Checksum,1999,0,1999,100.0,0,0.0
+SYN-Flood.csv,HTTP Request Method,1999,0,1999,100.0,0,0.0
+SYN-Flood.csv,HTTP Request URI,1999,0,1999,100.0,0,0.0
+SYN-Flood.csv,HTTP Request Version,1999,0,1999,100.0,0,0.0
+SYN-Flood.csv,HTTP Full URI,1999,0,1999,100.0,0,0.0
+SYN-Flood.csv,HTTP Response Code,1999,0,1999,100.0,0,0.0
+SYN-Flood.csv,HTTP User-Agent,1999,0,1999,100.0,0,0.0
+SYN-Flood.csv,HTTP Content-Length,1999,0,1999,100.0,0,0.0
+SYN-Flood.csv,HTTP Content Type,1999,0,1999,100.0,0,0.0
+SYN-Flood.csv,HTTP Cookie,1999,0,1999,100.0,0,0.0
+SYN-Flood.csv,HTTP Host,1999,0,1999,100.0,0,0.0
+SYN-Flood.csv,HTTP Referer,1999,0,1999,100.0,0,0.0
+SYN-Flood.csv,HTTP Location,1999,0,1999,100.0,0,0.0
+SYN-Flood.csv,HTTP Authorization,1999,0,1999,100.0,0,0.0
+SYN-Flood.csv,HTTP Connection,1999,0,1999,100.0,0,0.0
+SYN-Flood.csv,DNS Query Name,1999,0,1999,100.0,0,0.0
+SYN-Flood.csv,DNS Query Type,1999,0,1999,100.0,0,0.0
+SYN-Flood.csv,deltatime,1999,1999,0,0.0,749,100.0
+9.csv,No.,2128,2128,0,0.0,2128,100.0
+9.csv,Time,2128,2128,0,0.0,2128,100.0
+9.csv,Source,2128,2128,0,0.0,2,0.0
+9.csv,Destination,2128,2128,0,0.0,3,0.0
+9.csv,Protocol,2128,2128,0,0.0,3,0.0
+9.csv,Length,2128,2128,0,0.0,203,100.0
+9.csv,Info,2128,2128,0,0.0,1098,0.0
+9.csv,frame number,2128,2128,0,0.0,2128,100.0
+9.csv,frame length,2128,2128,0,0.0,203,100.0
+9.csv,Frame Time,2128,2128,0,0.0,2128,0.0
+9.csv,Frame Time (Epoch),2128,2128,0,0.0,1793,100.0
+9.csv,Frame Protocols,2128,2128,0,0.0,14,0.0
+9.csv,Ethernet Source,2128,2128,0,0.0,2,0.0
+9.csv,Ethernet Destination,2128,2128,0,0.0,3,0.0
+9.csv,Ethernet Type,2128,2128,0,0.0,1,0.0
+9.csv,IP Source,2128,2128,0,0.0,2,0.0
+9.csv,IP Destination,2128,2128,0,0.0,3,0.0
+9.csv,IP Length,2128,2128,0,0.0,203,100.0
+9.csv,IP TTL,2128,2128,0,0.0,1,100.0
+9.csv,IP Flags,2128,2128,0,0.0,1,0.0
+9.csv,IP Fragment Offset,2128,2128,0,0.0,1,100.0
+9.csv,IP Protocol,2128,2128,0,0.0,2,0.0
+9.csv,IP Version,2128,2128,0,0.0,1,100.0
+9.csv,IP DSCP Field,2128,2128,0,0.0,1,0.0
+9.csv,IP Checksum,2128,2128,0,0.0,1858,0.0
+9.csv,TCP Source Port,2128,2124,4,0.188,46,100.0
+9.csv,TCP Destination Port,2128,2124,4,0.188,46,100.0
+9.csv,TCP Length,2128,2124,4,0.188,200,100.0
+9.csv,TCP Sequence Number,2128,2124,4,0.188,1087,100.0
+9.csv,TCP Acknowledgment Number,2128,2124,4,0.188,1115,100.0
+9.csv,TCP Flags,2128,2124,4,0.188,5,0.0
+9.csv,TCP SYN Flag,2128,2124,4,0.188,2,0.0
+9.csv,TCP ACK Flag,2128,2124,4,0.188,2,0.0
+9.csv,TCP FIN Flag,2128,2124,4,0.188,2,0.0
+9.csv,TCP RST Flag,2128,2124,4,0.188,1,0.0
+9.csv,TCP Window Size,2128,2124,4,0.188,322,100.0
+9.csv,TCP Checksum,2128,2124,4,0.188,2063,0.0
+9.csv,TCP Stream,2128,2124,4,0.188,45,100.0
+9.csv,UDP Source Port,2128,4,2124,99.812,1,100.0
+9.csv,UDP Destination Port,2128,4,2124,99.812,1,100.0
+9.csv,UDP Length,2128,4,2124,99.812,2,100.0
+9.csv,UDP Checksum,2128,4,2124,99.812,4,0.0
+9.csv,ICMP Type,2128,0,2128,100.0,0,0.0
+9.csv,ICMP Checksum,2128,0,2128,100.0,0,0.0
+9.csv,HTTP Request Method,2128,558,1570,73.778,2,0.0
+9.csv,HTTP Request URI,2128,558,1570,73.778,79,0.0
+9.csv,HTTP Request Version,2128,558,1570,73.778,1,0.0
+9.csv,HTTP Full URI,2128,558,1570,73.778,79,0.0
+9.csv,HTTP Response Code,2128,547,1581,74.295,4,100.0
+9.csv,HTTP User-Agent,2128,558,1570,73.778,1,0.0
+9.csv,HTTP Content-Length,2128,71,2057,96.664,51,100.0
+9.csv,HTTP Content Type,2128,85,2043,96.006,11,0.0
+9.csv,HTTP Cookie,2128,558,1570,73.778,2,0.0
+9.csv,HTTP Host,2128,558,1570,73.778,1,0.0
+9.csv,HTTP Referer,2128,557,1571,73.825,12,0.0
+9.csv,HTTP Location,2128,1,2127,99.953,1,0.0
+9.csv,HTTP Authorization,2128,510,1618,76.034,1,0.0
+9.csv,HTTP Connection,2128,1105,1023,48.073,2,0.0
+9.csv,DNS Query Name,2128,0,2128,100.0,0,0.0
+9.csv,DNS Query Type,2128,0,2128,100.0,0,0.0
+XSS-1.csv,No.,2318,2318,0,0.0,2318,100.0
+XSS-1.csv,Time,2318,2318,0,0.0,2318,100.0
+XSS-1.csv,Source,2318,2318,0,0.0,14,0.0
+XSS-1.csv,Destination,2318,2318,0,0.0,17,0.0
+XSS-1.csv,Protocol,2318,2318,0,0.0,10,0.0
+XSS-1.csv,Length,2318,2318,0,0.0,193,100.0
+XSS-1.csv,Info,2318,2318,0,0.0,2019,0.0
+XSS-1.csv,frame number,2318,2318,0,0.0,2318,100.0
+XSS-1.csv,frame length,2318,2318,0,0.0,193,100.0
+XSS-1.csv,Frame Time,2318,2318,0,0.0,2318,0.0
+XSS-1.csv,Frame Time (Epoch),2318,2318,0,0.0,2066,100.0
+XSS-1.csv,Frame Protocols,2318,2318,0,0.0,13,0.0
+XSS-1.csv,Ethernet Source,2318,2318,0,0.0,4,0.0
+XSS-1.csv,Ethernet Destination,2318,2318,0,0.0,8,0.0
+XSS-1.csv,Ethernet Type,2318,2318,0,0.0,3,0.0
+XSS-1.csv,IP Source,2318,2274,44,1.898,8,0.0
+XSS-1.csv,IP Destination,2318,2274,44,1.898,11,0.0
+XSS-1.csv,IP Length,2318,2274,44,1.898,191,100.0
+XSS-1.csv,IP TTL,2318,2274,44,1.898,3,100.0
+XSS-1.csv,IP Flags,2318,2274,44,1.898,2,0.0
+XSS-1.csv,IP Fragment Offset,2318,2274,44,1.898,1,100.0
+XSS-1.csv,IP Protocol,2318,2274,44,1.898,2,0.0
+XSS-1.csv,IP Version,2318,2276,42,1.812,2,100.0
+XSS-1.csv,IP DSCP Field,2318,2274,44,1.898,1,0.0
+XSS-1.csv,IP Checksum,2318,2274,44,1.898,2085,0.0
+XSS-1.csv,TCP Source Port,2318,1575,743,32.053,139,100.0
+XSS-1.csv,TCP Destination Port,2318,1575,743,32.053,137,100.0
+XSS-1.csv,TCP Length,2318,1575,743,32.053,115,100.0
+XSS-1.csv,TCP Sequence Number,2318,1575,743,32.053,128,100.0
+XSS-1.csv,TCP Acknowledgment Number,2318,1575,743,32.053,141,100.0
+XSS-1.csv,TCP Flags,2318,1575,743,32.053,6,0.0
+XSS-1.csv,TCP SYN Flag,2318,1575,743,32.053,2,0.0
+XSS-1.csv,TCP ACK Flag,2318,1575,743,32.053,2,0.0
+XSS-1.csv,TCP FIN Flag,2318,1575,743,32.053,2,0.0
+XSS-1.csv,TCP RST Flag,2318,1575,743,32.053,1,0.0
+XSS-1.csv,TCP Window Size,2318,1575,743,32.053,18,100.0
+XSS-1.csv,TCP Checksum,2318,1575,743,32.053,1344,0.0
+XSS-1.csv,TCP Stream,2318,1575,743,32.053,137,100.0
+XSS-1.csv,UDP Source Port,2318,700,1618,69.802,338,100.0
+XSS-1.csv,UDP Destination Port,2318,700,1618,69.802,338,100.0
+XSS-1.csv,UDP Length,2318,700,1618,69.802,76,100.0
+XSS-1.csv,UDP Checksum,2318,700,1618,69.802,697,0.0
+XSS-1.csv,ICMP Type,2318,0,2318,100.0,0,0.0
+XSS-1.csv,ICMP Checksum,2318,0,2318,100.0,0,0.0
+XSS-1.csv,HTTP Request Method,2318,132,2186,94.305,1,0.0
+XSS-1.csv,HTTP Request URI,2318,132,2186,94.305,120,0.0
+XSS-1.csv,HTTP Request Version,2318,132,2186,94.305,1,0.0
+XSS-1.csv,HTTP Full URI,2318,132,2186,94.305,120,0.0
+XSS-1.csv,HTTP Response Code,2318,92,2226,96.031,2,100.0
+XSS-1.csv,HTTP User-Agent,2318,131,2187,94.349,4,0.0
+XSS-1.csv,HTTP Content-Length,2318,91,2227,96.074,42,100.0
+XSS-1.csv,HTTP Content Type,2318,91,2227,96.074,1,0.0
+XSS-1.csv,HTTP Cookie,2318,1,2317,99.957,1,0.0
+XSS-1.csv,HTTP Host,2318,132,2186,94.305,2,0.0
+XSS-1.csv,HTTP Referer,2318,1,2317,99.957,1,0.0
+XSS-1.csv,HTTP Location,2318,0,2318,100.0,0,0.0
+XSS-1.csv,HTTP Authorization,2318,0,2318,100.0,0,0.0
+XSS-1.csv,HTTP Connection,2318,224,2094,90.336,3,0.0
+XSS-1.csv,DNS Query Name,2318,682,1636,70.578,126,0.0
+XSS-1.csv,DNS Query Type,2318,682,1636,70.578,3,0.0
+XSS-2.csv,No.,2131,2131,0,0.0,2131,100.0
+XSS-2.csv,Time,2131,2131,0,0.0,2131,100.0
+XSS-2.csv,Source,2131,2131,0,0.0,4,0.0
+XSS-2.csv,Destination,2131,2131,0,0.0,6,0.0
+XSS-2.csv,Protocol,2131,2131,0,0.0,4,0.0
+XSS-2.csv,Length,2131,2131,0,0.0,116,100.0
+XSS-2.csv,Info,2131,2131,0,0.0,1944,0.0
+XSS-2.csv,frame number,2131,2131,0,0.0,2131,100.0
+XSS-2.csv,frame length,2131,2131,0,0.0,116,100.0
+XSS-2.csv,Frame Time,2131,2131,0,0.0,2131,0.0
+XSS-2.csv,Frame Time (Epoch),2131,2131,0,0.0,2122,100.0
+XSS-2.csv,Frame Protocols,2131,2131,0,0.0,9,0.0
+XSS-2.csv,Ethernet Source,2131,2131,0,0.0,3,0.0
+XSS-2.csv,Ethernet Destination,2131,2131,0,0.0,3,0.0
+XSS-2.csv,Ethernet Type,2131,2131,0,0.0,2,0.0
+XSS-2.csv,IP Source,2131,2130,1,0.047,3,0.0
+XSS-2.csv,IP Destination,2131,2130,1,0.047,5,0.0
+XSS-2.csv,IP Length,2131,2130,1,0.047,116,100.0
+XSS-2.csv,IP TTL,2131,2130,1,0.047,2,100.0
+XSS-2.csv,IP Flags,2131,2130,1,0.047,2,0.0
+XSS-2.csv,IP Fragment Offset,2131,2130,1,0.047,1,100.0
+XSS-2.csv,IP Protocol,2131,2130,1,0.047,2,0.0
+XSS-2.csv,IP Version,2131,2130,1,0.047,1,100.0
+XSS-2.csv,IP DSCP Field,2131,2130,1,0.047,1,0.0
+XSS-2.csv,IP Checksum,2131,2130,1,0.047,1920,0.0
+XSS-2.csv,TCP Source Port,2131,2129,2,0.094,1037,100.0
+XSS-2.csv,TCP Destination Port,2131,2129,2,0.094,968,100.0
+XSS-2.csv,TCP Length,2131,2129,2,0.094,113,100.0
+XSS-2.csv,TCP Sequence Number,2131,2129,2,0.094,185,100.0
+XSS-2.csv,TCP Acknowledgment Number,2131,2129,2,0.094,227,100.0
+XSS-2.csv,TCP Flags,2131,2129,2,0.094,6,0.0
+XSS-2.csv,TCP SYN Flag,2131,2129,2,0.094,2,0.0
+XSS-2.csv,TCP ACK Flag,2131,2129,2,0.094,2,0.0
+XSS-2.csv,TCP FIN Flag,2131,2129,2,0.094,2,0.0
+XSS-2.csv,TCP RST Flag,2131,2129,2,0.094,1,0.0
+XSS-2.csv,TCP Window Size,2131,2129,2,0.094,23,100.0
+XSS-2.csv,TCP Checksum,2131,2129,2,0.094,1988,0.0
+XSS-2.csv,TCP Stream,2131,2129,2,0.094,2029,100.0
+XSS-2.csv,UDP Source Port,2131,1,2130,99.953,1,100.0
+XSS-2.csv,UDP Destination Port,2131,1,2130,99.953,1,100.0
+XSS-2.csv,UDP Length,2131,1,2130,99.953,1,100.0
+XSS-2.csv,UDP Checksum,2131,1,2130,99.953,1,0.0
+XSS-2.csv,ICMP Type,2131,0,2131,100.0,0,0.0
+XSS-2.csv,ICMP Checksum,2131,0,2131,100.0,0,0.0
+XSS-2.csv,HTTP Request Method,2131,206,1925,90.333,2,0.0
+XSS-2.csv,HTTP Request URI,2131,206,1925,90.333,204,0.0
+XSS-2.csv,HTTP Request Version,2131,206,1925,90.333,1,0.0
+XSS-2.csv,HTTP Full URI,2131,206,1925,90.333,204,0.0
+XSS-2.csv,HTTP Response Code,2131,189,1942,91.131,4,100.0
+XSS-2.csv,HTTP User-Agent,2131,206,1925,90.333,3,0.0
+XSS-2.csv,HTTP Content-Length,2131,195,1936,90.849,47,100.0
+XSS-2.csv,HTTP Content Type,2131,197,1934,90.756,7,0.0
+XSS-2.csv,HTTP Cookie,2131,5,2126,99.765,5,0.0
+XSS-2.csv,HTTP Host,2131,206,1925,90.333,1,0.0
+XSS-2.csv,HTTP Referer,2131,1,2130,99.953,1,0.0
+XSS-2.csv,HTTP Location,2131,8,2123,99.625,8,0.0
+XSS-2.csv,HTTP Authorization,2131,0,2131,100.0,0,0.0
+XSS-2.csv,HTTP Connection,2131,395,1736,81.464,2,0.0
+XSS-2.csv,DNS Query Name,2131,1,2130,99.953,1,0.0
+XSS-2.csv,DNS Query Type,2131,1,2130,99.953,1,0.0
