@@ -136,15 +136,15 @@ The included Streamlit dashboard contains five pages:
 
 It uses the agreed navy / blue / violet palette and includes interactive traffic, attack-class, normal-inclusion, model, and metric controls. Confusion-matrix and error-pair views are filtered consistently by visible classes. No source-file slicer is included because the dashboard's aggregated summary data does not provide a reliable per-record source-file filter for every visual.
 
-The dashboard works from the bundled `data/verified_project_summary.json` and does not require access to the original raw datasets.
+The dashboard works from the bundled `03_Dashboard/Data/verified_project_summary.json` and does not require access to the original raw datasets.
 
 ### Run locally
 
-From the extracted dashboard folder:
+From the repository root:
 
 ```bash
 python -m pip install -r requirements.txt
-python -m streamlit run app.py
+python -m streamlit run 03_Dashboard/app.py
 ```
 
 Open the local URL printed by Streamlit.
@@ -162,11 +162,11 @@ Open the local URL printed by Streamlit.
 
 - `app.py` — Streamlit dashboard.
 - `dashboard_logic.py` — reusable filter logic.
-- `data/verified_project_summary.json` — verified project summary data.
-- `tests/test_dashboard_logic.py` — unit tests for filter logic and reconciliations.
-- `tests/run_ui_smoke.py` — page and selection smoke scenarios.
-- `requirements.txt` / `requirements-dev.txt` — dependencies.
-- `README.md` — setup and usage notes.
+- `03_Dashboard/Data/verified_project_summary.json` — verified project summary data.
+- `03_Dashboard/Tests/test_dashboard_logic.py` — unit tests for filter logic and reconciliations.
+- `03_Dashboard/Tests/run_ui_smoke.py` — page and selection smoke scenarios.
+- `requirements.txt` / `requirements-dev.txt` — shared dependencies at the repository root.
+- `03_Dashboard/README.md` — setup and usage notes.
 - `FINAL_PROJECT_REPORT.md` — this report.
 - `SOURCE_TRACEABILITY.md` — mapping from dashboard/report content to source notebook phases.
 
