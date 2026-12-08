@@ -65,7 +65,14 @@ In particular:
 ## Data handling
 
 - Keep original source data unchanged.
-- Large data files may be managed with Git LFS. Install Git LFS and retrieve LFS objects to access the actual files; pointer files alone do not contain the dataset.
+- The original CSV and PCAP files under `01_Datasets/Raw_Data/` are tracked with Git LFS. Install Git LFS and retrieve the source objects before running the notebooks:
+
+  ```bash
+  git lfs install
+  git lfs pull
+  ```
+
+  LFS pointer files alone do not contain the dataset.
 - Do not commit temporary files, local environment folders, cache directories, or credentials.
 - Add only reviewed, project-relevant data and outputs to the repository.
 
